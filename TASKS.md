@@ -27,4 +27,3 @@ C7 Add area \["land","Land and neighbours","Boundaries, fences, dividing fences,
 C8 Audit: report any card with a missing compilation date, a dead link, or a trap that only repeats the quote. Fix what you can, list the rest.
 
 S1 BLOCKED until a Supabase URL and anon key exist. Note it and finish the rest.
-
