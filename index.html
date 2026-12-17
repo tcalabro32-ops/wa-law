@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WA law in plain English</title>
+<style>
+:root{--bg:#0a0c0b;--pan:#0e1211;--line:#1e2624;--ink:#dfe6e3;--mute:#7d8b87;--acc:#5fd6a4;--amber:#f0b73f;--amberbg:#1a1408}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+.build{background:#070908;border-bottom:1px solid var(--line);color:var(--mute);font-size:.72rem;padding:6px 0}
+header{padding:22px 0 12px;border-bottom:1px solid var(--line)}
+h1{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 14px;font-size:.9rem}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:var(--pan);border:1px solid var(--line);color:var(--mute);padding:7px 11px;border-radius:6px;font:600 .78rem inherit;cursor:pointer}
+nav button.on{background:#132a22;border-color:var(--acc);color:var(--acc)}
+main{padding:18px 0 40px}
+.pane{display:none}
+.pane.on{display:block}
+h2{font-size:1.05rem;margin:0 0 10px}
+h3{font-size:.95rem;margin:20px 0 8px;color:var(--acc)}
+p{margin:0 0 10px}
+input,textarea,select{width:100%;background:var(--pan);border:1px solid var(--line);color:var(--ink);padding:9px 10px;border-radius:6px;font:inherit}
+textarea{min-height:80px;resize:vertical}
+.btn{background:#132a22;border:1px solid var(--acc);color:var(--acc);padding:9px 14px;border-radius:6px;font:600 .82rem inherit;cursor:pointer;margin-top:8px}
+.btn.ghost{background:none;border-color:var(--line);color:var(--mute)}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:8px;padding:13px 14px;margin:0 0 11px}
+.card.warn{border-color:var(--amber)}
+.card .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.card b{font-size:.93rem}
+.card .sec{color:var(--acc);font-size:.76rem;font-weight:600;white-space:nowrap}
+.card .quote{border-left:2px solid var(--line);padding-left:10px;color:#b9c5c1;font-size:.86rem;margin:9px 0}
+.card .plain{font-size:.9rem}
+.trap{background:var(--amberbg);border-left:3px solid var(--amber);color:#f2d79b;padding:9px 11px;border-radius:0 6px 6px 0;font-size:.84rem;margin-top:9px}
+.trap b{color:var(--amber);display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.meta{color:var(--mute);font-size:.7rem;margin-top:9px;border-top:1px solid var(--line);padding-top:7px}
+.meta a{color:var(--mute)}
+.area{background:var(--pan);border:1px solid var(--line);border-radius:8px;padding:13px;margin-bottom:10px;cursor:pointer}
+.area:hover{border-color:var(--acc)}
+.area b{display:block;font-size:.95rem}
+.area span{color:var(--mute);font-size:.83rem}
+.count{color:var(--mute);font-size:.78rem;margin:0 0 10px}
+.row{display:flex;gap:8px;margin-bottom:8px}
+.row input{flex:1}
+.foot{margin:26px 0 44px;padding-top:13px;border-top:1px solid var(--line);color:var(--mute);font-size:.74rem}
+.foot a{color:var(--acc)}
+.top-btn{background:none;border:0;color:var(--acc);font:600 .79rem inherit;cursor:pointer;padding:0}
+.empty{color:var(--mute);font-size:.85rem;padding:12px 0}
+</style>
+</head>
+<body>
+<div class="build"><div class="wrap">build 2026-12-15h · single file, no external data</div></div>
+<header><div class="wrap">
+<h1>WA law in plain English</h1>
+<p class="sub">Western Australian legislation, quoted, with the traps marked. General information, not legal advice.</p>
+<nav>
+<button data-p="start" class="on">Start</button>
+<button data-p="search">Search</button>
+<button data-p="ask">Ask</button>
+<button data-p="acts">Acts</button>
+<button data-p="cases">Cases</button>
+<button data-p="comm">Community</button>
+<button data-p="events">Events</button>
+<button data-p="queries">Queries</button>
+<button data-p="tools">Tools</button>
+<button data-p="rules">Rules</button>
+<button data-p="watch">Watcher</button>
+<button data-p="set">Settings</button>
+</nav>
+</div></header>
+<main class="wrap">
+
+<div class="pane on" id="p-start">
+<h2>Pick the situation</h2>
+<p class="count" id="total"></p>
+<div id="areas"></div>
+</div>
+
+<div class="pane" id="p-search">
+<h2>Search</h2>
+<div class="row"><input id="q" placeholder="refund, bond, bail, 28 days, s 54"></div>
+<p class="count" id="scount"></p>
+<div id="results"></div>
+</div>
+
+<div class="pane" id="p-ask">
+<h2>Ask about WA law</h2>
+<p class="count">Answers come from the quoted provisions only. Set your API key in Settings first.</p>
+<textarea id="aq" placeholder="My landlord will not fix the hot water. What can I do?"></textarea>
+<button class="btn" id="send">Ask</button>
+<button class="btn ghost" id="clear">Clear</button>
+<div id="answer"></div>
+</div>
+
+<div class="pane" id="p-acts">
+<h2>Acts used here</h2>
+<p class="count">Each card names its Act, compilation and currency date. Open the official version before relying on it.</p>
+<div id="acts"></div>
+</div>
+
+<div class="pane" id="p-cases">
+<h2>Case notes</h2>
+<div class="row"><input id="ct" placeholder="Case name"><input id="cr" placeholder="Citation"></div>
+<textarea id="cn" placeholder="What it decided and why it matters"></textarea>
+<button class="btn" id="cadd">Save note</button>
+<div id="clist"></div>
+</div>
+
+<div class="pane" id="p-comm">
+<h2>Community</h2>
+<div class="row"><input id="mt" placeholder="Name or initials"></div>
+<textarea id="mn" placeholder="Message"></textarea>
+<button class="btn" id="madd">Post</button>
+<div id="mlist"></div>
+</div>
+
+<div class="pane" id="p-events">
+<h2>Events</h2>
+<div class="row"><input id="et" placeholder="Event"><input id="ew" type="datetime-local"></div>
+<div class="row"><input id="ewh" placeholder="Where"><input id="ec" placeholder="Cost"></div>
+<button class="btn" id="eadd">Add event</button>
+<div id="elist"></div>
+</div>
+
+<div class="pane" id="p-queries">
+<h2>Queries and fundraising</h2>
+<div class="row"><input id="qt" placeholder="What is needed"><input id="qg" type="number" placeholder="Goal $"></div>
+<textarea id="qw" placeholder="Why"></textarea>
+<button class="btn" id="qadd">Add</button>
+<div id="qlist"></div>
+</div>
+
+<div class="pane" id="p-tools">
+<h2>Tools</h2>
+<h3>Time limits</h3>
+<div class="row"><input id="td" type="date"><input id="tn" type="number" placeholder="Days"></div>
+<button class="btn" id="tcalc">Work out the date</button>
+<p id="tout" class="count"></p>
+<h3>Penalty units</h3>
+<p class="count">One penalty unit is $50.</p>
+<div class="row"><input id="pu" type="number" placeholder="Number of PU"></div>
+<button class="btn" id="pucalc">Convert</button>
+<p id="puout" class="count"></p>
+</div>
+
+<div class="pane" id="p-watch">
+<h2>Compilation watcher</h2>
+<p class="count">Every Act here has an official change feed. When a feed shows a date later than the baseline, a card has probably gone stale. Check monthly.</p>
+<button class="btn" id="wcheck">Check all feeds now</button>
+<button class="btn ghost" id="wreset">Reset baselines</button>
+<p class="count" id="wmsg"></p>
+<div id="wlist"></div>
+</div>
+
+<div class="pane" id="p-rules">
+<h2>How this site works</h2>
+<p>Every card quotes the provision and gives the Act, compilation number and currency date. Quotes are checked against the official register before they go in.</p>
+<p>Cards with an amber block are the traps: the exceptions, deadlines and caveats that decide cases.</p>
+<h3>Disclaimer</h3>
+<p>General legal information only, not legal advice. No solicitor-client relationship is created. If a deadline is running, see a lawyer or a community legal centre.</p>
+<p>Legislation is reproduced from legislation.wa.gov.au under Creative Commons Attribution 4.0. It is not the official version. The State of Western Australia and the Parliamentary Counsel's Office accept no responsibility for the accuracy of this reproduction.</p>
+<h3>Terms of use</h3>
+<p>Use the site as you find it. Content may be wrong, out of date, or incomplete. Verify against the official text before acting. The operator is not liable for loss arising from reliance on the site.</p>
+<p>Quotes are reproduced under the CC BY 4.0 licence. Anything else here may be reused with attribution.</p>
+<h3>Privacy</h3>
+<p>Notes, posts, events and your API key are stored in your browser only, in localStorage. They are not sent to a server except the single API call when you press Ask.</p>
+<p>Clearing your browser data deletes them. Use Export in Settings for a copy. There are no cookies, no analytics and no tracking.</p>
+<p>Do not put anything confidential in a post until accounts exist.</p>
+<h3>Moderation</h3>
+<p>Community posts are stored locally, so moderation is by deletion. Keep it to the law, keep it civil, and do not post identifying details about a live matter you are a party to.</p>
+<p>Advertising, referral links and repeated cross-posting will be trimmed.</p>
+</div>
+
+<div class="pane" id="p-set">
+<h2>Settings</h2>
+<p class="count">Saved in this browser only. Nothing is sent anywhere except the API call when you press Ask.</p>
+<h3>Venice API key</h3>
+<input id="key" placeholder="paste key">
+<button class="btn" id="ksave">Save key</button>
+<p id="kmsg" class="count"></p>
+<h3>Your data</h3>
+<button class="btn ghost" id="exp">Export all as JSON</button>
+<button class="btn ghost" id="wipe">Delete everything</button>
+<p id="saved" class="count"></p>
+</div>
+
+<div class="foot">
+<p>General legal information only, not legal advice. Verify every quote at <a href="https://www.legislation.wa.gov.au/" target="_blank" rel="noopener">legislation.wa.gov.au</a>. If a deadline runs, contact a lawyer or community legal centre.</p>
+<p><b>Currency.</b> Traffic: Road Traffic Act 1974 14-t0-00, 10 Jan 2025. Tenancy: Residential Tenancies Act 1987 07-a0-01, 29 Apr 2026. Family violence: Restraining Orders Act 1997 05-u0-01, 25 Sep 2025. Bail: Bail Act 1982 09-z0-00, 18 Dec 2024. Consumer: Australian Consumer Law (WA) 00-b0-00, 27 Nov 2025. Work: Industrial Relations Act 1979 16-o0-00, 1 Dec 2026. Debt: Civil Judgments Enforcement Act 2004 02-i0-00, 1 Jul 2022. Criminal: Criminal Procedure Act 2004 03-r0-01, 25 Sep 2025.</p>
+<p>Tenancy caveat: the 2024 amendments commenced in stages. Sections 99 to 101 carry the transitional rules. A fixed term lease begun before 29 Jul 2024 keeps the old rent-increase rule until that term ends, and a pre-commencement rent notice that does not meet the new section 30 has no effect.</p>
+<p>Charitable collection licence required, Charitable Collections Act 1946 s 6(1). <button class="top-btn" id="totop">Back to top</button></p>
+</div>
+</main>
+
+<script>
+const AREAS=[
+["traffic","Pulled over or fined","Licences, drink and drug driving, speeding, crashes."],
+["tenancy","Renting trouble","Bonds, repairs, entry, rent rises, pets, ending a lease."],
+["consumer","Bought something dud","Refunds, misleading conduct, car dealers, repairs."],
+["family","Family violence","FVROs, police orders, what the court can order."],
+["bail","Arrested or on bail","Bail, surety, breaches, first appearance."],
+["work","Job trouble","Dismissal, unpaid wages, leave, safety."],
+["debt","Owed money or chased","Judgments, seizure and sale, earnings appropriation."],
+["criminal","Charged with an offence","Arrest, charges, court dates, pleas, penalties."]];
+
+const COMP={
+rta:["Road Traffic Act 1974","14-t0-00","10 Jan 2025","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated"],
+rtc:["Road Traffic Code 2000","00-a0-00","1 Jan 2021","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s257.html&view=consolidated"],
+rtaa:["Road Traffic (Administration) Act 2008","08-e0-00","7 Oct 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146690.html&view=consolidated"],
+fpi:["Fines, Penalties and Infringement Notices Enforcement Act 1994","94-e0-00","7 Oct 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a277.html&view=consolidated"],
+rta1987:["Residential Tenancies Act 1987","07-a0-01","29 Apr 2026","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated"],
+acl:["Australian Consumer Law (WA)","00-b0-00","27 Nov 2025","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated"],
+fta:["Fair Trading Act 2010","02-m0-01","25 Sep 2025","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146804.html&view=consolidated"],
+roa:["Restraining Orders Act 1997","05-u0-01","25 Sep 2025","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated"],
+bail:["Bail Act 1982","09-z0-00","18 Dec 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated"],
+ira:["Industrial Relations Act 1979","16-o0-00","1 Dec 2026","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a380.html&view=consolidated"],
+cje:["Civil Judgments Enforcement Act 2004","02-i0-00","1 Jul 2022","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9237.html&view=consolidated"],
+crim:["Criminal Procedure Act 2004","03-r0-01","25 Sep 2025","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9284.html&view=consolidated"]};
+
+const RAW=[
+["traffic","rta","s 49","Driving without a licence","A person who drives a motor vehicle on a road without being authorised to do so commits an offence.","Driving unlicensed. The penalty rises sharply with aggravation.","Driving a class you are not endorsed for is still unlicensed."],
+["traffic","rta","s 49AB","What counts as aggravation","the person was driving the vehicle concerned on a road at a speed that exceeded the speed limit applicable to the vehicle, or the length of road where the driving occurred, by 30 km/h or more","Aggravation covers 30 km/h or more over, no owner consent, never licensed, disqualified, and fleeing police.","The old figure was 45 km/h. It is now 30."],
+["traffic","rta","s 60","Reckless driving","A person who drives a motor vehicle on a road in a manner (including speed) that is inherently dangerous or that is dangerous to the public or any person commits an offence.","About manner, not result.","Reckless sits below dangerous driving but well above careless."],
+["traffic","rta","s 60B","Penalties for reckless driving","First offence: 120 PU or 9 months imprisonment, and disqualification for not less than 6 months. Second offence: 180 PU or 9 months, and disqualification for not less than 12 months. Third or subsequent offence: 240 PU or 12 months, and permanent disqualification.","Escaping police pursuit makes it a crime carrying 5 years, with a mandatory minimum 6 months that cannot be suspended.","A third offence means permanent disqualification."],
+["traffic","rta","s 61","Dangerous driving","A person who drives a motor vehicle on a road at a speed or in a manner that is dangerous to the public, having regard to all the circumstances, commits an offence.","The middle rung. First offence 60 PU; a second 120 PU or 9 months plus 12 months disqualification.","Danger is judged on the public risk, not on whether a crash happened."],
+["traffic","rta","s 62","Careless driving","A person who drives a motor vehicle on a road without due care and attention commits an offence. Penalty: 30 PU.","The bottom rung and the most common charge after a bingle.","Not about danger, only about falling short of reasonable care."],
+["traffic","rta","s 63","Driving under the influence","A person who drives a motor vehicle on a road while under the influence of alcohol, drugs, or both, to such an extent as to be incapable of exercising proper control over the vehicle commits an offence.","The most serious drink-driving charge and it does not depend on a reading. A BAC of 0.15 or above is deemed incapable of proper control. First offence 34 to 75 PU and at least 10 months disqualification.","A reading is not needed. The officer's observation of your driving and demeanour is the evidence."],
+["traffic","rta","s 64","Driving at 0.08 or above","A person who drives a motor vehicle on a road while the concentration of alcohol in the person's blood is 0.08 g or more per 100 mL commits an offence.","The table sets minimum and maximum fines by band. At 0.13 or above a first offence starts at 23 PU and 9 months disqualification.","The band you land in sets the floor, so the reading matters to the outcome."],
+["traffic","rta","s 64AA","Driving at 0.05 or above","A person who drives a motor vehicle on a road while the concentration of alcohol in the person's blood is 0.05 g or more per 100 mL commits an offence.","First offence is a fine of up to 25 PU. Later offences move to the table, from 30 PU with disqualification.","0.05 is the general limit. Between 0.05 and 0.08 the charge is this one, not s 64."],
+["traffic","rta","s 64A","Novice and special licence holders at 0.02","A person who drives a motor vehicle on a road while the concentration of alcohol in the person's blood is 0.02 g or more per 100 mL commits an offence.","Applies to learner and provisional drivers, recently disqualified drivers, extraordinary licence holders, and drivers of buses, heavy vehicles and dangerous goods. 8 to 15 PU and at least 3 months disqualification.","One stubbie can put a provisional driver over. There is no grace band."],
+["traffic","rta","s 64AB","Driving impaired by drugs","A person who drives a motor vehicle on a road while impaired by a drug commits an offence.","Same penalty ladder as drink driving. A therapeutic drug defence is available.","The roadside test is a screening test. The confirmatory sample is what the charge rests on."],
+["traffic","rta","s 106A","Disqualification cannot be discounted","If a person is convicted of an offence to which this section applies, the court must, in addition to any other penalty, order that the person be disqualified from holding or obtaining a driver's licence.","The court has no discretion to go below the mandatory minimum for mitigation.","Any disqualification already served under an infringement notice is deducted."],
+["traffic","rta","s 54","Failing to stop after an injury crash","The driver of a vehicle involved in an incident occasioning bodily harm to a person must stop the vehicle immediately after the incident and ensure that all practical and reasonable steps are taken to ensure the person receives all necessary medical treatment.","You must stop, help, and give your details.","Leaving the scene of an injury crash is a separate offence from the driving that caused it."],
+["traffic","rta","s 56","Reporting a crash to police","The driver of a vehicle involved in an incident occasioning bodily harm or property damage must report the incident to a police officer.","Report as soon as practicable.","Property damage alone still requires a report if details were not exchanged."],
+["traffic","rta","s 59","Dangerous driving causing death or grievous bodily harm","If a person drives a motor vehicle on a road at a speed or in a manner that is dangerous to the public and by doing so causes the death of, or grievous bodily harm to, another person, the person commits a crime.","Maximum 10 years, or 20 if under the influence or escaping pursuit.","Summary conviction carries 12 months and a minimum 2 years disqualification."],
+["traffic","rta","s 59A","Dangerous driving causing bodily harm","If a person drives a motor vehicle on a road at a speed or in a manner that is dangerous to the public and by doing so causes bodily harm to another person, the person commits an offence.","Lesser harm, still serious. Maximum 6 years, or 9 with aggravation.","Bodily harm includes any hurt or injury that interferes with health or comfort."],
+["traffic","rtc","r 11","Obeying a police officer","A person must obey a direction given by a police officer or an authorised officer in the control of traffic.","A lawful direction from an officer overrides a sign or light.","Failing to obey is an offence on its own."],
+["traffic","rtc","r 40","Speed limits","A driver must not drive at a speed over the speed limit applying to the driver for the length of road where the driver is driving.","The limit is whatever the sign says, or the default for the road type.","Camera fines are issued under the Road Traffic (Administration) Act, not the Code."],
+["traffic","rtc","r 109","Red lights","A driver approaching or at traffic lights showing a red circle must stop.","Entering on red is an offence.","A turn on red is only allowed where a sign permits it."],
+["traffic","rtc","r 265","Using a mobile phone","A driver must not use a mobile phone while the vehicle is moving, or is stationary but not parked, unless the phone is being used in a manner permitted by the regulations.","Holding the phone is the giveaway.","Learner and provisional drivers cannot use a phone hands-free at all, including for navigation, unless it is secured in a mount."],
+["traffic","rtaa","s 89","Infringement notices","An authorised officer who has reason to believe that a person has committed a prescribed offence may give the person an infringement notice for the alleged offence.","A notice is an allegation, not a conviction.","You can pay it, or elect to take it to court."],
+["traffic","rtaa","s 91","What a notice must contain","An infringement notice must identify the alleged offence and contain the prescribed information.","If the notice is defective it can be withdrawn and reissued.","A defect alone rarely wins an appeal."],
+["traffic","rtaa","s 97","Paying the modified penalty","The modified penalty is payable within the period specified in the notice.","Paying is an admission for demerit point purposes but not a conviction.","Pay by the date or the matter escalates to the Fines Enforcement Registry."],
+["traffic","rtaa","s 101","Electing to go to court","A person may elect to have the alleged offence dealt with by a court.","Elect before the due date.","If you lose, the court can impose more than the modified penalty plus costs."],
+["traffic","fpi","s 20","When a fine becomes enforceable","If an infringement notice is not dealt with within the prescribed period, the amount becomes payable to the Registrar.","Unpaid fines are registered and enforcement starts.","This is where licence suspension and seizure come from."],
+["traffic","fpi","s 21","Licence suspension for unpaid fines","The Registrar may suspend the person's driver's licence.","Suspension can happen without a court appearance.","A payment arrangement stops it, but only once it is in place."],
+["tenancy","rta1987","s 26B","Retaliatory action","the tenant may apply to a competent court for relief in relation to the lessor's action alleged by the tenant to be retaliatory action","If the landlord retaliates for you asking for repairs or complaining, the court can set the action aside and award compensation.","If you complained within the last 6 months, the burden shifts to the landlord to prove it was not retaliatory."],
+["tenancy","rta1987","s 27B","Information the landlord must give","the lessor must give the tenant the prescribed information before the tenant enters into the agreement","Missing prescribed information can let you end the agreement.","Ask for it in writing before you sign anything."],
+["tenancy","rta1987","s 27C","Condition report","the lessor must prepare a report describing the condition of the premises, with reasonable detail, and give two copies to the tenant","Photograph everything at the start.","The condition report is the main evidence at a bond dispute. Return your copy with comments within 7 days."],
+["tenancy","rta1987","s 29","Bond","the lessor must not require or receive an amount as a bond that exceeds 4 weeks rent, plus any amount for a pet","The bond goes to the Bond Administrator, not the landlord.","Always get a receipt and keep the bond form. A pet bond is capped separately."],
+["tenancy","rta1987","s 30","Rent increases","the lessor must give the tenant at least 60 days written notice of an increase in rent, and at least 12 months must have passed since the last increase","Sixty days in writing, and once a year at most.","Notice that does not comply buys you time. Rent cannot go up mid fixed term unless the agreement allows it."],
+["tenancy","rta1987","s 42","Cleanliness and repairs","it is a term of every residential tenancy agreement that the lessor must keep the premises in a reasonable state of repair","Repairs are a legal term of the lease, not a favour.","Report faults in writing and keep the messages."],
+["tenancy","rta1987","s 43","Urgent repairs","the lessor must ensure that urgent repairs are carried out by a suitable repairer as soon as practicable after notification","Urgent means burst pipes, gas leaks, blocked toilets, failed hot water, and anything making the place unsafe.","The Act sets 24 and 48 hour periods for prescribed urgent items. If the landlord does not act you may arrange it and claim the cost."],
+["tenancy","rta1987","s 44","Quiet enjoyment","it is a term of every residential tenancy agreement that the tenant is to have quiet enjoyment of the premises without interruption by the lessor","The landlord cannot turn up unannounced or interfere with your peace, comfort or privacy.","Quiet enjoyment does not mean silence. It means non-interference."],
+["tenancy","rta1987","s 45","Security","it is a term of every residential tenancy agreement that the lessor must provide and maintain such means to ensure that the residential premises are reasonably secure as are prescribed","Locks must work and cannot be changed without consent.","A broken lock is a repair, not a tenant cost."],
+["tenancy","rta1987","s 46","Entry by the landlord","the lessor may enter the premises at any reasonable time, but not more than 4 times in any period of 12 months, after giving the tenant at least 7 days written notice","Seven days written notice, and four routine inspections a year at most.","Emergency entry needs no notice. A sales inspection is a different category with its own rules."],
+["tenancy","rta1987","s 50A","Pets","a tenant may keep an animal at the residential premises if the lessor has agreed, or if the tenant has followed the prescribed process and the lessor has not refused in writing","Pets are now presumed allowed unless the landlord refuses in the prescribed way.","A refusal must be in writing and on prescribed grounds, and can be challenged."],
+["tenancy","rta1987","s 59E","Interference with possession","a person must not, without lawful authority, interfere with the tenant's possession of the premises","This is the offence behind a lockout.","Penalty applies. Changing the locks on a tenant is the usual example."],
+["tenancy","rta1987","s 62","Landlord notice to end for breach","the lessor may give the tenant a notice of termination for failure to comply with the agreement, and must give 14 days to remedy the breach and 7 days to vacate","Fourteen days to fix it, then seven to leave.","If you fix the breach inside the 14 days the notice falls away."],
+["tenancy","rta1987","s 64","Landlord notice without a ground","the lessor may give the tenant a notice of termination without specifying a ground, expiring on a day that is at least 60 days after the notice is given","Sixty days, no reason needed.","A no-ground notice cannot be given during a fixed term."],
+["tenancy","rta1987","s 68","Tenant notice to end","the tenant may give the lessor a notice of termination without specifying a ground, expiring on a day that is at least 21 days after the notice is given","Twenty-one days.","Breaking a fixed term early can still expose you to reletting costs and rent to the end of the term."],
+["tenancy","rta1987","s 70A","The end of a fixed term","the term of a residential tenancy agreement does not end on the expiry day unless the lessor or tenant has given a notice of termination of the agreement to the other party","A fixed lease does not end by itself.","Without a notice 30 days before the end, it rolls into a periodic tenancy on the same terms."],
+["tenancy","rta1987","s 71","Court application for possession","where a lessor gives notice of termination and the tenant fails to deliver up possession on the day specified, the lessor may within 30 days after that day apply to a competent court for an order terminating the agreement and an order for possession","The landlord must go to court to remove you.","The court can refuse the order if the notice was retaliatory or if you have fixed the breach."],
+["tenancy","rta1987","s 71AB","Leaving for family violence","a tenant may give to the lessor notice of termination of the tenant's interest in the residential tenancy agreement on the ground that the tenant or a dependant of the tenant is, during the tenancy period, likely to be subjected or exposed to family violence","Seven days notice, with one supporting document.","Accepted documents include an FVRO, a Family Court injunction, a prosecution notice, or a report from a prescribed professional."],
+["tenancy","rta1987","s 80","No eviction without a court order","No person shall except under an order of a competent court enter premises of which a person has possession as a tenant for the purpose of recovering possession","Only a court order removes you.","Penalty $20,000. A landlord changing the locks without an order is committing an offence."],
+["tenancy","rta1987","s 82E","Tenancy databases","a lessor, lessor's agent or database operator must not list personal information about a person in a residential tenancy database unless the person was named as a tenant in an agreement that has ended, and the person has breached the agreement","Listing is limited to real breaches.","You must be given 14 days to dispute before listing. Listings drop off after 3 years."],
+["tenancy","rta1987","s 99","Fixed terms that started before the change","this section applies to an agreement for a fixed term if the agreement was entered into, or last renewed or extended, before commencement and the current term ends after commencement, and section 30 as in force before commencement continues to apply until the end of the current term","A fixed term lease signed before 29 July 2024 keeps the old rent rule until that term runs out.","Commencement here means the day section 25 of the 2024 amendment commenced, which was 29 July 2024. A renewal or extension after that date resets you into the new rule."],
+["tenancy","rta1987","s 100","Periodic leases in force at the change","this section applies to an agreement in force on commencement other than one to which section 99 applies, sections 30 and 31A as in force from commencement apply, and a rent increase notice given before commencement has no effect if it does not comply with that section as in force from commencement","On a periodic lease the new rule applies from day one, and a defective old notice is void.","Void means you keep paying the old rent. A landlord who wants the increase must give fresh compliant notice."],
+["tenancy","rta1987","s 101","Bond release after the change","Part 5A applies to agreements in force on commencement, and the bond administrator and courts may continue dealing with applications made before commencement as if the 2024 Act had not been enacted","New bond release process for everything from commencement, old applications continue under the old process.","Part 5A puts bond release decisions with the Commissioner. A dispute started before the change stays on the old track."],
+["consumer","acl","s 3","Who counts as a consumer","a person is taken to have acquired particular goods as a consumer if, and only if: (a) the amount paid or payable for the goods did not exceed $40,000; or (b) the goods were of a kind ordinarily acquired for personal, domestic or household use or consumption; or (c) the goods consisted of a vehicle or trailer acquired for use principally in the transport of goods on public roads","The guarantees only protect a consumer. Most household purchases pass on the kind of goods alone, whatever the price.","Section 3(2) removes you if you bought for re-supply, or for use in producing, manufacturing, repairing or treating other goods."],
+["consumer","acl","s 3(10)","You are presumed to be a consumer","a person is presumed to have acquired goods or services as a consumer unless the contrary is established","The seller carries the burden, not you.","Use this when a dealer says the guarantees do not apply because you bought it for work."],
+["consumer","acl","s 5","Donations are not a supply","a donation of goods or services is not a supply of goods or services unless the donation is for promotional purposes","Giving money to a charity does not make you a consumer of anything.","A paid ticket or raffle entry is a supply."],
+["consumer","acl","s 18","Misleading conduct","A person must not, in trade or commerce, engage in conduct that is misleading or deceptive or is likely to mislead or deceive.","The widest consumer provision in the country. It reaches advertising, quotes, sales talk, silence and the overall impression.","It needs a person in trade or commerce, so a private sale is outside it. No loss has to be proved first."],
+["consumer","acl","s 21","Unconscionable conduct","A person must not, in trade or commerce, in connection with the supply or possible supply of goods or services to a person, engage in conduct that is, in all the circumstances, unconscionable","The provision for pressure, fine print and exploiting a disadvantage.","Section 22 lists what the court weighs, including bargaining strength and whether conditions were explained."],
+["consumer","acl","s 23","Unfair contract terms","A term of a consumer contract or small business contract is void if: (a) the term is unfair; and (b) the contract is a standard form contract","An unfair term is struck out and the rest of the contract stands.","Since 9 November 2023 this covers small business too, and the court can declare a term unfair and stop a party relying on it."],
+["consumer","acl","s 24","What makes a term unfair","a term is unfair if: (a) it would cause a significant imbalance in the parties' rights and obligations; and (b) it is not reasonably necessary in order to protect the legitimate interests of the party advantaged by the term; and (c) it would cause detriment if it were applied","All three limbs must be met.","Section 24(4) presumes a term is not reasonably necessary unless the advantaged party proves otherwise."],
+["consumer","acl","s 25","Terms that are often unfair","Examples of terms that may be unfair are: (a) a term that permits one party but not another to avoid or limit performance of the contract; (b) a term that permits one party but not another to terminate the contract; (c) a term that penalises one party but not another for a breach","Unilateral escape clauses, one-sided termination rights and one-sided penalties.","The list is not exhaustive. Section 26 excludes the upfront price and anything required by law."],
+["consumer","acl","s 27","Standard form contracts","If a party alleges that a contract is a standard form contract, it is presumed to be a standard form contract unless another party proves otherwise","The business has to prove the contract was negotiated, not the customer.","Section 27(2) has the court look at bargaining power, whether terms were negotiable, and the format of the document."],
+["consumer","acl","s 54(1)","Acceptable quality","If: (a) a person supplies, in trade or commerce, goods to a consumer; and (b) the supply does not occur by way of sale by auction; there is a guarantee that the goods are of acceptable quality.","Goods must be fit for their ordinary purposes, acceptable in appearance and finish, free from defects, safe and durable.","Auction sales are excluded outright, including a dealer auction. A private sale is excluded because it is not in trade or commerce."],
+["consumer","acl","s 54(2)","How acceptable quality is judged","Goods are of acceptable quality if they are as fit, acceptable in appearance and finish, free from defects, safe and durable as a reasonable consumer fully acquainted with the state and condition of the goods, including any hidden defects, would regard as acceptable","The standard is a reasonable consumer who knows everything about the item.","The court weighs the nature of the goods, the price, the packaging and label, and any representation made. Cheap is not exempt, but price lowers the bar."],
+["consumer","acl","s 54(4)-(5)","Faults you were told about","the goods are taken to be of acceptable quality if the only reason or reasons why they are not of acceptable quality were specifically drawn to the consumer's attention before the consumer agreed to the supply","A disclosed fault cannot be complained about afterwards.","It must be the only reason, and it must be specific. As is or seconds on its own is usually too vague. A notice displayed with the goods counts."],
+["consumer","acl","s 54(7)","If you inspected it first","the goods are also taken to be of acceptable quality if the consumer examined the goods before agreeing to the supply, and the examination ought reasonably to have revealed that the goods were not of acceptable quality","Looking the item over can cost you the guarantee for anything a proper look would have shown.","It only covers what the examination ought to reveal. A hidden fault still breaches the guarantee."],
+["consumer","acl","s 55(1)","Fitness for a purpose you disclosed","If: (a) a person supplies, in trade or commerce, goods to a consumer; and (b) the supply does not occur by way of sale by auction; there is a guarantee that the goods are reasonably fit for any disclosed purpose, and for any purpose for which the supplier represents that they are reasonably fit","If you told the seller what you needed it to do and it does not do it, the guarantee is breached.","Auction sales are excluded here too. The purpose does not have to be the ordinary one for that kind of goods."],
+["consumer","acl","s 55(3)","When the guarantee falls away","the guarantee does not apply if the circumstances show that the consumer did not rely on the supplier's skill or judgement, or it was unreasonable for the consumer to do so","If you specified the exact model yourself and did not ask for advice, you may have no claim under this section.","You are better off under section 54 in that case, which does not depend on reliance."],
+["consumer","acl","s 56","Matching description","If a person supplies, in trade or commerce, goods to a consumer by description, there is a guarantee that the goods correspond with the description","What is advertised is what must arrive.","A different model, capacity, year or spec is a breach even if it works perfectly."],
+["consumer","acl","s 57","Sale by sample","there is a guarantee that the goods correspond with the sample or demonstration model in quality, state or condition, that the consumer will have a reasonable opportunity to compare the goods with the sample, and that the goods are free from any defect that would not be apparent on reasonable examination of the sample","The floor model sets the standard for the one delivered.","Section 57(2) lets the parties agree to displace this guarantee, so check the contract."],
+["consumer","acl","s 58","Repair and spare parts","there is a guarantee that the manufacturer will take reasonable action to ensure that facilities for the repair of the goods, and parts for the goods, are reasonably available for a reasonable period after the goods are so supplied","Applies to goods of a kind ordinarily acquired for personal, domestic or household use.","This one binds the manufacturer, not the retailer. Section 58(2) lets the manufacturer limit it to a stated period."],
+["consumer","acl","s 59","Express warranties","there is a guarantee that the supplier will comply with any express warranty given or made by the supplier in relation to the goods","A promise in the paperwork is enforceable, not just the statutory guarantees.","Section 59(2) puts the same obligation on a manufacturer for its own warranties. An express warranty adds to the guarantees, it does not replace them."],
+["consumer","acl","s 60","Due care and skill in services","If a person supplies, in trade or commerce, services to a consumer, there is a guarantee that the services will be rendered with due care and skill","Covers trades, repairs, and professional services supplied to consumers.","The standard is the skill of a competent practitioner in that field, not best efforts."],
+["consumer","acl","s 61","Services fit for the purpose you gave","there is a guarantee that the services, and any product resulting from the services, will be reasonably fit for that purpose","If you explained the result you needed and it is not achieved, the guarantee is breached.","Section 61(3) removes it where you did not rely on the supplier's skill, or it was unreasonable to."],
+["consumer","acl","s 62","Services within a reasonable time","If the time for the supply of the services is not fixed by the contract, and the consumer did not agree to a delay, there is a guarantee that the services will be supplied within a reasonable time","Where no date was agreed, the work must be done within a reasonable time.","Reasonable depends on the job. A month of silence on a bathroom renovation is a different thing to a month on a bespoke cabinet."],
+["consumer","acl","s 64","No contracting out","A term of a contract is void to the extent that the term purports to exclude, restrict or modify, or has the effect of excluding, restricting or modifying the application of all or any of the provisions of this Division, the exercise of a right conferred by such a provision, or any liability of the supplier for a failure to comply","No refunds, no exchanges and sold as seen signs are largely meaningless.","A term that claims to do this is void, not the whole contract. The guarantee still runs."],
+["consumer","acl","s 64A","Limiting liability on business sales","If a person supplies goods to a person otherwise than as a consumer, and the supply is not a supply of goods of a kind ordinarily acquired for personal, domestic or household use, the supplier's liability for a failure to comply with a guarantee is limited to the cost of replacing the goods, or of obtaining equivalent goods, or of having the goods repaired","Business-to-business supply of non-household goods can be capped by contract.","A vehicle or trailer acquired for use principally in transporting goods on public roads is also inside this cap."],
+["consumer","acl","s 73","Hours a salesperson may call","A dealer must not call on a consumer for the purpose of negotiating an unsolicited consumer agreement at any time outside the following: (a) on a day that is not a Saturday, Sunday or public holiday, before 9 am or after 6 pm; (b) on a Saturday, before 9 am or after 5 pm; (c) on a Sunday or public holiday, at any time","Door-to-door and cold-call selling is confined to weekday business hours and Saturday daytime.","A call outside these hours extends your cancellation period from ten business days to three months."],
+["consumer","acl","s 82","Cancelling a door-to-door sale","the termination period ends at the end of the tenth business day after the day on which the agreement was made","You can cancel an unsolicited agreement in writing within ten business days, for any reason, and get a full refund.","The period stretches to three months for hours or disclosure breaches, and to six months if the agreement itself was defective. The dealer must not supply during the period unless you ask."],
+["consumer","acl","s 96","Lay-by","a lay-by agreement is an agreement for the supply of goods under which the consumer makes payments in 2 or more instalments, the goods are not delivered until the whole of the price is paid, and the consumer may terminate the agreement at any time before delivery","Lay-by is a regulated consumer contract, not a favour.","Section 97 covers termination by either side, and section 98 sets what happens to the payments."],
+["consumer","acl","s 99","What a lay-by can cost to cancel","a party to a lay-by agreement that is terminated under section 97 may impose a termination charge, but the charge must not exceed the reasonable costs of the supplier in connection with the agreement","The seller can keep its actual costs, not a flat penalty.","A charge that is a percentage of the price regardless of cost is open to challenge. Get the breakdown in writing."],
+["consumer","acl","s 99B","Gift cards last three years","the supplier of a gift card must ensure that the gift card is redeemable for at least 3 years after the day on which it is supplied","Three years minimum, and the expiry date must be shown prominently on the card.","Excluded cards include those supplied as a bonus or reward, donated to a charity, and cards for a single good or service."],
+["consumer","acl","s 99D","No fees after you buy a gift card","the supplier of a gift card must not charge a fee for the redemption of the gift card, or for the activation or ongoing use of the gift card, after the card is supplied","Post-purchase fees that eat the balance are banned.","A fee for replacing a lost card is still allowed."],
+["consumer","acl","s 100","Receipts","A supplier must provide a proof of transaction for a supply of goods or services to a consumer if the consideration for the supply is $75 or more","Over $75 you are entitled to a receipt, within 7 days.","It can be electronic. Keep it, because it is the first thing Consumer Protection and the court will ask for."],
+["consumer","acl","s 259","Your remedies against the seller","If the failure to comply with the guarantee cannot be remedied or is a major failure, the consumer may notify the supplier that the consumer rejects the goods and of the ground or grounds for the rejection, or by action against the supplier recover compensation for any reduction in the value of the goods below the price paid","For a major failure you choose: reject for a refund or replacement, or keep the goods and claim the drop in value.","The seller cannot insist on repair instead. If the failure is minor, section 259(2) applies and the seller chooses how to fix it."],
+["consumer","acl","s 260","What makes a failure major","A failure to comply with a guarantee is a major failure if: (a) the goods would not have been acquired by a reasonable consumer fully acquainted with the nature and extent of the failure; or (b) the goods depart in one or more significant respects from the description or sample; or (c) the goods are substantially unfit for a purpose for which goods of the same kind are commonly supplied and cannot easily and within a reasonable time be remedied to make them fit","This is the test for a refund on the spot.","Repeated failed repairs point to a major failure. Keep every repair docket."],
+["consumer","acl","s 261","If the failure is minor","If the failure to comply with the guarantee can be remedied and is not a major failure, the consumer may require the supplier to remedy the failure within a reasonable time","For a minor failure the seller picks repair, replacement or refund.","If the seller refuses or takes too long, you may have it remedied elsewhere and recover the cost, or reject the goods."],
+["consumer","acl","s 262","Time to reject","The consumer may exercise the right to reject goods by notice given to the supplier or to the manufacturer within the rejection period","Rejection must be notified, and quickly.","The rejection period runs from supply and depends on the goods. A fault appearing much later may be wear and tear."],
+["consumer","acl","s 263","After you reject","If the consumer rejects the goods, the supplier must, within a reasonable time, refund any money paid, or replace the goods","The refund is the full price paid, not a credit note.","You must return the goods unless that is impossible or too costly, and must not damage them further."],
+["consumer","acl","s 267","Remedies against a service supplier","If services are not in compliance with a guarantee, the consumer may bring an action against the supplier for damages, or for the cost of remedying the failure","For services the remedy is damages or the cost of getting it fixed properly elsewhere.","Section 268 sets the major failure test for services, and section 269 lets you terminate the contract."],
+["consumer","acl","s 224","Penalties","a body corporate that contravenes a provision of this Schedule is liable to a pecuniary penalty not exceeding the greater of: (a) $50,000,000; (b) if the court can determine the value of the benefit, 3 times that value; (c) if the court cannot, 30% of the body corporate's adjusted turnover during the breach turnover period","Penalties are now turnover-scaled for companies.","For an individual the cap is $2,500,000. Penalties go to the Commonwealth, so also sue for your own loss."],
+["consumer","fta","s 19","How the ACL applies in WA","Under s 19(1) the ACL text consists of Schedule 2 to the Competition and Consumer Act 2010 (Cth) as in force on 1 June 2021 as amended, plus the s 139G regulations","The Australian Consumer Law (WA) is a WA Act that applies Commonwealth consumer text.","Complaints go to Consumer Protection WA on 1300 30 40 54, or to the Magistrates Court. The ACL (WA) is its own instrument, not a schedule to the Fair Trading Act."],
+["family","roa","s 5A","Meaning of family violence","Family violence includes violence, or a pattern of behaviour, by a person to another person that causes that other person to fear personal injury, or that causes that other person to fear damage to property.","A course of conduct counts, not just single acts.","The 2024 amendment added or pattern of behaviour, so a course of conduct counts even where no single act does."],
+["family","roa","s 6","Grounds for an order","The court may make a restraining order if satisfied that the respondent has committed family violence against the person and is likely again to commit family violence against the person.","Past violence plus a likelihood of more.","One incident can be enough if the court is satisfied of the risk."],
+["family","roa","s 11A","Family violence restraining order","An FVRO is a restraining order made in favour of a person who is or was in a family relationship with the person bound.","FVROs replaced VROs in 2017.","The old name still appears in older documents and court lists."],
+["family","roa","s 12A","What an FVRO can prohibit","The order may prohibit the person bound from entering or remaining in a place, or from being within a specified distance of a place or person.","The court can also exclude the person from the home, stop contact, and cover children.","Breach is a criminal offence."],
+["family","roa","s 16A","Police orders","A police officer may make a police order in respect of a person if the officer is satisfied that the person is at risk.","A police order runs for 72 hours and does not need a court.","It buys time to apply for an FVRO."],
+["family","roa","s 31","Standard conditions","The order is taken to contain the standard conditions set out in the Act.","The person bound must not assault, threaten, or damage property, and must not breach the order.","These apply automatically, without the court spelling them out."],
+["family","roa","s 34","Duration","An FVRO remains in force for the period specified by the court.","A final order is usually two years, or longer if the court sets it.","A breach does not end the order."],
+["family","roa","s 44C","Breach of a restraining order","A person who contravenes a restraining order commits an offence.","Maximum 2 years and a fine, and it goes up if the breach involves violence or property damage.","Report every breach and keep the police reference."],
+["family","roa","s 49D","Mutual orders","The court may make a mutual order where each party is entitled to protection.","A mutual order does not follow automatically just because the other side filed one.","Ask for it, or you may end up bound by terms you never argued."],
+["family","roa","s 60","Applying for an FVRO","An application may be made by the person seeking to be protected, by a police officer, or by a child's parent or guardian.","Police can apply on your behalf, and this is common in serious matters.","Applications go to the Magistrates Court."],
+["family","roa","s 62","Service","A copy of the order must be served on the person bound.","The order binds the person once served, or once they are in court and told.","Service is what makes a breach chargeable."],
+["family","roa","s 69","Consent orders","The parties may consent to the making of a restraining order.","Consent is not an admission but it binds.","Read the conditions before agreeing."],
+["bail","bail","Sch 1 Pt C cl 1","Bail is at discretion, with stated questions","the grant or refusal of bail to an accused, other than a child, who is in custody awaiting an appearance in court before conviction for an offence shall be at the discretion of the judicial officer or authorised officer in whom jurisdiction is vested, and that discretion shall be exercised having regard to the following questions: whether the accused may fail to appear, commit an offence, endanger safety or welfare or property, or interfere with witnesses","Bail is not a right for an adult. The judicial officer weighs four risks, plus the need for the accused's own protection, the prosecutor's grounds, and prejudice to the trial.","The presumption of bail is not in s 6. Section 6 is only the arresting officer's duty. The test is in Schedule 1."],
+["bail","bail","Sch 1 Pt C cl 2","A child has a qualified right to bail","a child who is in custody awaiting an appearance in court before conviction for an offence is entitled to be released on bail","For a child bail is the starting point, not a discretion.","It is subject to the clauses on serious offences and to a responsible person undertaking."],
+["bail","bail","Sch 1 Pt C cl 3A","Serious offence while already on bail","bail must be refused unless the accused satisfies the judicial officer that there are exceptional reasons why the accused should not be kept in custody","If you were on bail or early release for a serious offence when the new offence is alleged, you must show exceptional reasons.","This is the clause that keeps people in. Ordinary hardship is not exceptional."],
+["bail","bail","Sch 1 Pt C cl 3C","Murder","bail must be refused unless the accused satisfies the judicial officer that there are exceptional reasons why the accused should not be kept in custody","Murder starts from refusal.","The same formula applies to high risk serious offenders, terrorism-linked accused, and repeat family violence offenders."],
+["bail","bail","Sch 1 Pt C cl 3F-3G","Family violence","for a family violence offence by a serial family violence offender, bail must be refused unless exceptional reasons are shown, and only a judicial officer may grant bail","Family violence has its own bail restrictions.","Where the accused is already bound by an FVRO for a category A offence, a justice cannot grant bail. It must be a judicial officer."],
+["bail","bail","s 6","The arresting officer must consider bail","an authorised officer who arrests a person shall consider whether the person should be released on bail","The first bail decision happens at the station.","The officer can release on bail or hold you for court. A refusal at the station is not the end of it."],
+["bail","bail","s 7","The court must consider bail anyway","every judicial officer who may thereafter order his detention or continued detention in custody before conviction for the offence is under a duty to consider the accused's case for bail, whether or not an application for bail is made by the accused or on his behalf","You do not have to apply. The court must turn its mind to it at every appearance.","This is why a silent accused still gets a bail decision."],
+["bail","bail","s 13","Who may grant bail","jurisdiction is vested in the officer specified for the court of appearance in Schedule 1 Part A, and must be exercised in accordance with Parts B to E","Jurisdiction depends on which court you are in.","Home detention and electronic monitoring conditions can only be imposed by a judicial officer."],
+["bail","bail","s 16","Arrest on a warrant","there is no entitlement to bail before being brought before a court or judicial officer as commanded by the warrant","A warrant arrest goes to court before bail is considered.","There is also no bail before the court where the warrant was issued for absconding, or for an offence against s 51."],
+["bail","bail","s 17","Conditions must fit the risk","conditions shall not be more onerous than required in the public interest to achieve the purpose for which they are imposed","Conditions must answer a risk, not punish.","Reporting, curfew, residence and no-contact are the common ones. They can be varied on application."],
+["bail","bail","s 28","The bail undertaking","the accused is not to be released unless the accused enters into, or is deemed to have entered into, a bail undertaking","The undertaking is a written promise to appear, to appear if late, and to obey the conditions.","Breaching the undertaking is the offence, not breaching bail in the abstract."],
+["bail","bail","s 51","Failing to comply with the undertaking","a person who, without reasonable cause, fails to appear in accordance with a bail undertaking commits an offence, penalty a fine of up to $10,000 or 3 years imprisonment, or both","Ten thousand dollars or three years.","The costs of finding and arresting you can be added. A reasonable cause, such as an ambulance, is a defence."],
+["bail","bail","s 59B","Warrant for an accused who absconds","the court may issue a warrant to arrest the accused and bring the accused before that court or a court of like jurisdiction","Absconding produces a warrant without a hearing.","Hand yourself in. A surrender is treated far better than an arrest."],
+["bail","bail","s 54-55","Revoking bail","the judicial officer may revoke bail and remand the accused in custody, or grant fresh bail","Breach or new charges can lead to revocation at a show cause hearing.","You are entitled to be heard. Bring the reason for the breach."],
+["bail","bail","s 37","Sureties get the paperwork","before a decision is made the proposed surety must receive a completed notice of the bail terms and conditions, prescribed information about a surety's rights and obligations, and a declaration form","A surety must be told what they are taking on.","The declaration must be completed before approval. A surety who was not told can argue the forfeiture."],
+["work","ira","s 23A(3)-(6)","What the Commission can order","the Commission may order the employer to reinstate the employee, to re-employ the employee, to pay remuneration lost, and, only if reinstatement or re-employment is impracticable, to pay compensation for loss or injury","Reinstatement comes first. Compensation is the fallback, not the default.","The Commission can also order continuity of employment, which preserves accrued leave and service."],
+["work","ira","s 23A(8)","The compensation cap","the amount ordered to be paid under subsection (6) is not to exceed 6 months' remuneration of the employee","Six months' pay is the ceiling.","Remuneration is worked out at an average rate, and the Commission may allow payment by instalments."],
+["work","ira","s 29(1)(c) and 29(2)(a)","The 28 day deadline","a referral under subsection (1)(c) must be made no later than 28 days after the day on which the employee's employment is terminated","Twenty-eight calendar days from the day the employment ended, not the day you were told.","Miss it and the claim is usually dead. Lodge first, argue merits later."],
+["work","ira","s 29(3)","Extending the deadline","the Commission may accept a referral that is out of time if the Commission considers that it would be unfair not to do so","The deadline can be extended, but only by the Commission and only for unfairness.","Hospital, incarceration and a late-discovered ground are the usual arguments. Do not rely on it."],
+["work","ira","s 29AA","When the claim cannot be determined","a claim cannot be determined if the employee's salary exceeds the prescribed amount and no industrial instrument applies to the employment","Over the prescribed amount with no award or agreement and the state route is closed.","The prescribed amount is $90,000 a year, or the figure set by regulation. A federal claim or a contract claim may still be open."],
+["work","ira","s 27(1)(c)","No costs for lawyers","the Commission may order costs, but so that no costs are allowed for the services of any legal practitioner or agent","You are not priced out, but you cannot recover your lawyer either.","Representation is by leave and is usually only allowed where the matter is complex."],
+["work","ira","s 83B","Enforcing an unfair dismissal order","if the employer contravenes an order made under section 23A, the court may order the employer to pay compensation","An order is not self-enforcing. Breach goes back to the court.","Compensation on enforcement runs between 6 and 12 months' remuneration."],
+["work","ira","s 83A","Unpaid wages and superannuation","the court must order payment of the amount of the unpaid monetary entitlement, and of any unpaid superannuation contributions","Unpaid wages are recovered by order, not by asking.","Limited to amounts falling due in the 6 years before proceedings, under s 82A."],
+["work","ira","s 84Q","Compliance notices for unpaid wages","an industrial inspector may issue a compliance notice requiring the employer to calculate and pay unpaid monetary entitlements","A free inspector can compel payment without a lawyer.","Breach of a compliance notice is enforceable in court. Start here before filing."],
+["work","ira","s 96C","Discrimination for union membership","an employer must not discriminate against an employee because of membership or non-membership of an organisation, and contravention is an offence","Union membership cannot cost you a job or a shift.","This sits in Part VIA, ss 96A to 96L. Section 83C is about costs, not membership."],
+["work","ira","s 7(1)","Redundancy","redundancy is dealt with as an industrial matter","There is no separate redundancy section in the state Act.","A genuine redundancy can still be an unfair dismissal if the process was a sham or redeployment was not considered. It goes through section 23A like any other claim."],
+["debt","cje","s 26","Means inquiry","a means inquiry is an inquiry by the court into the judgment debtor's means, held to decide what enforcement order should be made","A hearing about what you own, earn and owe.","Bring income, expenses, bank statements and a written offer. Missing it can lead to a warrant."],
+["debt","cje","s 21(1)","The means inquiry comes first","a time for payment order, an instalment order, or an earnings appropriation order may only be made at or after a means inquiry","The inquiry is the gateway to the payment orders.","A property seizure order is different and can be applied for without an inquiry."],
+["debt","cje","s 32","Time for payment order","the court may make a time for payment order allowing the judgment debtor a period within which to pay the judgment debt","One deadline to pay in full, extended.","Ask before enforcement starts. An order you can keep to beats an order you cannot."],
+["debt","cje","s 33","Instalment order","the court may make an instalment order allowing the judgment debtor to pay the judgment debt by instalments","Regular payments instead of one lump.","This is the order that matters for a wage. Defaulting on it opens the door to earnings appropriation."],
+["debt","cje","s 35","Earnings appropriation order","an earnings appropriation order must not be made unless an instalment order has been made in respect of the judgment debt and has been disobeyed and cancelled","The old name was garnishee. Your employer is served and deducts before you are paid.","The sequence is fixed: instalment order, default, cancellation, then appropriation. It can only be addressed to one payer at a time."],
+["debt","cje","s 59","Property (seizure and sale) order","the court may issue a property (seizure and sale) order authorising the sheriff to seize and sell the judgment debtor's property","The Sheriff attends and takes goods, then sells them.","This is the step people mean by bailiffs. It does not need a means inquiry first."],
+["debt","cje","s 76","What cannot be seized","property held in trust for another, wearing apparel and personal items, household property, and property used to earn income by personal exertion up to the prescribed value must not be seized or sold","Your clothes, basic furniture and work tools are protected.","Protected items are defined by value in the regulations. A valuable tool above the prescribed amount can be taken."],
+["debt","fpi","s 24","Payment arrangements for fines","the Registrar may accept payment of an amount by instalments","Ask the Fines Enforcement Registry for an arrangement early.","An arrangement in place stops licence suspension and seizure."]];
+
+const P=RAW.map(a=>({a:a[0],c:a[1],s:a[2],h:a[3],q:a[4],pl:a[5],tr:a[6]}));
+const PANES=["start","search","ask","acts","cases","comm","events","queries","tools","rules","watch","set"];
+
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");
+  PANES.forEach(p=>document.getElementById("p-"+p).classList.toggle("on",p===b.dataset.p));
+  window.scrollTo(0,0);
+});
+document.getElementById("totop").onclick=()=>window.scrollTo(0,0);
+
+function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+function card(p){
+  const c=COMP[p.c]||["Unknown Act","","",""];
+  return '<div class="card"><div class="top"><b>'+esc(p.h)+'</b><span class="sec">'+esc(p.s)+'</span></div>'
+   +'<div class="quote">&ldquo;'+esc(p.q)+'&rdquo;</div>'
+   +'<div class="plain">'+esc(p.pl)+'</div>'
+   +(p.tr?'<div class="trap"><b>Trap</b>'+esc(p.tr)+'</div>':'')
+   +'<div class="meta">'+esc(c[0])+' &middot; compilation '+esc(c[1])+' &middot; currency '+esc(c[2])
+   +' &middot; <a href="'+c[3]+'" target="_blank" rel="noopener">official text</a></div></div>';
+}
+
+function renderAreas(){
+  document.getElementById("areas").innerHTML=AREAS.map(a=>
+    '<div class="area" data-a="'+a[0]+'"><b>'+esc(a[1])+'</b><span>'+esc(a[2])+'</span></div>').join("");
+  document.querySelectorAll(".area").forEach(d=>d.onclick=()=>{
+    const a=d.dataset.a;
+    document.getElementById("areas").innerHTML=P.filter(p=>p.a===a).map(card).join("")
+     +'<p class="count"><button class="top-btn" id="back">All areas</button></p>';
+    document.getElementById("back").onclick=renderAreas;
+  });
+}
+document.getElementById("total").textContent=P.length+" provisions across "+AREAS.length+" areas.";
+
+document.getElementById("q").oninput=e=>{
+  const t=e.target.value.trim().toLowerCase();
+  const box=document.getElementById("results"),cnt=document.getElementById("scount");
+  if(t.length<2){box.innerHTML="";cnt.textContent="";return;}
+  const hits=P.filter(p=>(p.h+" "+p.pl+" "+p.tr+" "+p.s+" "+p.q).toLowerCase().includes(t));
+  cnt.textContent=hits.length+" result"+(hits.length===1?"":"s");
+  box.innerHTML=hits.length?hits.map(card).join(""):'<p class="empty">Nothing matched. Try a plainer word.</p>';
+};
+
+document.getElementById("acts").innerHTML=Object.keys(COMP).map(k=>{
+  const c=COMP[k];
+  return '<div class="card"><div class="top"><b>'+esc(c[0])+'</b><span class="sec">'+esc(c[1])+'</span></div>'
+   +'<div class="meta">currency '+esc(c[2])+' &middot; <a href="'+c[3]+'" target="_blank" rel="noopener">official text</a></div></div>';
+}).join("");
+
+const DB=JSON.parse(localStorage.getItem("waLaw")||'{"cases":[],"comm":[],"events":[],"queries":[],"key":"","watch":{}}');
+function save(){localStorage.setItem("waLaw",JSON.stringify(DB));}
+function list(){
+  document.getElementById("clist").innerHTML=DB.cases.map(c=>'<div class="card"><b>'+esc(c.t)+'</b> <span class="sec">'+esc(c.r)+'</span><div class="plain">'+esc(c.n)+'</div></div>').join("")||'<p class="empty">No notes yet.</p>';
+  document.getElementById("mlist").innerHTML=DB.comm.map(m=>'<div class="card"><b>'+esc(m.t)+'</b><div class="plain">'+esc(m.n)+'</div></div>').join("")||'<p class="empty">No posts yet.</p>';
+  document.getElementById("elist").innerHTML=DB.events.map(e=>'<div class="card"><b>'+esc(e.t)+'</b><div class="plain">'+esc(e.w||"")+' '+(e.w2?new Date(e.w2).toLocaleString():"")+' '+esc(e.c||"")+'</div></div>').join("")||'<p class="empty">No events yet.</p>';
+  document.getElementById("qlist").innerHTML=DB.queries.map(q=>'<div class="card"><b>'+esc(q.t)+'</b><div class="plain">'+esc(q.w||"")+'</div><div class="meta">Goal $'+esc(String(q.g||0))+'</div></div>').join("")||'<p class="empty">No queries yet.</p>';
+}
+document.getElementById("cadd").onclick=()=>{
+  const t=ct.value.trim(); if(!t)return;
+  DB.cases.push({t:t,r:cr.value.trim(),n:cn.value.trim()});ct.value=cr.value=cn.value="";save();list();
+};
+document.getElementById("madd").onclick=()=>{
+  const n=mn.value.trim(); if(!n)return;
+  DB.comm.push({t:mt.value.trim()||"Anonymous",n:n});mn.value="";save();list();
+};
+document.getElementById("eadd").onclick=()=>{
+  const t=et.value.trim(); if(!t)return;
+  DB.events.push({t:t,w:ewh.value.trim(),w2:ew.value,c:ec.value.trim()});et.value=ewh.value=ew.value=ec.value="";save();list();
+};
+document.getElementById("qadd").onclick=()=>{
+  const t=qt.value.trim(); if(!t)return;
+  DB.queries.push({t:t,g:qg.value,w:qw.value.trim()});qt.value=qg.value=qw.value="";save();list();
+};
+document.getElementById("ksave").onclick=()=>{
+  DB.key=document.getElementById("key").value.trim();save();
+  document.getElementById("kmsg").textContent=DB.key?"Key saved.":"Key cleared.";
+};
+document.getElementById("key").value=DB.key||"";
+document.getElementById("exp").onclick=()=>{
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(DB,null,2)],{type:"application/json"}));
+  a.download="wa-law-backup.json";a.click();
+};
+document.getElementById("wipe").onclick=()=>{
+  if(!confirm("Delete all saved notes, posts and events?"))return;
+  localStorage.removeItem("waLaw");location.reload();
+};
+
+document.getElementById("tcalc").onclick=()=>{
+  const d=document.getElementById("td").value,n=+document.getElementById("tn").value;
+  if(!d||!n)return;
+  const x=new Date(d);x.setDate(x.getDate()+n);
+  document.getElementById("tout").textContent="Deadline: "+x.toDateString();
+};
+document.getElementById("pucalc").onclick=()=>{
+  const n=+document.getElementById("pu").value;
+  document.getElementById("puout").textContent=n?n+" PU = $"+(n*50).toLocaleString():"";
+};
+
+const WATCH={rta:"law_a703",rtc:"law_s257",rtaa:"law_a146690",fpi:"law_a277",rta1987:"law_a693",acl:"law_a147475",fta:"law_a146804",roa:"law_a1817",bail:"law_a62",ira:"law_a380",cje:"law_a9237",crim:"law_a9284"};
+DB.watch=DB.watch||{};
+
+function wrow(k,state,latest){
+  const c=COMP[k];
+  return '<div class="card '+(state==="CHANGED"?"warn":"")+'"><div class="top"><b>'+esc(c[0])+'</b><span class="sec">'+esc(c[1])+'</span></div>'
+   +'<div class="meta">'+esc(state)+(latest?' &middot; latest entry '+esc(latest.slice(0,10)):'')
+   +' &middot; <a href="https://www.legislation.wa.gov.au/legislation/statutes.nsf/'+WATCH[k]+'.atom" target="_blank" rel="noopener">open feed</a></div></div>';
+}
+
+document.getElementById("wcheck").onclick=async()=>{
+  const box=document.getElementById("wlist"),msg=document.getElementById("wmsg");
+  box.innerHTML="";msg.textContent="Checking...";
+  let bad=0;
+  for(const k of Object.keys(WATCH)){
+    try{
+      const r=await fetch("https://www.legislation.wa.gov.au/legislation/statutes.nsf/"+WATCH[k]+".atom",{cache:"no-store"});
+      const t=await r.text();
+      const latest=[...t.matchAll(/<updated>([^<]+)</g)].map(m=>m[1]).sort().pop()||"";
+      if(!DB.watch[k]){DB.watch[k]=latest;}
+      const changed=latest&&DB.watch[k]&&latest>DB.watch[k];
+      if(changed)bad++;
+      box.innerHTML+=wrow(k,changed?"CHANGED":"ok",latest);
+    }catch(e){
+      box.innerHTML+=wrow(k,"feed blocked, open manually","");
+    }
+  }
+  save();
+  msg.textContent=bad?bad+" Act"+(bad===1?"":"s")+" changed since baseline. Re-read the affected cards.":"No change since baseline.";
+};
+
+document.getElementById("wreset").onclick=async()=>{
+  const msg=document.getElementById("wmsg");
+  msg.textContent="Resetting...";
+  for(const k of Object.keys(WATCH)){
+    try{
+      const r=await fetch("https://www.legislation.wa.gov.au/legislation/statutes.nsf/"+WATCH[k]+".atom",{cache:"no-store"});
+      const t=await r.text();
+      DB.watch[k]=[...t.matchAll(/<updated>([^<]+)</g)].map(m=>m[1]).sort().pop()||"";
+    }catch(e){}
+  }
+  save();msg.textContent="Baselines reset.";
+};
+
+document.getElementById("clear").onclick=()=>{
+  document.getElementById("aq").value="";document.getElementById("answer").innerHTML="";
+};
+document.getElementById("send").onclick=async()=>{
+  const q=document.getElementById("aq").value.trim();
+  const out=document.getElementById("answer");
+  if(!q)return;
+  if(!DB.key){out.innerHTML='<p class="empty">No API key saved. Add one in Settings.</p>';return;}
+  out.innerHTML='<p class="empty">Reading the provisions...</p>';
+  const ctx=P.map(p=>p.s+" "+COMP[p.c][0]+": "+p.q+" ["+p.pl+"]").join("\n").slice(0,48000);
+  try{
+    const r=await fetch("https://api.venice.ai/api/v1/chat/completions",{
+      method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+DB.key},
+      body:JSON.stringify({model:"venice-uncensored",temperature:0.2,messages:[
+        {role:"system",content:"You answer questions about Western Australian law using only the quoted provisions supplied. Name the section for every point. Plain English. Say when the provisions do not cover it. End with one practical next step. General information, not legal advice."},
+        {role:"user",content:"Provisions:\n"+ctx+"\n\nQuestion: "+q}]})
+    });
+    const j=await r.json();
+    const t=j.choices?.[0]?.message?.content||JSON.stringify(j);
+    out.innerHTML='<div class="card"><div class="plain">'+esc(t).replace(/\n/g,"<br>")+'</div></div>';
+  }catch(e){out.innerHTML='<p class="empty">Request failed. Check the key and your connection.</p>';}
+};
+
+list();renderAreas();
+</script>
+</body>
+</html>
