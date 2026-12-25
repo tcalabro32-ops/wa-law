@@ -176,10 +176,7 @@ textarea{min-height:80px;resize:vertical}
 <div class="pane" id="p-set">
 <h2>Settings</h2>
 <p class="count">Saved in this browser only. Nothing is sent anywhere except the API call when you press Ask.</p>
-<h3>Venice API key</h3>
-<input id="key" placeholder="paste key">
-<button class="btn" id="ksave">Save key</button>
-<p id="kmsg" class="count"></p>
+<p class="count">The Venice API key is held on the server in a Netlify environment variable, so there is nothing to paste here.</p>
 <h3>Your data</h3>
 <button class="btn ghost" id="exp">Export all as JSON</button>
 <button class="btn ghost" id="wipe">Delete everything</button>
@@ -498,11 +495,6 @@ document.getElementById("qadd").onclick=()=>{
   const t=qt.value.trim(); if(!t)return;
   DB.queries.push({t:t,g:qg.value,w:qw.value.trim()});qt.value=qg.value=qw.value="";save();list();
 };
-document.getElementById("ksave").onclick=()=>{
-  DB.key=document.getElementById("key").value.trim();save();
-  document.getElementById("kmsg").textContent=DB.key?"Key saved.":"Key cleared.";
-};
-document.getElementById("key").value=DB.key||"";
 document.getElementById("exp").onclick=()=>{
   const a=document.createElement("a");
   a.href=URL.createObjectURL(new Blob([JSON.stringify(DB,null,2)],{type:"application/json"}));
