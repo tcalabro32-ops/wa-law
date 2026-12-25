@@ -8,7 +8,7 @@ Naming is numeric and chronological so it sorts and pages cleanly:
 - Each later one adds a decimal: `backup1.1.html`, `backup1.2.html`, and so on.
 - The newest file is always the highest number. Copy it forward, never overwrite.
 
-The `backup1.x.js` files are earlier single-file builds from before the markup was settled; keep them as-is.
+The `backup1.3-script.js` file is an earlier two-file build from before the markup was settled: it is JavaScript (`window.WALAW = …`), not HTML, and `-script` keeps it both honest and in sort order. The other files are all page copies.
 
 Every save gets a matching git tag `backup-1.x` on the commit that added it, so the online copy is the git history itself. To see them:
 
