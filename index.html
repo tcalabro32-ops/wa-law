@@ -575,7 +575,8 @@ document.getElementById("send").onclick=async()=>{
       body:JSON.stringify({question:q,context:ctx})
     });
     if(!r.ok){
-      out.innerHTML='<p class="empty">Ask failed. The service returned '+r.status+'. Try again shortly.</p>';
+      const msg=r.status===429?"Too many questions at once. Wait a minute and try again.":r.status===403?"Ask is blocked from this address.":"Ask failed. The service returned "+r.status+". Try again shortly.";
+      out.innerHTML='<p class="empty">'+msg+'</p>';
       return;
     }
     const j=await r.json();
