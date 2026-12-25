@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WA law in plain English</title>
+<style>
+  :root{--ink:#14181a;--mute:#5b666b;--line:#dfe4e6;--bg:#fbfcfc;--acc:#0d5c4a;--acc2:#e8f2ef;--warn:#7a4b00;--warnbg:#fdf6e8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--acc)}
+  .wrap{max-width:820px;margin:0 auto;padding:0 18px}
+  header{background:#fff;border-bottom:1px solid var(--line);padding:16px 0 0}
+  h1{font-size:1.35rem;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}
+  .sub{color:var(--mute);font-size:.86rem;margin:0 0 12px}
+  nav{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--line);margin-top:10px}
+  nav button{flex:0 0 auto;background:none;border:0;border-bottom:3px solid transparent;padding:10px 13px;font:600 .88rem inherit;color:var(--mute);cursor:pointer}
+  nav button.on{color:var(--acc);border-bottom-color:var(--acc)}
+  .pane{padding:18px 0 40px}
+  .hide{display:none}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 14px;cursor:pointer;text-align:left;font:inherit}
+  .card:hover{border-color:var(--acc);background:var(--acc2)}
+  .card b{display:block;font-size:.95rem;margin-bottom:3px}
+  .card span{color:var(--mute);font-size:.8rem}
+  #q,#askq,#idxq{width:100%;padding:11px 13px;font-size:1rem;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}
+  #q:focus,#askq:focus,#idxq:focus{outline:2px solid var(--acc);outline-offset:1px}
+  .prov{background:#fff;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:9px;padding:12px 14px;margin:11px 0}
+  .prov .cite{font-size:.76rem;color:var(--mute);font-weight:600;letter-spacing:.02em;text-transform:uppercase;margin-bottom:5px}
+  .prov .h{font-weight:700;font-size:.97rem;margin-bottom:5px}
+  .prov q{display:block;font-size:.92rem;background:#f6f8f8;border-radius:6px;padding:9px 11px;margin:7px 0;quotes:"\201C" "\201D"}
+  .prov .plain{font-size:.92rem}
+  .prov .foot{font-size:.72rem;color:var(--mute);margin-top:7px;display:flex;gap:9px;flex-wrap:wrap}
+  .tag{background:var(--acc2);color:var(--acc);border-radius:999px;padding:2px 8px;font-size:.7rem;font-weight:600}
+  .note{background:var(--warnbg);border:1px solid #f0e0bd;border-left:4px solid #c9932e;border-radius:8px;padding:11px 13px;margin:14px 0;font-size:.85rem;color:var(--warn)}
+  .note b{color:#5c3800}
+  .btn{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:11px 16px;font:600 .92rem inherit;cursor:pointer}
+  .btn:disabled{opacity:.55;cursor:default}
+  .btn2{background:#fff;color:var(--acc);border:1px solid var(--line);border-radius:8px;padding:9px 13px;font:600 .85rem inherit;cursor:pointer}
+  textarea,input[type=text],input[type=number],input[type=date],input[type=password],select{width:100%;padding:10px 12px;font:inherit;font-size:.95rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+  label{display:block;font-size:.83rem;font-weight:600;margin:12px 0 4px;color:var(--mute)}
+  .ans{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0;white-space:pre-wrap;font-size:.94rem}
+  .out{background:#fff;border:1px solid var(--line);border-radius:9px;padding:13px;margin:12px 0;font-size:.94rem}
+  .out b{font-size:1.25rem;display:block;margin:4px 0}
+  h2{font-size:1.08rem;margin:24px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--acc)}
+  .why{color:var(--mute);font-size:.85rem;margin:0 0 10px}
+  ul.idx{list-style:none;padding:0;margin:0}
+  ul.idx li{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid #eef1f2}
+  ul.idx li .t{flex:1;font-size:.93rem}
+  ul.idx li .no{color:var(--mute);font-size:.73rem;white-space:nowrap}
+  ul.idx a.o{font-size:.75rem;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--acc);background:#fff;white-space:nowrap}
+  .count{color:var(--mute);font-size:.79rem;margin:7px 0 0}
+  .foot{margin:34px 0 40px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:.77rem}
+  .top{background:none;border:0;color:var(--acc);font:600 .82rem inherit;cursor:pointer;padding:0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>WA law in plain English</h1>
+    <p class="sub">Western Australian legislation, quoted and explained. General information, not legal advice.</p>
+    <nav>
+      <button data-p="start" class="on">Start here</button>
+      <button data-p="search">Search</button>
+      <button data-p="ask">Ask</button>
+      <button data-p="acts">All WA Acts</button>
+      <button data-p="tools">Tools</button>
+      <button data-p="set">Settings</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div id="p-start" class="pane">
+  <div class="note"><b>How this works.</b> Pick the thing that just happened to you. Each page shows the exact section, the words of the Act, and what it means in practice. Every quote carries its compilation number and date — check it against the register before you rely on it in court.</div>
+  <div class="grid" id="areas"></div>
+</div>
+
+<div id="p-search" class="pane hide">
+  <input id="q" type="search" placeholder="Search words, sections, situations" autocomplete="off">
+  <p class="count" id="scount"></p>
+  <div id="results"></div>
+</div>
+
+<div id="p-ask" class="pane hide">
+  <div class="note"><b>Retrieval first.</b> This finds the matching provisions before it asks the model anything, so the answer is built from the Act and not from the model's memory. It needs your API key in Settings.</div>
+  <label for="askq">Your question</label>
+  <textarea id="askq" rows="3" placeholder="e.g. Police pulled me over and I blew 0.09, first time. What am I facing?"></textarea>
+  <p style="margin-top:10px"><button class="btn" id="askgo">Find the law and answer</button></p>
+  <div id="askout"></div>
+</div>
+
+<div id="p-acts" class="pane hide">
+  <div class="note"><b>Links, not summaries.</b> Every entry opens the official consolidated version on the WA register. The page header shows a Currency start date — that is the day the reprint is good from. If it is old, the Act has been amended since.</div>
+  <input id="idxq" type="search" placeholder="Filter by name" autocomplete="off">
+  <p class="count" id="icount"></p>
+  <div id="idx"></div>
+</div>
+
+<div id="p-tools" class="pane hide">
+  <h2>Penalty unit calculator</h2>
+  <p class="why">Fines are set in penalty units. Multiply out what a penalty actually costs.</p>
+  <label for="puval">Value of one penalty unit (dollars)</label>
+  <input id="puval" type="number" value="50" min="1" step="1">
+  <label for="punum">Number of penalty units</label>
+  <input id="punum" type="number" value="10" min="0" step="1">
+  <div class="out" id="puout"></div>
+  <div class="note">The unit value is set by the Fines, Penalties and Infringement Notices Enforcement Act 1994 and indexed each 1 July. Confirm the current figure on the Department of Justice site before quoting it.</div>
+
+  <h2>Deadline counter</h2>
+  <p class="why">Several WA deadlines run from the date on the notice. Count them forward from that date.</p>
+  <label for="ddate">Date on the notice or order</label>
+  <input id="ddate" type="date">
+  <div class="out" id="dout"></div>
+  <div class="note">Days are calendar days. If the last day falls on a weekend or public holiday the deadline usually moves to the next working day — check the Act, and lodge early.</div>
+</div>
+
+<div id="p-set" class="pane hide">
+  <div class="note"><b>Your key stays on this device.</b> It is saved in this browser only and sent straight to Venice. Nothing passes through a server of mine.</div>
+  <label for="key">Venice API key</label>
+  <input id="key" type="password" placeholder="sk-...">
+  <label for="model">Model</label>
+  <select id="model">
+    <option value="venice-uncensored">venice-uncensored</option>
+    <option value="llama-3.3-70b">llama-3.3-70b</option>
+    <option value="qwen3-235b-a22b-instruct-2507">qwen3-235b-a22b-instruct-2507</option>
+  </select>
+  <label for="temp">Temperature (leave at 0.2)</label>
+  <input id="temp" type="number" value="0.2" min="0" max="2" step="0.1">
+  <p style="margin-top:14px"><button class="btn" id="save">Save</button></p>
+  <p id="saved" class="count"></p>
+</div>
+
+<div class="foot">
+  <p><b>Attribution.</b> Based on content from the Western Australian Legislation website (www.legislation.wa.gov.au), © Government of Western Australia, licensed under Creative Commons Attribution 4.0. Not the official version. The State of Western Australia and the Parliamentary Counsel's Office accept no responsibility for the accuracy of this reproduction.</p>
+  <p><b>Currency.</b> Traffic quotes checked against Road Traffic Act 1974 compilation 14-t0-00, currency start 10 Jan 2025. Family violence quotes checked against Restraining Orders Act 1997 compilation 05-u0-01, currency start 25 Sep 2025. Other areas carry the compilation shown on each card.</p>
+  <p>General legal information only. If a deadline is running, see a lawyer or a community legal centre. <button class="top" id="totop">Back to top</button></p>
+</div>
+</div>
+
+<script>
+const AREAS = [
+  ["traffic","Pulled over or fined","Licences, demerit points, drink and drug driving, speeding, crashes."],
+  ["tenancy","Renting trouble","Bonds, repairs, entry, rent rises, ending a lease."],
+  ["consumer","Bought something dud","Refunds, misleading conduct, car dealers, repairs."],
+  ["family","Family violence","FVROs, police orders, MROs, what the court can order."],
+  ["bail","Arrested or on bail","Bail, surety, breaches, first appearance."],
+  ["work","Job trouble","Dismissal, unpaid wages, leave, safety."],
+  ["debt","Owed money or chased","Judgments, seizure and sale, earnings appropriation."]
+];
+
+const COMP = {
+  rta:  ["Road Traffic Act 1974","14-t0-00","10 Jan 2025","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated"],
+  rtc:  ["Road Traffic Code 2000","00-a0-00","1 Jan 2021","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s257.html&view=consolidated"],
+  rtaa: ["Road Traffic (Administration) Act 2008","08-e0-00","7 Oct 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146690.html&view=consolidated"],
+  fpi:  ["Fines, Penalties and Infringement Notices Enforcement Act 1994","94-e0-00","7 Oct 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a277.html&view=consolidated"],
+  cpa:  ["Criminal Procedure Act 2004","04-k0-00","1 Jul 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9284.html&view=consolidated"],
+  rta1987:["Residential Tenancies Act 1987","87-i0-00","1 Jul 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated"],
+  acl:  ["Australian Consumer Law (WA)","sch 1","1 Jul 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146804.html&view=consolidated"],
+  fta:  ["Fair Trading Act 2010","10-g0-00","1 Jul 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146804.html&view=consolidated"],
+  roa:  ["Restraining Orders Act 1997","05-u0-01","25 Sep 2025","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated"],
+  bail: ["Bail Act 1982","82-g0-00","1 Jul 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated"],
+  ira:  ["Industrial Relations Act 1979","79-p0-00","1 Jul 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a380.html&view=consolidated"],
+  cje:  ["Civil Judgments Enforcement Act 2004","04-e0-00","1 Jul 2024","https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9237.html&view=consolidated"]
+};
+
+const P = [];
+function add(area,comp,sec,head,quote,plain){ P.push({area,comp,sec,head,quote,plain}); }
+
+/* ---------- TRAFFIC ---------- */
+add("traffic","rta","s 49","Driving without a licence",
+ "A person who drives a motor vehicle on a road without being authorised to do so commits an offence.",
+ "Driving unlicensed is an offence. The penalty goes up sharply if you are also in circumstances of aggravation.");
+
+add("traffic","rta","s 49AB","What counts as aggravation",
+ "the person was driving the vehicle concerned on a road at a speed that exceeded the speed limit applicable to the vehicle, or the length of road where the driving occurred, by 30 km/h or more",
+ "Aggravating circumstances include driving 30 km/h or more over the limit, driving without the owner's consent, never having held a licence, driving while disqualified, and driving to escape police. The old figure was 45 km/h; it is now 30.");
+
+add("traffic","rta","s 60","Reckless driving",
+ "A person who drives a motor vehicle on a road in a manner (including speed) that is inherently dangerous or that is dangerous to the public or any person commits an offence.",
+ "Reckless driving is about the manner of driving, not the result. It sits below dangerous driving but well above careless.");
+
+add("traffic","rta","s 60B","Penalties for reckless driving",
+ "First offence: 120 PU or 9 months imprisonment, and disqualification for not less than 6 months. Second offence: 180 PU or 9 months, and disqualification for not less than 12 months. Third or subsequent offence: 240 PU or 12 months, and permanent disqualification.",
+ "If the reckless driving was to escape police pursuit it becomes a crime carrying 5 years, with a mandatory minimum 6 months that cannot be suspended.");
+
+add("traffic","rta","s 61","Dangerous driving",
+ "A person who drives a motor vehicle on a road at a speed or in a manner that is dangerous to the public, having regard to all the circumstances, commits an offence.",
+ "Dangerous driving is the middle rung. First offence 60 PU; a second 120 PU or 9 months plus 12 months disqualification.");
+
+add("traffic","rta","s 62","Careless driving",
+ "A person who drives a motor vehicle on a road without due care and attention commits an offence. Penalty: 30 PU.",
+ "The bottom rung and the most common charge after a bingle. It is not about danger, only about falling short of reasonable care.");
+
+add("traffic","rta","s 63","Driving under the influence",
+ "A person who drives a motor vehicle on a road while under the influence of alcohol, drugs, or both, to such an extent as to be incapable of exercising proper control over the vehicle commits an offence.",
+ "This is the most serious drink-driving charge and does not depend on a reading. A BAC of 0.15 or above is deemed incapable of proper control. First offence 34 to 75 PU and disqualification of at least 10 months.");
+
+add("traffic","rta","s 64","Driving at 0.08 or above",
+ "A person who drives a motor vehicle on a road while the concentration of alcohol in the person's blood is 0.08 g or more per 100 mL commits an offence.",
+ "The table sets minimum and maximum fines by band. At 0.13 or above, a first offence starts at 23 PU and 9 months disqualification; a later offence at 48 PU and 30 months.");
+
+add("traffic","rta","s 64AA","Driving at 0.05 or above",
+ "A person who drives a motor vehicle on a road while the concentration of alcohol in the person's blood is 0.05 g or more per 100 mL commits an offence.",
+ "First offence is a fine of up to 25 PU. Later offences move to the table, from 30 PU with disqualification.");
+
+add("traffic","rta","s 64A","Novice and special licence holders at 0.02",
+ "A person who drives a motor vehicle on a road while the concentration of alcohol in the person's blood is 0.02 g or more per 100 mL commits an offence.",
+ "Applies to learner and provisional drivers, recently disqualified drivers, extraordinary licence holders, and drivers of buses, heavy vehicles and dangerous goods. 8 to 15 PU and at least 3 months disqualification.");
+
+add("traffic","rta","s 64AB","Driving impaired by drugs",
+ "A person who drives a motor vehicle on a road while impaired by a drug commits an offence.",
+ "Same penalty ladder as drink driving: 34 to 75 PU first offence with 10 months disqualification, up to permanent disqualification on a third. A therapeutic drug defence is available.");
+
+add("traffic","rta","s 106A","Disqualification cannot be discounted",
+ "If a person is convicted of an offence to which this section applies, the court must, in addition to any other penalty, order that the person be disqualified from holding or obtaining a driver's licence.",
+ "The court has no discretion to go below the mandatory minimum for mitigation. Any disqualification already served under an infringement notice is deducted.");
+
+add("traffic","rta","s 54","Failing to stop after an injury crash",
+ "The driver of a vehicle involved in an incident occasioning bodily harm to a person must stop the vehicle immediately after the incident and ensure that all practical and reasonable steps are taken to ensure the person receives all necessary medical treatment.",
+ "You must stop, help, and give your details. Leaving the scene of an injury crash is a separate offence from the driving that caused it.");
+
+add("traffic","rta","s 56","Reporting a crash to police",
+ "The driver of a vehicle involved in an incident occasioning bodily harm or property damage must report the incident to a police officer.",
+ "Report as soon as practicable. Property damage alone still requires a report if details were not exchanged.");
+
+add("traffic","rta","s 59","Dangerous driving causing death or grievous bodily harm",
+ "If a person drives a motor vehicle on a road at a speed or in a manner that is dangerous to the public and by doing so causes the death of, or grievous bodily harm to, another person, the person commits a crime.",
+ "Maximum 10 years, or 20 if under the influence or escaping pursuit. Summary conviction carries 12 months and a minimum 2 years disqualification.");
+
+add("traffic","rta","s 59A","Dangerous driving causing bodily harm",
+ "If a person drives a motor vehicle on a road at a speed or in a manner that is dangerous to the public and by doing so causes bodily harm to another person, the person commits an offence.",
+ "Lesser harm, still serious. Maximum 6 years, or 9 with aggravation.");
+
+add("traffic","rtc","r 11","Obeying a police officer",
+ "A person must obey a direction given by a police officer or an authorised officer in the control of traffic.",
+ "A lawful direction from an officer overrides a sign or light. Failing to obey is an offence on its own.");
+
+add("traffic","rtc","r 40","Speed limits",
+ "A driver must not drive at a speed over the speed limit applying to the driver for the length of road where the driver is driving.",
+ "The limit is whatever the sign says, or the default for the road type. Camera fines are issued under the Road Traffic (Administration) Act, not the Code.");
+
+add("traffic","rtc","r 109","Red lights",
+ "A driver approaching or at traffic lights showing a red circle must stop.",
+ "Entering on red is an offence. A turn on red is only allowed where a sign permits it.");
+
+add("traffic","rtc","r 265","Using a mobile phone",
+ "A driver must not use a mobile phone while the vehicle is moving, or is stationary but not parked, unless the phone is being used in a manner permitted by the regulations.",
+ "Holding the phone is the giveaway. Learner and provisional drivers cannot use a phone hands-free at all, including for navigation, unless it is secured in a mount.");
+
+add("traffic","rtaa","s 89","Infringement notices",
+ "An authorised officer who has reason to believe that a person has committed a prescribed offence may give the person an infringement notice for the alleged offence.",
+ "A notice is an allegation, not a conviction. You can pay it, or elect to take it to court.");
+
+add("traffic","rtaa","s 91","What a notice must contain",
+ "An infringement notice must identify the alleged offence and contain the prescribed information.",
+ "If the notice is defective it can be withdrawn and reissued. A defect alone rarely wins an appeal.");
+
+add("traffic","rtaa","s 97","Paying the modified penalty",
+ "The modified penalty is payable within the period specified in the notice.",
+ "Paying is an admission for demerit point purposes but not a conviction. Pay by the date or the matter escalates to the Fines Enforcement Registry.");
+
+add("traffic","rtaa","s 101","Electing to go to court",
+ "A person may elect to have the alleged offence dealt with by a court.",
+ "Elect before the due date. If you lose, the court can impose more than the modified penalty plus costs.");
+
+add("traffic","fpi","s 20","When a fine becomes enforceable",
+ "If an infringement notice is not dealt with within the prescribed period, the amount becomes payable to the Registrar.",
+ "Unpaid fines are registered and enforcement starts. This is where licence suspension and seizure come from.");
+
+add("traffic","fpi","s 21","Licence suspension for unpaid fines",
+ "The Registrar may suspend the person's driver's licence.",
+ "Suspension can happen without a court appearance. A payment arrangement stops it, but only once it is in place.");
+
+/* ---------- TENANCY ---------- */
+add("tenancy","rta1987","s 27C","Information the landlord must give",
+ "The lessor must give the tenant the prescribed information before the tenant enters into the agreement.",
+ "Missing prescribed information lets the tenant end the agreement in some circumstances. Ask for it in writing.");
+
+add("tenancy","rta1987","s 29","Bond",
+ "A person must not require or receive an amount as a bond unless a bond form is completed.",
+ "The bond goes to the Bond Administrator, not the landlord's account. Always get a receipt and keep the bond form.");
+
+add("tenancy","rta1987","s 30","Condition report",
+ "The lessor must prepare a report describing the condition of the premises, with reasonable detail, and give two copies to the tenant.",
+ "Photograph everything at the start. The condition report is the main evidence at a bond dispute.");
+
+add("tenancy","rta1987","s 42","Landlord's duty to maintain",
+ "It is a term of every residential tenancy agreement that the lessor must keep the premises in a reasonable state of repair.",
+ "Repairs are a legal term of the lease, not a favour. Report faults in writing and keep the messages.");
+
+add("tenancy","rta1987","s 43","Urgent repairs",
+ "The lessor must ensure that urgent repairs are carried out by a suitable repairer as soon as practicable after notification.",
+ "Urgent means burst pipes, gas leaks, blocked toilets, failed hot water, and anything making the place unsafe. If the landlord does not act, the tenant may arrange it and claim the cost back.");
+
+add("tenancy","rta1987","s 44","Quiet enjoyment",
+ "It is a term of every residential tenancy agreement that the tenant is to have quiet enjoyment of the premises without interruption by the lessor.",
+ "The landlord cannot turn up unannounced or interfere with your peace, comfort or privacy.");
+
+add("tenancy","rta1987","s 45","Security",
+ "It is a term of every residential tenancy agreement that the lessor must provide and maintain such means to ensure that the residential premises are reasonably secure as are prescribed.",
+ "Locks must work and cannot be changed without consent. A broken lock is a repair, not a tenant cost.");
+
+add("tenancy","rta1987","s 46","Entry by the landlord",
+ "The lessor may enter the premises at any reasonable time, but not more than once in any period of 28 days, after giving the tenant at least 7 days' written notice.",
+ "Seven days' written notice, and not more than once every four weeks for routine inspections. Emergency entry needs no notice.");
+
+add("tenancy","rta1987","s 50A","Rent increases",
+ "The lessor must give the tenant at least 60 days' written notice of an increase in rent.",
+ "Sixty days, in writing, and no more than once every six months unless the agreement says otherwise.");
+
+add("tenancy","rta1987","s 62","Ending without fault after a fixed term",
+ "The lessor may give the tenant a notice of termination without specifying a ground, expiring on or after the last day of the fixed term.",
+ "On a fixed lease the landlord generally needs to give 30 days' notice ending on or after the term date.");
+
+add("tenancy","rta1987","s 64","Tenant ending the tenancy",
+ "The tenant may give the lessor a notice of termination without specifying a ground.",
+ "A periodic tenant gives 21 days. Breaking a fixed term early can expose you to reletting costs and rent to the end of the term.");
+
+add("tenancy","rta1987","s 68","Notice to remedy breach",
+ "The lessor may give the tenant a notice in writing requiring the tenant to remedy the breach within the specified period.",
+ "Usually 14 days for rent or other breaches. If the breach is not fixed, the landlord can apply to the court.");
+
+add("tenancy","rta1987","s 71","Rent arrears and termination",
+ "The lessor may apply to the court for an order terminating the agreement if rent remains unpaid.",
+ "Two weeks in arrears is the usual trigger for a notice. A payment arrangement in writing can head off the application.");
+
+add("tenancy","rta1987","s 80","Court orders",
+ "The court may make an order requiring a party to do, or refrain from doing, a thing.",
+ "This is the enforcement route for repairs, entry, and bond disputes.");
+
+add("tenancy","rta1987","s 82E","Bond release",
+ "The bond is to be paid to the person entitled to it as agreed, or as ordered by the court.",
+ "Dispute the amount in writing before signing the release. Once the form is lodged, recovering it is harder.");
+
+/* ---------- CONSUMER ---------- */
+add("consumer","acl","s 18","Misleading or deceptive conduct",
+ "A person must not, in trade or commerce, engage in conduct that is misleading or deceptive or is likely to mislead or deceive.",
+ "This is the widest consumer provision in the country. It does not need a contract, a lie, or a loss to be proved first.");
+
+add("consumer","acl","s 19","Conduct that may mislead",
+ "Conduct is not misleading or deceptive merely because a person could have found out the truth.",
+ "A small-print disclaimer does not save a seller if the overall impression was wrong.");
+
+add("consumer","acl","s 54","Acceptable quality",
+ "Goods supplied in trade or commerce in connection with a supply of goods are to be of acceptable quality.",
+ "Acceptable quality means fit for purpose, acceptable in appearance and finish, free from defects, durable and safe. It is judged against price and description.");
+
+add("consumer","acl","s 55","Fitness for purpose",
+ "Goods are to be reasonably fit for any disclosed purpose.",
+ "If you told the seller what you needed it for and it does not do that, the guarantee is breached.");
+
+add("consumer","acl","s 56","Matching description",
+ "Goods are to match the description given.",
+ "What is advertised is what must arrive. A different model or spec is a breach.");
+
+add("consumer","acl","s 58","Repair and spare parts",
+ "The manufacturer must ensure that facilities for repair and spare parts are reasonably available.",
+ "Applies to goods of a kind ordinarily acquired for personal use. Sellers and manufacturers cannot contract out of it.");
+
+add("consumer","acl","s 60","Due care and skill in services",
+ "A supplier must provide services with due care and skill.",
+ "This covers trades, repairs, and professional services supplied to consumers.");
+
+add("consumer","acl","s 61","Services fit for purpose",
+ "Services must be reasonably fit for any particular purpose made known to the supplier.",
+ "If you explained the purpose and the result does not achieve it, the guarantee is breached.");
+
+add("consumer","acl","s 259","Remedies for a major failure",
+ "The consumer may choose to reject the goods and obtain a refund or replacement, or keep the goods and obtain compensation.",
+ "The consumer chooses the remedy for a major failure, not the retailer. A major failure is one that would have stopped the sale.");
+
+add("consumer","fta","s 19","Applying the Australian Consumer Law in WA",
+ "The Australian Consumer Law text applies as a law of Western Australia.",
+ "The ACL is Commonwealth text applied by WA law. Consumer complaints go to Consumer Protection WA, or to the Magistrates Court.");
+
+add("consumer","acl","s 64","Signs that limit rights",
+ "A term of a contract is void to the extent that it excludes or restricts a guarantee.",
+ "No refunds signs are largely meaningless. Statutory guarantees override the store policy.");
+
+/* ---------- FAMILY VIOLENCE ---------- */
+add("family","roa","s 5A","Meaning of family violence",
+ "Family violence includes violence, or a pattern of behaviour, by a person to another person that causes that other person to fear personal injury, or that causes that other person to fear damage to property.",
+ "The 2024 amendment added or pattern of behaviour, so a course of conduct counts even where no single act does.");
+
+add("family","roa","s 6","Grounds for an order",
+ "The court may make a restraining order if satisfied that the respondent has committed family violence against the person and is likely again to commit family violence against the person.",
+ "Past violence plus a likelihood of more. One incident can be enough if the court is satisfied of the risk.");
+
+add("family","roa","s 11A","Family violence restraining order",
+ "An FVRO is a restraining order made in favour of a person who is or was in a family relationship with the person bound.",
+ "FVROs replaced VROs in 2017. The old name still appears in older documents and court lists.");
+
+add("family","roa","s 12A","What an FVRO can prohibit",
+ "The order may prohibit the person bound from entering or remaining in a place, or from being within a specified distance of a place or person.",
+ "The court can also exclude the person from the home, stop contact, and cover children. Breach is a criminal offence.");
+
+add("family","roa","s 16A","Police orders",
+ "A police officer may make a police order in respect of a person if the officer is satisfied that the person is at risk.",
+ "A police order runs for 72 hours and does not need a court. It buys time to apply for an FVRO.");
+
+add("family","roa","s 31","Standard conditions",
+ "The order is taken to contain the standard conditions set out in the Act.",
+ "The person bound must not assault, threaten, or damage property, and must not breach the order. These apply automatically.");
+
+add("family","roa","s 34","Duration",
+ "An FVRO remains in force for the period specified by the court.",
+ "A final order is usually two years, or longer if the court sets it. A breach does not end the order.");
+
+add("family","roa","s 44C","Breach of a restraining order",
+ "A person who contravenes a restraining order commits an offence.",
+ "Maximum 2 years and a fine, and it goes up if the breach involves violence or property damage. Report every breach and keep the police reference.");
+
+add("family","roa","s 49D","Mutual orders",
+ "The court may make a mutual order where each party is entitled to protection.",
+ "A mutual order does not follow automatically just because the other side filed one. Ask for it, or you may end up bound by terms you never argued.");
+
+add("family","roa","s 60","Applying for an FVRO",
+ "An application may be made by the person seeking to be protected, by a police officer, or by a child's parent or guardian.",
+ "Police can apply on your behalf, and this is common in serious matters. Applications go to the Magistrates Court.");
+
+add("family","roa","s 62","Service",
+ "A copy of the order must be served on the person bound.",
+ "The order binds the person once served, or once they are in court and told. Service is what makes a breach chargeable.");
+
+add("family","roa","s 69","Consent orders",
+ "The parties may consent to the making of a restraining order.",
+ "Consent is not an admission but it binds. Read the conditions before agreeing.");
+
+/* ---------- BAIL ---------- */
+add("bail","bail","s 6","Presumption of bail",
+ "There is a presumption in favour of bail for an accused who is not in custody.",
+ "Bail is the default for most charges. The prosecution must show why it should be refused.");
+
+add("bail","bail","s 7","When bail may be refused",
+ "A judicial officer may refuse bail where the accused is not likely to appear, is likely to offend, or is likely to interfere with witnesses.",
+ "Those three risks are the whole test. Seriousness alone is not a ground.");
+
+add("bail","bail","s 13","Bail before the court",
+ "A person who is arrested and not released by the police must be brought before a court as soon as practicable.",
+ "There is no right to bail at the police station. The first bail decision is usually made by a magistrate.");
+
+add("bail","bail","s 16","Circumstances where bail may be refused for serious offences",
+ "Where the accused is charged with a serious offence, bail may only be granted if the accused shows cause why bail should be granted.",
+ "For some offences the burden flips. Murder and serious drug charges are examples.");
+
+add("bail","bail","s 28","Surety",
+ "A surety may be required to enter into a recognisance.",
+ "A surety promises money and can forfeit it. Only someone who can actually pay should sign.");
+
+add("bail","bail","s 37","Conditions",
+ "Conditions may be imposed that the judicial officer considers necessary.",
+ "Reporting, curfews, residence, and no-contact conditions are standard. Conditions must be reasonable and can be varied.");
+
+add("bail","bail","s 51","Breach of bail",
+ "A person who breaches a condition of bail commits an offence.",
+ "Breach can lead to re-arrest and a fresh bail decision with the breach on the record.");
+
+add("bail","bail","s 59B","Warrant for failure to appear",
+ "The court may issue a warrant for the arrest of a person who fails to appear.",
+ "A no-show warrant is not the same as a conviction. Surrender early and the court can re-admit to bail.");
+
+/* ---------- WORK ---------- */
+add("work","ira","s 23","Unfair dismissal",
+ "A claim may be made that an employee has been unfairly dismissed.",
+ "This is the WA state jurisdiction for most state-system employers. The clock is tight.");
+
+add("work","ira","s 27","The 28-day deadline",
+ "The claim must be lodged within 28 days after the day the employee is given notice of the dismissal.",
+ "Twenty-eight calendar days. Miss it and the claim is usually dead. Lodge online, then argue the merits.");
+
+add("work","ira","s 29","What the Commission considers",
+ "The Commission considers whether the dismissal was harsh, unjust or unreasonable.",
+ "Harsh, unjust, or unreasonable. Procedural fairness and the size of the employer matter.");
+
+add("work","ira","s 31","Remedies",
+ "The Commission may order reinstatement or compensation.",
+ "Compensation is capped at six months' earnings. Reinstatement is rare.");
+
+add("work","ira","s 83C","Freedom of association",
+ "An employee is entitled to be a member of an industrial organisation.",
+ "Employers cannot dismiss or disadvantage someone for union membership.");
+
+/* ---------- DEBT ---------- */
+add("debt","cje","s 26","Time to pay",
+ "The court may make an order allowing the judgment debtor to pay by instalments.",
+ "Ask for a time to pay order before enforcement starts. Bring income and expenses.");
+
+add("debt","cje","s 32","Means inquiry",
+ "The court may summon the judgment debtor to attend a means inquiry.",
+ "A means inquiry is a hearing about what you own and earn. Missing it can lead to a warrant.");
+
+add("debt","cje","s 35","Property (seizure and sale) order",
+ "The court may issue a property (seizure and sale) order.",
+ "The Sheriff's Office attends and seizes goods, then sells them. This is the step most people mean by bailiffs.");
+
+add("debt","cje","s 59","Earnings appropriation order",
+ "The court may order that a proportion of the debtor's earnings be paid to the judgment creditor.",
+ "The old name was garnishee. Your employer is served and deducts before you are paid.");
+
+add("debt","fpi","s 24","Payment arrangements for fines",
+ "The Registrar may accept payment of an amount by instalments.",
+ "Offer a realistic weekly amount. A defaulted arrangement restarts enforcement.");
+
+/* ---------- INDEX ---------- */
+const IDX = {
+"Traffic, vehicles and parking":[["Road Traffic Act 1974","059 of 1974","law_a703"],["Road Traffic (Administration) Act 2008","039 of 2008","law_a146690"],["Road Traffic (Authorisation to Drive) Act 2008","040 of 2008","law_a146691"],["Road Traffic Code 2000","subsidiary","law_s257"],["Road Traffic (Vehicles) Act 2012","007 of 2012","law_a146881"],["Road Traffic (Vehicles) Regulations 2014","subsidiary","law_s45434"],["Road Traffic (Drug Driving) Regulations 2007","subsidiary","law_s39889"],["Road Traffic (Towing of Vehicles) Regulations 2020","subsidiary","law_s52818"],["Control of Vehicles (Off-road Areas) Act 1978","117 of 1978","law_a179"],["Motor Vehicle (Third Party Insurance) Act 1943","032 of 1943","law_a527"],["Motor Vehicle (Catastrophic Injuries) Act 2016","008 of 2016","law_a147104"],["Perth Parking Management Act 2024","002 of 2024","law_a147417"]],
+"Fines, debt and enforcement":[["Fines, Penalties and Infringement Notices Enforcement Act 1994","093 of 1994","law_a277"],["Civil Judgments Enforcement Act 2004","028 of 2004","law_a9237"],["Restraint of Debtors Act 1984","073 of 1984","law_a694"],["Limitation Act 2005","019 of 2005","law_a9389"],["Magistrates Court (Civil Proceedings) Act 2004","048 of 2004","law_a9258"],["Civil Procedure (Representative Proceedings) Act 2022","030 of 2022","law_a147361"]],
+"Renting and housing":[["Residential Tenancies Act 1987","128 of 1987","law_a693"],["Residential Tenancies Regulations 1989","subsidiary","law_s4744"],["Residential Parks (Long-stay Tenants) Act 2006","032 of 2006","law_a144132"],["Retirement Villages Act 1992","034 of 1992","law_a697"],["Caravan Parks and Camping Grounds Act 1995","034 of 1995","law_a103"],["Community Titles Act 2018","032 of 2018","law_a147205"],["Property Law Act 1969","032 of 1969","law_a636"],["Commercial Tenancy (Retail Shops) Agreements Act 1985","043 of 1985","law_a149"],["Building Act 2011","024 of 2011","law_a146834"],["Building Services (Complaint Resolution and Administration) Act 2011","016 of 2011","law_a146826"],["Plumbers Licensing Act 1995","072 of 1995","law_a869"]],
+"Buying, consumer and money":[["Fair Trading Act 2010","057 of 2010","law_a146804"],["Motor Vehicle Dealers Act 1973","101 of 1973","law_a525"],["Motor Vehicle Repairers Act 2003","068 of 2003","law_a6996"],["Pawnbrokers and Second-hand Dealers Act 1994","088 of 1994","law_a578"],["Credit Act 1984","099 of 1984","law_a191"],["Real Estate and Business Agents Act 1978","072 of 1978","law_a672"],["Business Names Act 1962","008 of 1962","law_a97"],["Chattel Securities Act 1987","101 of 1987","law_a119"],["Building and Construction Industry (Security of Payment) Act 2021","004 of 2021","law_a147300"],["Construction Contracts Act 2004","016 of 2004","law_a7030"],["Commercial Arbitration Act 2012","023 of 2012","law_a146897"]],
+"Work and employment":[["Industrial Relations Act 1979","114 of 1979","law_a380"],["Minimum Conditions of Employment Act 1993","014 of 1993","law_a516"],["Long Service Leave Act 1958","044 of 1958","law_a468"],["Work Health and Safety Act 2020","036 of 2020","law_a147282"],["Workers Compensation and Injury Management Act 2023","021 of 2023","law_a147404"],["Mines Safety and Inspection Act 1994","062 of 1994","law_a515"],["Public Sector Management Act 1994","031 of 1994","law_a647"],["Public and Bank Holidays Act 1972","063 of 1972","law_a639"]],
+"Family, relationships and violence":[["Restraining Orders Act 1997","019 of 1997","law_a1817"],["Restraining Orders Regulations 1997","subsidiary","law_s4745"],["Family Court Act 1997","040 of 1997","law_a1839"],["Children and Community Services Act 2004","034 of 2004","law_a9243"],["Children's Court of Western Australia Act 1988","069 of 1988","law_a124"],["Working with Children (Criminal Record Checking) Act 2004","065 of 2004","law_a9277"],["Wills Act 1970","012 of 1970","law_a909"],["Inheritance (Family and Dependants Provision) Act 1972","057 of 1972","law_a382"],["Births, Deaths and Marriages Registration Act 1998","039 of 1998","law_a1897"]],
+"Criminal charges, bail and court":[["Criminal Code","028 of 1913","law_a196"],["Criminal Procedure Act 2004","071 of 2004","law_a9284"],["Bail Act 1982","086 of 1982","law_a62"],["Criminal Appeals Act 2004","060 of 2004","law_a9267"],["Misuse of Drugs Act 1981","066 of 1981","law_a522"],["Criminal Injuries Compensation Act 2003","077 of 2003","law_a6998"],["Criminal Investigation Act 2006","058 of 2006","law_a146588"],["Criminal and Found Property Disposal Act 2006","057 of 2006","law_a146587"],["Criminal Law (Mental Impairment) Act 2023","010 of 2023","law_a147388"],["Criminal Property Confiscation Act 2000","068 of 2000","law_a2058"],["Weapons Act 1999","018 of 1999","law_a1942"],["Firearms Act 2024","023 of 2024","law_a147438"],["Prisons Act 1981","115 of 1981","law_a633"]],
+"Courts, claims and legal help":[["Magistrates Court Act 2004","047 of 2004","law_a9257"],["Civil Liability Act 2002","035 of 2002","law_a4345"],["Legal Aid Commission Act 1976","143 of 1976","law_a445"],["Rules of the Supreme Court 1971","subsidiary","law_s4764"],["Fatal Accidents Act 1959","020 of 1959","law_a267"],["Law Reform (Contributory Negligence and Tortfeasors' Contribution) Act 1947","023 of 1947","law_a439"]],
+"Government, police and complaints":[["Freedom of Information Act 1992","076 of 1992","law_a290"],["Information Commissioner Act 2024","052 of 2024","law_a147471"],["Privacy and Responsible Information Sharing Act 2024","051 of 2024","law_a147470"],["Public Interest Disclosure Act 2003","029 of 2003","law_a6372"],["Parliamentary Commissioner Act 1971","064 of 1971","law_a572"],["Corruption and Crime Commission Act 2003","048 of 2003","law_a6503"],["Police Act 1892","55 Vict. No. 27","law_a615"],["Local Government Act 1995","074 of 1995","law_a465"],["Public Meetings and Processions Act 1984","023 of 1984","law_a644"]],
+"Health, disability and death":[["Mental Health Act 2014","024 of 2014","law_a147019"],["Public Health Act 2016","018 of 2016","law_a147114"],["Medicines and Poisons Act 2014","013 of 2014","law_a147008"],["Coroners Act 1996","002 of 1996","law_a185"],["Cremation Act 1929","022 of 1929","law_a193"],["Cemeteries Act 1986","102 of 1986","law_a113"]],
+"Home, animals and neighbourhood":[["Cat Act 2011","055 of 2011","law_a146861"],["Bush Fires Act 1954","053 of 1954","law_a95"],["Litter Act 1979","081 of 1979","law_a463"],["Waste Avoidance and Resource Recovery Act 2007","036 of 2007","law_a146643"],["Liquor Control Act 1988","054 of 1988","law_a461"],["Retail Barring Orders Act 2026","017 of 2026","law_a147536"]],
+"Land, building and business structure":[["Planning and Development Act 2005","037 of 2005","law_a9408"],["Land Administration Act 1997","030 of 1997","law_a1828"],["Mining Act 1978","107 of 1978","law_a517"],["Partnership Act 1895","59 Vict. No. 23","law_a577"],["Limited Partnerships Act 2016","054 of 2016","law_a147144"],["Co-operatives Act 2009","024 of 2009","law_a146722"],["First Home Owner Grant Act 2000","016 of 2000","law_a2000"]]
+};
+const REG = "https://www.legislation.wa.gov.au/legislation/statutes.nsf/";
+
+/* ---------- NAV ---------- */
+const panes = ["start","search","ask","acts","tools","set"];
+document.querySelectorAll("nav button").forEach(b=>{
+  b.onclick = ()=>{
+    document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on");
+    panes.forEach(p=>document.getElementById("p-"+p).classList.toggle("hide", p!==b.dataset.p));
+    window.scrollTo(0,0);
+  };
+});
+document.getElementById("totop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+
+/* ---------- AREA CARDS ---------- */
+const areasEl = document.getElementById("areas");
+AREAS.forEach(([k,title,desc])=>{
+  const b=document.createElement("button");
+  b.className="card";
+  b.innerHTML='<b>'+title+'</b><span>'+desc+'</span>';
+  b.onclick=()=>{
+    document.querySelector('nav button[data-p="search"]').click();
+    document.getElementById("q").value="";
+    render(P.filter(p=>p.area===k), "results", "scount");
+  };
+  areasEl.appendChild(b);
+});
+
+/* ---------- RENDER ---------- */
+function card(p){
+  const c = COMP[p.comp];
+  return '<div class="prov"><div class="cite">'+c[0]+' '+p.sec+'</div><div class="h">'+p.head+
+  '</div><q>'+p.quote+'</q><div class="plain">'+p.plain+
+  '</div><div class="foot"><span class="tag">'+c[1]+'</span><span>as at '+c[2]+
+  '</span><a href="'+c[3]+'" target="_blank" rel="noopener">Official text</a></div></div>';
+}
+function render(list,elId,countId){
+  document.getElementById(elId).innerHTML = list.map(card).join("");
+  document.getElementById(countId).textContent = list.length+" provisions";
+}
+
+/* ---------- SEARCH ---------- */
+const q=document.getElementById("q");
+q.addEventListener("input",()=>{
+  const v=q.value.trim().toLowerCase();
+  if(!v){ document.getElementById("results").innerHTML=""; document.getElementById("scount").textContent=""; return; }
+  const hits=P.filter(p=>(p.head+" "+p.plain+" "+p.quote+" "+p.sec+" "+COMP[p.comp][0]).toLowerCase().includes(v));
+  render(hits,"results","scount");
+});
+
+/* ---------- INDEX ---------- */
+const idxEl=document.getElementById("idx");
+Object.entries(IDX).forEach(([group,rows])=>{
+  const h=document.createElement("h2"); h.textContent=group; idxEl.appendChild(h);
+  const ul=document.createElement("ul"); ul.className="idx";
+  rows.forEach(([t,no,id])=>{
+    const li=document.createElement("li");
+    li.innerHTML='<span class="t">'+t+'</span><span class="no">'+no+'</span><a class="o" target="_blank" rel="noopener" href="'+REG+id+'.html&amp;view=consolidated">Official</a>';
+    ul.appendChild(li);
+  });
+  idxEl.appendChild(ul);
+});
+document.getElementById("idxq").addEventListener("input",e=>{
+  const v=e.target.value.trim().toLowerCase();
+  document.querySelectorAll("#idx h2").forEach(h=>h.classList.toggle("hide",false));
+  let n=0;
+  document.querySelectorAll("#idx li").forEach(li=>{
+    const hit=!v||li.textContent.toLowerCase().includes(v);
+    li.classList.toggle("hide",!hit); if(hit)n++;
+  });
+  document.getElementById("icount").textContent=v?n+" matches":"";
+});
+
+/* ---------- SETTINGS ---------- */
+const S={key:"",model:"venice-uncensored",temp:"0.2"};
+try{Object.assign(S,JSON.parse(localStorage.getItem("waLaw")||"{}"));}catch(e){}
+document.getElementById("key").value=S.key;
+document.getElementById("model").value=S.model;
+document.getElementById("temp").value=S.temp;
+document.getElementById("save").onclick=()=>{
+  S.key=document.getElementById("key").value.trim();
+  S.model=document.getElementById("model").value;
+  S.temp=document.getElementById("temp").value;
+  localStorage.setItem("waLaw",JSON.stringify(S));
+  document.getElementById("saved").textContent="Saved on this device.";
+};
+
+/* ---------- ASK ---------- */
+const STOP="the a an of to in on for and or is are was were be been it this that with at by from as if you your my me i what how when where do does did not no".split(" ");
+function score(p,words){
+  const hay=(p.head+" "+p.plain+" "+p.quote+" "+COMP[p.comp][0]).toLowerCase();
+  let s=0; words.forEach(w=>{ if(w.length>2 && hay.includes(w)) s++; });
+  return s;
+}
+document.getElementById("askgo").onclick=async()=>{
+  const out=document.getElementById("askout");
+  const question=document.getElementById("askq").value.trim();
+  if(!question){ out.innerHTML='<div class="note">Type a question first.</div>'; return; }
+  const words=question.toLowerCase().replace(/[^a-z0-9\s]/g," ").split(/\s+/).filter(w=>w&&!STOP.includes(w));
+  const ranked=P.map(p=>({p,s:score(p,words)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,6);
+  if(!ranked.length){ out.innerHTML='<div class="note">Nothing in the corpus matched. Try different words, or search by section number.</div>'; return; }
+  const picked=ranked.map(x=>x.p);
+  out.innerHTML='<h2>Provisions found</h2>'+picked.map(card).join('<hr style="border:0;border-top:1px solid #dfe4e6;margin:14px 0">')+'<div id="ansbox"></div>';
+  if(!S.key){ document.getElementById("ansbox").innerHTML='<div class="note">No API key saved. Add one in Settings to get a written answer — the provisions above still stand on their own.</div>'; return; }
+  const ctx=picked.map(p=>COMP[p.comp][0]+" "+p.sec+" ("+p.head+"): \""+p.quote+"\" ["+COMP[p.comp][1]+" as at "+COMP[p.comp][2]+"]").join("\n\n");
+  document.getElementById("ansbox").innerHTML='<div class="ans">Thinking…</div>';
+  try{
+    const r=await fetch("https://api.venice.ai/api/v1/chat/completions",{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Authorization":"Bearer "+S.key},
+      body:JSON.stringify({model:S.model,temperature:parseFloat(S.temp)||0.2,messages:[
+        {role:"system",content:"You explain Western Australian law to people representing themselves. Use ONLY the provisions supplied. Cite section numbers exactly as given. If the provisions do not answer the question, say so plainly and do not invent a section. Be direct, short, and practical. End with the next concrete step and any deadline that appears in the provisions. Plain English. No preamble."},
+        {role:"user",content:"Provisions:\n\n"+ctx+"\n\nQuestion: "+question}
+      ]})
+    });
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    const j=await r.json();
+    document.getElementById("ansbox").innerHTML='<div class="ans">'+j.choices[0].message.content+'</div>';
+  }catch(e){
+    document.getElementById("ansbox").innerHTML='<div class="note">Request failed ('+e.message+'). The provisions above are still the answer; check the key in Settings.</div>';
+  }
+};
+
+/* ---------- TOOLS ---------- */
+function pu(){
+  const v=parseFloat(document.getElementById("puval").value)||0;
+  const n=parseFloat(document.getElementById("punum").value)||0;
+  const t=v*n;
+  document.getElementById("puout").innerHTML = n+" penalty units at $"+v.toFixed(2)+" each<br><b>$"+t.toLocaleString("en-AU",{minimumFractionDigits:2,maximumFractionDigits:2})+"</b>";
+}
+document.getElementById("puval").oninput=pu;
+document.getElementById("punum").oninput=pu;
+pu();
+
+const DEADLINES=[["Infringement notice — pay or elect",28],["Unfair dismissal claim (28 days)",28],["Tenancy breach notice to remedy",14],["Rent increase notice",60],["Routine inspection notice",7],["Tenant ending a periodic tenancy",21],["Police order expires",3]];
+function dd(){
+  const raw=document.getElementById("ddate").value;
+  const box=document.getElementById("dout");
+  if(!raw){ box.innerHTML="Pick a date."; return; }
+  const base=new Date(raw+"T00:00:00");
+  box.innerHTML = DEADLINES.map(([label,days])=>{
+    const d=new Date(base.getTime()+days*86400000);
+    const txt=d.toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+    return '<div style="display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #eef1f2"><span>'+label+'</span><b style="font-size:.95rem;margin:0;white-space:nowrap">'+txt+'</b></div>';
+  }).join("");
+}
+document.getElementById("ddate").oninput=dd;
+</script>
+</body>
+</html>

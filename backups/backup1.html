@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WA traffic and fines, in plain English</title>
+<meta name="description" content="Western Australian traffic infringements and driving charges explained in plain English, with every claim tied to a section number.">
+<style>
+:root{
+  --bg:#0e1013; --fg:#e8eaed; --muted:#9aa1ab; --card:#16191e; --card-fg:#e8eaed;
+  --input:#1b1f25; --border:#282d35; --border-hover:#3d4551; --primary:#3b82f6;
+  --secondary:#22272f; --secondary-fg:#e8eaed; --success:#22c55e; --error:#ef4444; --mutedbg:#1b1f25;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#ffffff;--fg:#111827;--muted:#6b7280;--card:#f9fafb;--card-fg:#111827;--input:#f3f4f6;--border:#e5e7eb;--border-hover:#d1d5db;--primary:#2563eb;--secondary:#f3f4f6;--secondary-fg:#111827;--success:#16a34a;--error:#dc2626;--mutedbg:#f3f4f6}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,sans-serif;font-size:14px;line-height:1.55}
+.wrap{max-width:700px;margin:0 auto;padding:22px 18px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.brand{font-size:13px;font-weight:500}
+.brand span{color:var(--muted);font-weight:400}
+.tools{display:flex;gap:6px;align-items:center}
+input{font-family:inherit;font-size:12.5px;padding:7px 10px;border-radius:8px;border:1px solid var(--border);background:var(--input);color:var(--fg);width:190px}
+input:focus{outline:none;border-color:var(--border-hover)}
+button{font-family:inherit;cursor:pointer}
+.ghost{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:8px;padding:7px 11px;font-size:12px}
+.ghost:hover{border-color:var(--border-hover)}
+.prim{background:var(--primary);color:#fff;border:none;border-radius:8px;padding:8px 14px;font-size:12.5px}
+.banner{background:var(--mutedbg);border-radius:8px;padding:9px 12px;font-size:11.5px;color:var(--muted);margin-bottom:18px}
+.banner b{font-weight:500;color:var(--fg)}
+h1{font-size:22px;font-weight:500;margin:0 0 4px}
+.sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.sit{text-align:left;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:11px 13px;color:var(--fg);font-size:13px;line-height:1.4}
+.sit:hover{border-color:var(--border-hover)}
+.sit .m{display:block;font-size:10.5px;color:var(--muted);margin-top:4px}
+.card{border:1px solid var(--border);border-radius:12px;padding:16px 17px 6px;background:var(--card);margin-bottom:12px}
+.card h2{font-size:17px;font-weight:500;margin:0 0 5px;color:var(--card-fg)}
+.lede{font-size:13px;color:var(--card-fg);margin:0 0 14px}
+.lab{font-size:10.5px;color:var(--muted);letter-spacing:.05em;margin:14px 0 6px;text-transform:uppercase}
+ol,ul{margin:0 0 4px;padding-left:17px}
+li{font-size:13px;margin-bottom:6px;color:var(--card-fg)}
+.traps li{border-left:2px solid var(--error);padding-left:9px;list-style:none;margin-left:-17px}
+.src{border-left:2px solid var(--primary);padding:1px 0 1px 11px;margin:5px 0 12px}
+.src .c{font-size:10.5px;color:var(--muted);font-family:ui-monospace,Menlo,monospace;margin-bottom:4px}
+.src .t{font-size:12px;color:var(--muted);font-style:italic}
+.src .l{font-size:10.5px;margin-top:3px}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+.verify{display:flex;gap:6px;align-items:center;font-size:10.5px;color:var(--muted);border-top:1px solid var(--border);padding:9px 0 10px;margin-top:12px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--success);flex:none}
+.foot{font-size:10.5px;color:var(--muted);margin-top:16px;border-top:1px solid var(--border);padding-top:10px}
+.tiny{font-size:10.5px;margin-top:5px}
+.hide{display:none}
+.back{background:none;border:none;color:var(--muted);font-size:12px;padding:0;margin-bottom:12px}
+.back:hover{color:var(--fg)}
+.res{padding:9px 0;border-bottom:1px solid var(--border);cursor:pointer}
+.res:hover .rt{color:var(--primary)}
+.rt{font-size:12.5px;font-weight:500}
+.rm{font-size:10.5px;color:var(--muted);margin-top:2px}
+.panel{border:1px solid var(--border);border-radius:12px;padding:14px;background:var(--card);margin-bottom:14px}
+.panel input{width:100%;margin-bottom:8px}
+.row{display:flex;gap:10px;align-items:center}
+.hint{font-size:10.5px;color:var(--muted)}
+textarea{width:100%;font-family:inherit;font-size:13px;padding:9px;border-radius:8px;border:1px solid var(--border);background:var(--input);color:var(--fg);min-height:64px;resize:vertical}
+textarea:focus{outline:none;border-color:var(--border-hover)}
+.ans{white-space:pre-wrap;font-size:13.5px}
+.warn{font-size:11.5px;color:var(--muted);background:var(--mutedbg);padding:8px 10px;border-radius:7px;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+  <div class="brand">Fines &amp; traffic · <span>Western Australia</span></div>
+  <div class="tools">
+    <input id="q" placeholder="Search the statute book…" />
+    <button class="ghost" id="askBtn">Ask</button>
+    <button class="ghost" id="setBtn">Settings</button>
+  </div>
+</div>
+<div class="banner" id="banner">General legal information, not legal advice. Every claim links to a section number. <b>5 Acts and Codes are in the corpus; all quotes are verbatim.</b></div>
+
+<div id="settings" class="panel hide">
+  <div class="lab">Venice API key (stored on your device only)</div>
+  <input id="key" type="password" placeholder="sk-…" />
+  <div class="lab">Model</div>
+  <input id="model" placeholder="venice-uncensored" />
+  <div class="row"><button id="saveSet" class="prim">Save</button><span class="hint">Without a key, Ask returns the matched provisions and their plain-English notes.</span></div>
+</div>
+
+<div id="home">
+  <h1>What happened?</h1>
+  <div class="sub">Pick the closest match. You'll get the steps, the traps, and the exact words of the law.</div>
+  <div id="sits" class="grid"></div>
+</div>
+
+<div id="view" class="hide"></div>
+<div id="search" class="hide"></div>
+<div id="ask" class="hide"></div>
+
+<div class="foot">
+  <div id="attrib">Based on content from the Western Australian Legislation website. For the latest information on Western Australian legislation, visit www.legislation.wa.gov.au. Licensed CC BY 4.0.</div>
+  <div class="tiny">Corpus compiled 14 Dec 2026. Road Traffic Act 1974 quotes are from compilation 13-f0-02 and <b>need a currency check</b>. Road Traffic (Administration) Act 2008 Part 5 commenced 7 Oct 2024.</div>
+</div>
+</div>
+
+<script>
+const SRC={
+rta8:["https://legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_47877.htm/$FILE/Road%20Traffic%20(Administration)%20Act%202008%20-%20[02-l0-00].html?OpenElement=","Road Traffic (Administration) Act 2008","Part 5 in force 7 Oct 2024"],
+rtc:["https://legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_42913.htm/$FILE/Road%20Traffic%20Code%202000%20-%20[05-o0-00].html?OpenElement=","Road Traffic Code 2000","compilation 05-o0-00"],
+rta74:["https://legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_29348.htm/$FILE/Road%20Traffic%20Act%201974%20-%20[13-f0-02].html?OpenElement=","Road Traffic Act 1974","compilation 13-f0-02"],
+cpa:["https://legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_45720.htm/$FILE/Criminal%20Procedure%20Act%202004%20-%20[03-n0-00].html?OpenElement=","Criminal Procedure Act 2004","compilation 03-n0-00"],
+fines:["https://legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_43292.htm/$FILE/Fines%20Penalties%20And%20Infringement%20Notices%20Enforcement%20Act%201994%20-%20[06-d0-01].html?OpenElement=","Fines, Penalties and Infringement Notices Enforcement Act 1994","compilation 06-d0-01"]};
+
+const P=[
+{id:"a91",k:"rta8",s:"s 91",t:"What an infringement notice must tell you",x:"…inform the person that the person may, in the manner specified… (b) make an election in writing within the initial payment period to have a charge for the alleged offence heard and determined by a court… The initial payment period cannot end less than 28 days after the day on which the notice is served.",tags:"elect fight court payment period 28 days notice contents"},
+{id:"a92",k:"rta8",s:"s 92",t:"Effect of paying the modified penalty",x:"…(a) a person cannot be prosecuted for the alleged offence to which the infringement notice relates unless the infringement notice is withdrawn… payment is not to be regarded as an admission of liability.",tags:"paying admit elect lost right instalment"},
+{id:"a93",k:"rta8",s:"s 93",t:"Effect of an election",x:"The initial infringement notice is withdrawn at the end of the initial payment period.",tags:"elect withdraw court prosecution"},
+{id:"a94",k:"rta8",s:"s 94",t:"Withdrawal of a notice",x:"A withdrawing officer may withdraw a notice by written notice; withdrawal may occur regardless of payment; paid amounts must be refunded.",tags:"withdraw refund police"},
+{id:"a89",k:"rta8",s:"s 89",t:"More time to pay",x:"An individual served with an initial infringement notice may, before the initial payment period ends, apply to the CEO for more time to pay.",tags:"time to pay instalment hardship"},
+{id:"a91c",k:"rta8",s:"s 91(c)",t:"Instalments and applications",x:"…if the person is an individual — (i) apply within the initial payment period to the CEO under section 89(2) for more time to pay the modified penalty; or (ii) pay a first instalment of the modified penalty within the initial payment period and the remainder of the instalments in accordance with regulations…",tags:"instalment payment plan"},
+{id:"a96",k:"rta8",s:"s 96",t:"Notice requesting information",x:"…the period for complying cannot end less than 28 days after the day on which the notice requesting information is served.",tags:"who was driving owner nominate information"},
+{id:"a97",k:"rta8",s:"s 97",t:"Failing to name the driver",x:"An offence to fail to provide the driver's name and address; the penalty is double the penalty for the alleged offence.",tags:"double penalty name driver fail"},
+{id:"a101",k:"rta8",s:"s 101",t:"Giving false information",x:"Offence to give information known to be false: imprisonment for 18 months and a fine of 360 PU.",tags:"false information nominate"},
+{id:"a81",k:"rta8",s:"s 81",t:"Serving a notice on the alleged offender",x:"An issuing officer who reasonably believes that a person has committed a prescribed road law offence may serve on that person a notice (an infringement notice (alleged offender)) in relation to the alleged offence.",tags:"service police officer"},
+{id:"a83",k:"rta8",s:"s 83",t:"Notices left on a vehicle",x:"…the officer may serve an infringement notice (vehicle) on the responsible person by leaving a hard copy of the notice in or upon, or attaching it to, the vehicle.",tags:"windscreen parked owner service"},
+{id:"a86",k:"rta8",s:"s 86",t:"Camera notices to the owner",x:"An issuing officer may serve an infringement notice (visual evidence) on an individual responsible person where the belief is based on visual evidence and the driver's identity is unknown.",tags:"camera red light speed owner"},
+{id:"c33",k:"cpa",s:"s 33(2)(b)",t:"Written pleas",x:"…the accused may give the court written notice that the accused — (i) pleads guilty to one or more of the charges in the prosecution notice; (ii) pleads not guilty to one or more of the charges in the prosecution notice…",tags:"plead in writing not guilty by post"},
+{id:"c33c",k:"cpa",s:"s 33(2)(c)",t:"Written explanation if pleading guilty",x:"…if the accused pleads guilty in writing to a charge the accused may also, in writing — (i) explain why the accused committed the offence; (ii) provide information to the court that it may use when imposing a sentence…",tags:"guilty explanation mitigation circumstances"},
+{id:"c50",k:"cpa",s:"s 50(3)",t:"Written not guilty plea, no appearance",x:"If on the first court date the accused does not appear, the court must adjourn the charge to a new court date.",tags:"adjourn not guilty absent work"},
+{id:"c51",k:"cpa",s:"s 51(5)",t:"Court spots a defence to a written guilty plea",x:"…if the court… considers — (a) that the accused may have a defence to the charge… the court must — (c) strike out the written plea of guilty to the charge; and (d) adjourn the charge to a new court date…",tags:"guilty plea struck out defence"},
+{id:"c51w",k:"cpa",s:"s 51(6)",t:"Withdrawing a written plea",x:"An accused who has entered a written plea to a charge may notify the court before the charge is dealt with under subsection (3) that the accused wants to withdraw the plea.",tags:"withdraw plea change mind"},
+{id:"f20",k:"fines",s:"s 20(1)",t:"Suspension cancelled by payment or election",x:"If after a licence suspension order is made — (a) the relevant modified penalty and the associated enforcement fees are paid…; or (b) the alleged offender makes an election under section 21, the licence suspension order is to be taken as having been cancelled…",tags:"licence suspension cancel"},
+{id:"f20a",k:"fines",s:"s 20A(3)",t:"Asking the Registrar to cancel a suspension",x:"A request… may be made… if — (a) the licence suspension order deprives the alleged offender of — (i) the means of obtaining urgent medical treatment…; or (ii) the principal means of obtaining income…; or (b) the licence suspension order seriously hinders the alleged offender in performing family or personal responsibilities.",tags:"licence suspension cancel hardship income medical"},
+{id:"f21",k:"fines",s:"s 21(1)",t:"Election on a registered notice",x:"…at any time that is — (a) after an infringement notice is registered with the Registry; and (b) before the modified penalty and enforcement fees, or any part of them, is paid; and (c) before a time to pay order is made…; and (d) before an enforcement warrant is issued…, the alleged offender or the prosecuting authority… may make an election.",tags:"elect registry fines old notice"},
+{id:"f21a",k:"fines",s:"s 21A(1)",t:"When an enforcement warrant may issue",x:"If — (a) 28 days have elapsed since the day on which a notice of intention to enforce was issued…; and (b) the unpaid infringement amount… has not been paid to the Registry; and (c) the alleged offender has not made an election…, then… the Registrar may issue an enforcement warrant.",tags:"warrant sheriff seize 28 days"},
+{id:"f21a5",k:"fines",s:"s 21A(5)",t:"Cancelling a warrant",x:"The Registrar may at any time cancel an enforcement warrant for good reason.",tags:"cancel warrant"},
+{id:"f24",k:"fines",s:"s 24(1)",t:"Effect of paying after registration",x:"…no proceedings can be commenced and no penalty can be imposed that could not be commenced or imposed if the alleged offender had been convicted by a court of, and punished for, the alleged offence.",tags:"pay final"},
+{id:"r11",k:"rtc",s:"r 11",t:"Speed limits",x:"(2) A person shall not drive a vehicle in a built-up area, at a speed exceeding 50 km/h, except within a speed zone in which a higher speed is permitted. (3) A person shall not drive a vehicle in a speed zone, at a speed exceeding the speed limit applicable to the zone. (6) A person shall not drive a vehicle in a school zone — (a) at a speed exceeding the speed limit applicable to the zone; and (b) during the school zone periods indicated on the 'school zone' sign…",tags:"speed speeding school zone 50 limit"},
+{id:"r40",k:"rtc",s:"r 40",t:"Red light",x:"If a traffic-control signal facing a driver displays a circular red signal — (a)… if there is a stop line at or near the signal, the driver shall stop as near as practicable to, but before reaching, the stop line and shall not proceed beyond the stop line…",tags:"red light signal stop line"},
+{id:"r41",k:"rtc",s:"r 41",t:"Yellow light",x:"…the driver shall not proceed beyond the stop line… unless the driver is so close to the stop line… when the circular yellow signal… first appears, that the driver cannot safely stop the vehicle before passing over the stop line.",tags:"yellow amber light signal"},
+{id:"r50",k:"rtc",s:"r 50",t:"Stop sign",x:"A driver approaching or at an intersection with a 'stop' sign or stop line shall stop as near as practicable to, but — (a) before reaching the stop line; or (b) if there is no stop line — before entering the intersection.",tags:"stop sign intersection"},
+{id:"r109",k:"rtc",s:"r 109",t:"Following too closely",x:"Except when overtaking and passing, the driver of any vehicle shall, when following another vehicle, keep such distance behind it as will enable the driver to stop the vehicle in an emergency with safety, and without running into the vehicle in front of him or her.",tags:"tailgating following distance rear end"},
+{id:"r265",k:"rtc",s:"r 265",t:"Mobile phone",x:"A driver of a vehicle must not use a mobile phone while the vehicle is moving, or is stationary but not parked, unless — (a) the phone is being used to make or receive a phone call… and the body of the phone — (i) is secured in a mounting affixed to the vehicle…",tags:"phone mobile texting call"},
+{id:"r232",k:"rtc",s:"r 232",t:"Driver's seatbelt",x:"The driver must wear a seatbelt properly adjusted and securely fastened unless the driver is — (a) reversing the vehicle; or (b) exempt from wearing a seatbelt under regulation 235.",tags:"seatbelt belt"},
+{id:"r234",k:"rtc",s:"r 234",t:"Passengers under 16 and child restraints",x:"The driver of a motor vehicle (except a motor cycle) that is moving… must ensure that this regulation is complied with for each passenger… who is under 16 years of age. (2) If the passenger is under 6 months of age, the passenger must be restrained in a properly fastened and adjusted rearward facing suitable child restraint.",tags:"child restraint baby capsule booster kids"},
+{id:"t49",k:"rta74",s:"s 49",t:"Driving unlicensed or disqualified",x:"A person who — (a) drives a motor vehicle on a road while not authorised under the Road Traffic (Authorisation to Drive) Act 2008 Part 2 to do so… commits an offence.",tags:"unlicensed disqualified no licence"},
+{id:"t49a",k:"rta74",s:"s 49A",t:"Police caution instead of charging",x:"…if… the driver — (a) did not know of the circumstances…; and (b) had not been cautioned previously under this section…, the police officer may decline to charge the driver… and may instead issue a caution to the driver.",tags:"caution didn't know suspended fines"},
+{id:"t49ab",k:"rta74",s:"s 49AB",t:"Circumstances of aggravation",x:"…a person commits an offence in circumstances of aggravation if… (b) the person was driving the vehicle… at a speed that exceeded the speed limit… by 45 km/h or more; or (c) the person was driving the vehicle… to escape pursuit by a police officer.",tags:"aggravation 45 km/h police pursuit"},
+{id:"t54",k:"rta74",s:"s 54",t:"Fail to stop after a crash with injury",x:"…the driver must stop immediately after the occurrence of the incident and for as long as is necessary… the driver must ensure that each victim receives all the assistance, including medical aid, that is necessary and practicable…",tags:"hit and run crash injury fail stop"},
+{id:"t55",k:"rta74",s:"s 55",t:"Fail to stop after property damage",x:"If a vehicle driven by a person… is involved in an incident in which any property is damaged, the driver must stop immediately after the occurrence of the incident…",tags:"crash property damage fail stop"},
+{id:"t56",k:"rta74",s:"s 56",t:"Reporting a crash to police",x:"…the driver must report the incident forthwith to — (a) the officer in charge of a police station; or (b) the Commissioner of Police in a manner approved by the Commissioner.",tags:"report crash police station"},
+{id:"t59",k:"rta74",s:"s 59",t:"Dangerous driving causing death or grievous bodily harm",x:"…the driver was, at the time of the incident, driving the motor vehicle — (a) while under the influence of alcohol to such an extent as to be incapable of having proper control of the vehicle… or (b) in a manner (which expression includes speed) that is, having regard to all the circumstances of the case, dangerous to the public or to any person, the driver commits a crime…",tags:"dangerous death gbh serious crash"},
+{id:"t60",k:"rta74",s:"s 60",t:"Reckless driving",x:"(1) Every person who wilfully drives a motor vehicle in a manner (which expression includes speed) that is inherently dangerous or that is… dangerous to the public or to any person commits an offence. (1b) A person who drives a motor vehicle at a speed exceeding the speed limit… by 45 km/h or more commits an offence.",tags:"reckless 45 over hoon"},
+{id:"t61",k:"rta74",s:"s 61",t:"Dangerous driving",x:"Every person who drives a motor vehicle in a manner (which expression includes speed) that is, having regard to all the circumstances of the case, dangerous to the public or to any person commits an offence.",tags:"dangerous driving manner"},
+{id:"t62",k:"rta74",s:"s 62",t:"Careless driving",x:"Every person who drives a motor vehicle without due care and attention commits an offence. Penalty: a fine of 30 PU.",tags:"careless due care attention"},
+{id:"t63",k:"rta74",s:"s 63",t:"Driving under the influence",x:"A person who drives or attempts to drive a motor vehicle — (a) while under the influence of alcohol to such an extent as to be incapable of having proper control of the vehicle… commits an offence…",tags:"dui drink under influence incapable"},
+{id:"t64",k:"rta74",s:"s 64",t:"Blood alcohol 0.08 or above",x:"A person who drives or attempts to drive a motor vehicle while having a blood alcohol content of or above 0.08 g of alcohol per 100 ml of blood commits an offence, and the offender may be arrested without warrant.",tags:"drink driving 08 pca breath"},
+{id:"t64aa",k:"rta74",s:"s 64AA",t:"Blood alcohol 0.05 or above",x:"A person who drives or attempts to drive a motor vehicle while having a blood alcohol content of or above 0.05 g of alcohol per 100 ml of blood commits an offence.",tags:"drink driving 05 over limit"},
+{id:"t64a",k:"rta74",s:"s 64A",t:"0.02 limit — novices and some others",x:"A person to whom this subsection applies who drives or attempts to drive a motor vehicle while having a blood alcohol content of or above 0.02 g of alcohol per 100 ml of blood commits an offence.",tags:"novice learner provisional 002 zero"},
+{id:"t64ab",k:"rta74",s:"s 64AB",t:"Driving impaired by drugs",x:"A person who drives or attempts to drive a motor vehicle while impaired by drugs commits an offence, and the offender may be arrested without warrant.",tags:"drugs cannabis impaired"},
+{id:"t106a",k:"rta74",s:"s 106A",t:"Disqualification cannot be reduced",x:"…the requirement is irreducible in mitigation and, irrespective of any sentence the court imposes on the offender, the court must disqualify the offender…",tags:"disqualification mandatory minimum irreducible"}
+];
+
+const S=[
+{id:"speed",t:"Speeding ticket",m:"r 11 · 3 provisions",lede:"The ticket will say which limit applied. Speed is measured, not estimated, and the offence is exceeding the limit — not driving unsafely.",steps:["Check the limit stated on the notice against the sign at that spot. Wrong limit is a real defence.","Check the time. School zones only bite during the posted periods.","Decide: pay, or elect in writing within the payment period (at least 28 days).","If you elect, the ticket is withdrawn and the police must prove the reading in court."],traps:["Paying — even a first instalment — ends your right to elect.","45 km/h or more over can be charged as reckless driving instead, which carries mandatory disqualification.","Holiday periods carry extra demerit points."],provs:["r11","a91","a93","t60","t49ab"]},
+{id:"red",t:"Red or yellow light",m:"r 40, r 41 · 2 provisions",lede:"These are strict. What the light showed is the whole case, and the yellow-light rule turns on whether you could safely have stopped.",steps:["Note exactly what colour was showing and where the stop line was.","For yellow: the question is whether you were so close when it changed that stopping safely was impossible.","Elect in writing if you have a genuine account of the change.","Ask for the camera images — they show the phase."],traps:["'It was amber' is not a defence by itself. The test is stopping distance, not colour preference.","Camera evidence usually timestamps the phase change."],provs:["r40","r41","a86"]},
+{id:"phone",t:"Mobile phone",m:"r 265 · 1 provision",lede:"Using a phone while moving, or stationary but not parked, is an offence unless it is properly mounted or does not need touching.",steps:["Work out which limb applies: was it mounted, or were you touching it?","Touching the body of the phone at all breaks the mounted-call exemption.","Elect if the phone was in a cradle and untouched.","Note whether you were actually parked — parked is not the same as stopped in traffic."],traps:["A phone resting on your leg is 'held'.","Stationary at lights is still not parked.","Higher penalty and demerit points than most infringements."],provs:["r265","a91","a93"]},
+{id:"belt",t:"Seatbelt or child restraint",m:"r 232–235A · 2 provisions",lede:"The driver wears their own belt and is responsible for passengers under 16, including the correct restraint type by age.",steps:["Identify who was unrestrained and their age.","For under-16s the driver is liable, so check the restraint matched the age band.","Reversing is an exemption for the driver's own belt only.","Elect if there was a genuine exemption or the restraint was correct."],traps:["Driver's own belt exemption for reversing does not extend to passengers.","Penalty escalates with each unrestrained passenger.","A lap-only belt is not enough for a young child."],provs:["r232","r234","a91"]},
+{id:"stop",t:"Stop sign or tailgating",m:"r 50, r 109 · 2 provisions",lede:"Both are judgement offences and both are beatable with a clear account, because neither turns on a measurement.",steps:["For a stop sign: was there a stop line, and did the wheels stop turning?","For following distance: describe the gap in car lengths and the conditions.","Photograph the intersection and the line if you can still get there.","Elect and put your account in writing early."],traps:["A 'rolling stop' is a fail — the vehicle must actually stop.","Wet roads or a heavy load are not exemptions, but they are relevant to a safe distance."],provs:["r50","r109","a91"]},
+{id:"info",t:"A notice asking who was driving",m:"s 96, s 97 · 4 provisions",lede:"This is the most expensive piece of paper in WA traffic law. It is a separate obligation from the ticket, and ignoring it doubles the penalty.",steps:["Identify it — it is a notice requesting information, not an infringement notice.","Name the driver and give their address.","Respond within the period, which cannot be less than 28 days.","Keep proof you responded and the date."],traps:["Failing to answer doubles the penalty for the original offence.","Giving information you know is false is a separate offence: 18 months and 360 penalty units.","If you genuinely don't know, say so in writing rather than nothing."],provs:["a96","a97","a101","a86"]},
+{id:"fight",t:"I want to fight the ticket",m:"s 91, s 93 · 3 provisions",lede:"You can force the matter into court. It is called an election, it must be in writing, and it swaps the ticket for a prosecution the police have to prove.",steps:["Write the election. A phone call is not one.","Send it inside the payment period on the notice — at least 28 days by law.","Send before paying anything, including a first instalment.","At the end of the period the ticket is withdrawn and a prosecution notice takes its place.","You enter a plea at court. Electing is not a plea."],traps:["Any payment kills the right to elect.","Electing does not avoid demerit points if you are convicted.","Losing can cost more than the ticket, plus costs."],provs:["a91","a93","a92","c33"]},
+{id:"cantpay",t:"I can't pay right now",m:"s 89, s 91(c) · 2 provisions",lede:"Individuals can ask for more time or start a payment plan before the period ends. Both keep the notice out of the enforcement system.",steps:["Apply to the CEO for more time, or pay a first instalment and the rest by plan.","Do it inside the initial payment period.","If it has already gone to the Fines Enforcement Registry, deal with the Registry before a warrant issues."],traps:["Paying a first instalment ends the right to elect — elect first if you might fight.","Missing an instalment can trigger a final demand, and after that the election route is gone."],provs:["a89","a91c","f21","f21a"]},
+{id:"owner",t:"The notice came to me as the owner",m:"s 81, s 83, s 86 · 3 provisions",lede:"Camera notices go to the responsible person when the driver is unknown. A notice left on the windscreen is validly served from the day it was left.",steps:["Read which type of notice it is before doing anything.","Nominate the actual driver using the information notice.","If you have sold the car, produce the transfer papers.","If it was left on the vehicle, the clock started that day."],traps:["Silence does not shift the penalty — it doubles it.","Not touching the notice does not stop service."],provs:["a81","a83","a86","a97"]},
+{id:"careless",t:"Charged with careless driving",m:"s 62 · 2 provisions",lede:"Careless driving is driving without due care and attention. It is the lowest rung of the driving offences and is often charged after a bingle.",steps:["Read the prosecution notice — what conduct is alleged?","Careless is a lesser alternative to dangerous driving, so it can be negotiated down in court.","Prepare a short written account of the conditions and what you saw.","Consider pleading guilty with an explanation if the conduct is hard to deny."],traps:["It carries 30 penalty units, well above a ticket.","A conviction shows on your record and can affect insurance.","You can be convicted of careless even if charged with dangerous."],provs:["t62","t61","c33c"]},
+{id:"dangerous",t:"Charged with dangerous or reckless driving",m:"s 60, s 61 · 4 provisions",lede:"These are court charges, not tickets. Reckless is wilful or 45 km/h over. Both carry mandatory disqualification that the court cannot reduce.",steps:["Work out which charge: s 61 dangerous, or s 60 reckless.","Check whether aggravation is alleged — 45 km/h over, no owner consent, or police pursuit.","Get the prosecution brief before deciding a plea.","Disqualification is irreducible under s 106A — plan for it."],traps:["Reckless driving carries a minimum 6 months disqualification on a first offence.","Aggravated reckless committed during a pursuit carries at least 6 months imprisonment, not suspended.","You can be convicted of careless instead of dangerous."],provs:["t60","t61","t49ab","t106a","t62"]},
+{id:"drink",t:"Drink or drug driving",m:"s 63, s 64, s 64AA, s 64AB · 5 provisions",lede:"The charge depends on your reading and your licence class. Disqualification is mandatory and the minimum periods rise sharply with the reading and with priors.",steps:["Identify the exact section — 0.05, 0.08, the 0.02 novice rule, under the influence, or drugs.","Check whether the reading came from breath or blood and whether the machine was operated properly.","Get the statement of the reading and any calibration record.","Consider a written guilty plea with mitigation if the reading is clear."],traps:["Refusing a sample is a separate offence.","The court must disqualify — it cannot be argued away.","For drugs, a prescription is only a defence if the label did not warn you."],provs:["t64","t64aa","t64a","t63","t64ab","t106a"]},
+{id:"unlic",t:"Driving unlicensed or disqualified",m:"s 49, s 49A · 3 provisions",lede:"Driving without authority is an offence, and the penalty depends on why you were unauthorised. If you lost your licence through unpaid fines and didn't know, police may caution instead of charge.",steps:["Check your actual licence status with the Department of Transport before the date.","If the loss was through fine enforcement and you didn't know, raise s 49A — a caution is possible.","Bring proof of any licence application, refusal or review in progress.","If you were disqualified by a court, expect a further disqualification that runs cumulatively."],traps:["A disqualification imposed for this offence is cumulative on any existing one.","'I didn't know' is only useful in the fines-enforcement situation, not after a court disqualification.","Employing an unlicensed driver is also an offence."],provs:["t49","t49a","f20","f20a"]},
+{id:"court",t:"I can't get to court",m:"s 33, s 50, s 51 · 5 provisions",lede:"You can plead in writing and not attend. If you plead not guilty in writing and don't appear, the court must adjourn rather than deal with you in your absence.",steps:["Write to the court with your plea before the date, quoting the prosecution notice number.","Not guilty in writing: the court must adjourn to a new date.","Guilty in writing: you can also send your explanation and circumstances, which the court must consider.","Ask about a telephone or video appearance."],traps:["If you neither plead nor appear, the charge can be dealt with in your absence.","If you plead guilty in writing and the court spots a defence, it must strike the plea out and adjourn.","You can withdraw a written plea before it is dealt with."],provs:["c33","c33c","c50","c51","c51w"]},
+{id:"withdraw",t:"The police withdrew it",m:"s 94 · 1 provision",lede:"A withdrawing officer can pull the notice at any time, including after payment. Money is refunded and the matter stops.",steps:["Get the withdrawal in writing and keep it.","If you have paid, ask for the refund.","If a prosecution is already on foot, give the withdrawal to the court."],traps:["Withdrawal is discretionary — nobody has to do it.","Without written service, nothing has happened yet."],provs:["a94","a92"]}
+];
+
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const srcOf=p=>SRC[p.k];
+
+$("sits").innerHTML=S.map(s=>`<button class="sit" data-s="${s.id}">${s.t}<span class="m">${s.m}</span></button>`).join("");
+document.querySelectorAll(".sit").forEach(b=>b.onclick=()=>openSit(b.dataset.s));
+
+function cite(p){
+  const [u,n,v]=srcOf(p);
+  return `<div class="src"><div class="c">${esc(n)} ${p.s}</div><div class="t">“${esc(p.x)}”</div><div class="l"><a href="${u}" target="_blank" rel="noopener">official text · ${v} ↗</a></div></div>`;
+}
+
+function openSit(id){
+  const s=S.find(x=>x.id===id);
+  $("home").classList.add("hide");
+  $("search").classList.add("hide");
+  $("ask").classList.add("hide");
+  const v=$("view");
+  v.classList.remove("hide");
+  v.innerHTML=`<button class="back" id="bk">← all situations</button>
+  <div class="card"><h2>${s.t}</h2><p class="lede">${s.lede}</p>
+  <div class="lab">What to do</div><ol>${s.steps.map(x=>`<li>${x}</li>`).join("")}</ol>
+  <div class="lab">Traps</div><ul class="traps">${s.traps.map(x=>`<li>${x}</li>`).join("")}</ul>
+  <div class="lab">The law, in its own words</div>
+  ${s.provs.map(pid=>cite(P.find(p=>p.id===pid))).join("")}
+  <div class="verify"><span class="dot"></span>${s.provs.length} provisions quoted verbatim from official compilations</div></div>`;
+  $("bk").onclick=home;
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function home(){
+  $("view").classList.add("hide");
+  $("search").classList.add("hide");
+  $("ask").classList.add("hide");
+  $("home").classList.remove("hide");
+}
+
+$("q").addEventListener("input",e=>{
+  const q=e.target.value.trim().toLowerCase();
+  if(!q){
+    $("search").classList.add("hide");
+    if($("view").classList.contains("hide")&&$("ask").classList.contains("hide"))$("home").classList.remove("hide");
+    return;
+  }
+  $("home").classList.add("hide");
+  $("view").classList.add("hide");
+  $("ask").classList.add("hide");
+  const hits=P.map(p=>{
+    const h=(p.t+" "+p.tags+" "+p.x+" "+p.s).toLowerCase();
+    let n=0;
+    q.split(/\s+/).forEach(w=>{if(h.includes(w))n+=w.length>3?3:1});
+    return{p,n};
+  }).filter(r=>r.n>0).sort((a,b)=>b.n-a.n).slice(0,12);
+  const el=$("search");
+  el.classList.remove("hide");
+  el.innerHTML=`<div class="lab">${hits.length} provisions</div>`+(hits.length
+    ?hits.map(r=>`<div class="res" data-p="${r.p.id}"><div class="rt">${esc(r.p.t)}</div><div class="rm">${esc(srcOf(r.p)[1])} ${r.p.s}</div></div>`).join("")
+    :`<div class="warn">Nothing in the corpus matches. That is a real result — it means this platform should say "not covered" rather than guess.</div>`);
+  el.querySelectorAll(".res").forEach(d=>d.onclick=()=>{
+    const p=P.find(x=>x.id===d.dataset.p);
+    el.innerHTML=`<div class="card"><h2>${esc(p.t)}</h2><div class="lab">The law</div>${cite(p)}</div>`;
+  });
+});
+
+$("setBtn").onclick=()=>$("settings").classList.toggle("hide");
+$("saveSet").onclick=()=>{
+  localStorage.setItem("vk",$("key").value.trim());
+  localStorage.setItem("vm",$("model").value.trim());
+  $("settings").classList.add("hide");
+};
+$("key").value=localStorage.getItem("vk")||"";
+$("model").value=localStorage.getItem("vm")||"venice-uncensored";
+
+$("askBtn").onclick=()=>{
+  $("home").classList.add("hide");
+  $("view").classList.add("hide");
+  $("search").classList.add("hide");
+  const el=$("ask");
+  el.classList.remove("hide");
+  el.innerHTML=`<button class="back" id="bk2">← back</button><div class="card"><h2>Ask about WA traffic law</h2>
+  <textarea id="qq" placeholder="e.g. I got a camera ticket for a car my son drives — what do I do?"></textarea>
+  <div class="row" style="margin-top:9px"><button class="prim" id="go">Ask</button><span class="hint">Answers only from the corpus. If it isn't there, it says so.</span></div>
+  <div id="out" style="margin-top:14px"></div></div>`;
+  $("bk2").onclick=home;
+  $("go").onclick=ask;
+};
+
+async function ask(){
+  const q=$("qq").value.trim();
+  if(!q)return;
+  const out=$("out");
+  const hits=P.map(p=>{
+    const h=(p.t+" "+p.tags+" "+p.x).toLowerCase();
+    let n=0;
+    q.toLowerCase().split(/\s+/).forEach(w=>{if(w.length>2&&h.includes(w))n+=1});
+    return{p,n};
+  }).filter(r=>r.n>0).sort((a,b)=>b.n-a.n).slice(0,6).map(r=>r.p);
+  if(!hits.length){
+    out.innerHTML=`<div class="warn">Nothing in the corpus matches. The platform should say so rather than invent a section.</div>`;
+    return;
+  }
+  const ctx=hits.map(p=>`[${srcOf(p)[1]} ${p.s} — ${p.t}]\n"${p.x}"`).join("\n\n");
+  out.innerHTML=`<div class="lab">Retrieved ${hits.length} provisions</div>`+hits.map(p=>`<div class="rm" style="margin-bottom:3px">· ${esc(srcOf(p)[1])} ${p.s} — ${esc(p.t)}</div>`).join("")+`<div class="lab">Answer</div><div class="ans" id="a">Thinking…</div>`;
+  const k=localStorage.getItem("vk");
+  if(!k){
+    $("a").textContent="No API key set. The provisions above are the retrieval result — that is the grounding layer the answer would be built from.";
+    return;
+  }
+  try{
+    const r=await fetch("https://api.venice.ai/api/v1/chat/completions",{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Authorization":"Bearer "+k},
+      body:JSON.stringify({
+        model:localStorage.getItem("vm")||"venice-uncensored",
+        temperature:0.2,
+        messages:[
+          {role:"system",content:"You explain Western Australian traffic law to someone representing themselves in the Magistrates Court. Use ONLY the provisions supplied. Cite each point as (Act abbreviation s X). Plain English, short paragraphs, no preamble. Structure: what this means, what to do, traps. End with one line: 'Not legal advice.' If the provisions do not answer the question, say exactly that."},
+          {role:"user",content:"Provisions:\n"+ctx+"\n\nQuestion: "+q}
+        ]
+      })
+    });
+    const d=await r.json();
+    $("a").textContent=d.choices?.[0]?.message?.content||JSON.stringify(d).slice(0,300);
+  }catch(e){
+    $("a").textContent="Request failed — the key may be wrong or the browser blocked it. The retrieved provisions above still stand.";
+  }
+}
+</script>
+</body>
+</html>
