@@ -36,11 +36,17 @@ Migrations are **not** applied automatically locally, and each `netlify dev` ope
 
 ## Deploy
 
-Any push to `main` builds and publishes. Manual control:
+**Pushes do not deploy.** The rule is to deploy only on request, so builds are stopped on the site (`build_settings.stop_builds`). Pushing to `main` is safe.
+
+To publish, when asked:
 
 ```powershell
 netlify deploy --prod
 ```
+
+For a draft that leaves production alone, drop `--prod`.
+
+Re-enabling auto-deploy on push is the reverse switch: set `stop_builds` to `false` on the site, or toggle "Stop builds" in Site configuration → Build & deploy.
 
 ## Backups
 
