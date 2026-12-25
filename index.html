@@ -567,20 +567,21 @@ document.getElementById("send").onclick=async()=>{
   const q=document.getElementById("aq").value.trim();
   const out=document.getElementById("answer");
   if(!q)return;
-  if(!DB.key){out.innerHTML='<p class="empty">No API key saved. Add one in Settings.</p>';return;}
   out.innerHTML='<p class="empty">Reading the provisions...</p>';
   const ctx=P.map(p=>p.s+" "+COMP[p.c][0]+": "+p.q+" ["+p.pl+"]").join("\n").slice(0,48000);
   try{
-    const r=await fetch("https://api.venice.ai/api/v1/chat/completions",{
-      method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+DB.key},
-      body:JSON.stringify({model:"venice-uncensored",temperature:0.2,messages:[
-        {role:"system",content:"You answer questions about Western Australian law using only the quoted provisions supplied. Name the section for every point. Plain English. Say when the provisions do not cover it. End with one practical next step. General information, not legal advice."},
-        {role:"user",content:"Provisions:\n"+ctx+"\n\nQuestion: "+q}]})
+    const r=await fetch("/.netlify/functions/ask",{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({question:q,context:ctx})
     });
+    if(!r.ok){
+      out.innerHTML='<p class="empty">Ask failed. The service returned '+r.status+'. Try again shortly.</p>';
+      return;
+    }
     const j=await r.json();
     const t=j.choices?.[0]?.message?.content||JSON.stringify(j);
     out.innerHTML='<div class="card"><div class="plain">'+esc(t).replace(/\n/g,"<br>")+'</div></div>';
-  }catch(e){out.innerHTML='<p class="empty">Request failed. Check the key and your connection.</p>';}
+  }catch(e){out.innerHTML='<p class="empty">Request failed. Check your connection and try again.</p>';}
 };
 
 list();renderAreas();
