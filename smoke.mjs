@@ -5,6 +5,7 @@ const html = readFileSync("public/index.html", "utf8");
 const dom = new JSDOM(html, {
   runScripts: "dangerously",
   url: "http://localhost/",
+  pretendToBeVisual: true,
   beforeParse(w) {
     w.scrollTo = () => {};
   },
@@ -31,13 +32,43 @@ check("count is a number", /^\d+ records$/.test(tiles[0].querySelector(".n").tex
 
 // open an area
 tiles[0].click();
-const cards = document.querySelectorAll("#areas .card");
-check("area opens cards", cards.length === 8, "got " + cards.length);
+const cards = document.querySelectorAll("#areas .sbs, #areas .card");
+check("area opens", cards.length > 0, "got " + cards.length);
 check("home chrome hidden", document.getElementById("tiles").style.display === "none");
 check("heading shown", /Charged with an offence/.test(document.getElementById("areas").innerHTML));
+
+// D2 segmented control
+const seg = document.querySelectorAll("#areas .seg button");
+check("seg has 3 modes", seg.length === 3, "got " + seg.length);
+check("desktop default is side by side", seg[2].getAttribute("aria-pressed") === "true");
+const splits = document.querySelectorAll("#areas .sbs");
+check("split rows rendered", splits.length === 8, "got " + splits.length);
+check("split has two columns", splits[0].querySelectorAll(".col").length === 2);
+check("official left, plain right", splits[0].querySelector(".col .act") !== null && splits[0].querySelectorAll(".col")[1].querySelector(".plain") !== null);
+check("scope group label", document.querySelector("#areas .seg").getAttribute("aria-label") === "Reading mode");
+
+// official mode
+seg[0].click();
+check("official mode pressed", document.querySelector('#areas .seg button[data-m="official"]').getAttribute("aria-pressed") === "true");
+check("official shows quote, no plain", document.querySelector("#areas .quote") !== null && document.querySelector("#areas .plain") === null);
+check("official shows act title", document.querySelector("#areas .act") !== null);
+check("mode stored", dom.window.localStorage.getItem("waLawMode") === "official");
+
+// simple mode keeps the old card body
+document.querySelector('#areas .seg button[data-m="simple"]').click();
+check("simple has plain", document.querySelector("#areas .plain") !== null);
+check("simple has no split", document.querySelector("#areas .sbs") === null);
+check("simple keeps official term above plain", document.querySelector("#areas .plainhead i") !== null);
+
 // back
 document.getElementById("back").click();
 check("back restores", document.getElementById("tiles").style.display === "" && document.querySelectorAll("#areas .card").length === 0);
+check("back clears area", document.getElementById("areas").innerHTML === "");
+
+// reopening remembers the mode
+document.querySelectorAll("#tiles .tile[data-a]")[1].click();
+check("mode remembered", document.querySelector('#areas .seg button[aria-pressed="true"]').dataset.m === "simple");
+document.getElementById("back").click();
 
 // entry links route
 document.querySelector('#p-start .entries button[data-p="mistakes"]').click();

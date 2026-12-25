@@ -48,6 +48,32 @@ textarea{min-height:80px;resize:vertical}
 .foot a{color:var(--acc)}
 .top-btn{background:none;border:0;color:var(--acc);font:600 .79rem inherit;cursor:pointer;padding:0}
 .empty{color:var(--mute);font-size:.85rem;padding:12px 0}
+.areatop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.areatop h2{margin-bottom:2px}
+.seg{display:flex;flex:0 0 auto;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{background:var(--pan);border:0;border-left:1px solid var(--line);color:var(--mute);padding:7px 9px;font:600 .7rem inherit;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.seg button:first-child{border-left:0}
+.seg button:hover{color:var(--acc)}
+.seg button[aria-pressed="true"]{background:#132a22;color:var(--acc)}
+.sbs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:8px;margin:0 0 11px;overflow:hidden;background:var(--pan)}
+.sbs .col{padding:13px;min-width:0;max-height:52vh;overflow:auto;overscroll-behavior:contain}
+.sbs .col+.col{border-left:1px solid var(--line);background:#0c100f}
+.sbs .col .quote{margin-top:0}
+.act{color:var(--mute);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;margin:0 0 7px}
+.pd{color:var(--mute);font-size:.74rem;margin:0 0 3px}
+.offh{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin:0 0 8px}
+.offh b{font-size:.9rem}
+.offh .sec{color:var(--acc);font-size:.76rem;font-weight:600;white-space:nowrap}
+.plainhead{color:var(--mute);font-size:.68rem;letter-spacing:.05em;margin:0 0 4px}
+.plainhead i{font-style:normal;color:#9fb0ab;text-transform:none;letter-spacing:0}
+.only{display:block}
+@media (max-width:760px){
+  .sbs{grid-template-columns:1fr}
+  .sbs .col{max-height:none}
+  .sbs .col+.col{border-left:0;border-top:1px solid var(--line)}
+  .seg{width:100%;margin:0 0 12px}
+  .seg button{flex:1;padding:10px 4px;font-size:.66rem}
+}
 .purpose{font-size:1rem;max-width:62ch;color:var(--ink);margin:0 0 20px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:0 0 22px}
 .tile{background:var(--pan);border:1px solid var(--line);border-left:2px solid var(--line);border-radius:6px;padding:14px;cursor:pointer;display:block;text-align:left;font:inherit;color:inherit}
@@ -483,14 +509,66 @@ document.getElementById("totop").onclick=()=>window.scrollTo(0,0);
 
 function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
 
-function card(p){
+function plainhead(p){
+  return '<div class="plainhead">'+esc(p.s)+' &middot; <i>'+esc(p.h)+'</i></div>';
+}
+function plainBody(p){
+  return '<div class="plain">'+esc(p.pl)+'</div>'
+   +(p.tr?'<div class="trap"><b>Trap</b>'+esc(p.tr)+'</div>':'');
+}
+function citation(p){
   const c=COMP[p.c]||["Unknown Act","","",""];
-  return '<div class="card"><div class="top"><b>'+esc(p.h)+'</b><span class="sec">'+esc(p.s)+'</span></div>'
-   +'<div class="quote">&ldquo;'+esc(p.q)+'&rdquo;</div>'
-   +'<div class="plain">'+esc(p.pl)+'</div>'
-   +(p.tr?'<div class="trap"><b>Trap</b>'+esc(p.tr)+'</div>':'')
-   +'<div class="meta">'+esc(c[0])+' &middot; compilation '+esc(c[1])+' &middot; currency '+esc(c[2])
-   +' &middot; <a href="'+c[3]+'" target="_blank" rel="noopener">official text</a></div></div>';
+  return '<div class="meta">'+esc(c[0])+' &middot; compilation '+esc(c[1])+' &middot; currency '+esc(c[2])
+   +' &middot; <a href="'+esc(c[3])+'" target="_blank" rel="noopener">official text</a></div>';
+}
+function officialBody(p){
+  const c=COMP[p.c]||["Unknown Act","","",""];
+  return '<div class="act">'+esc(c[0])+'</div>'
+   +(p.pt?'<div class="pd">Part '+esc(p.pt)+'</div>':'')
+   +(p.dv?'<div class="pd">Division '+esc(p.dv)+'</div>':'')
+   +'<div class="offh"><span class="sec">'+esc(p.s)+'</span><b>'+esc(p.h)+'</b></div>'
+   +'<div class="quote">&ldquo;'+esc(p.q)+'&rdquo;</div>';
+}
+
+// SIMPLE mode body. Search results always use this.
+function card(p){
+  return '<div class="card">'+plainhead(p)+plainBody(p)+citation(p)+'</div>';
+}
+
+const MODES=["official","simple","sbs"];
+const MODE_KEY="waLawMode";
+const modeQuery=window.matchMedia("(max-width:760px)");
+function readMode(){
+  try{const m=localStorage.getItem(MODE_KEY);if(MODES.includes(m))return m;}catch(e){}
+  return modeQuery.matches?"simple":"sbs";
+}
+let mode=readMode();
+let openA=null;
+
+function record(p,m){
+  if(m==="official")return '<div class="card">'+officialBody(p)+citation(p)+'</div>';
+  if(m==="simple")return card(p);
+  return '<div class="sbs"><div class="col">'+officialBody(p)+citation(p)+'</div>'
+   +'<div class="col">'+plainhead(p)+plainBody(p)+'</div></div>';
+}
+
+// Keep the two columns of a split view on the same reading line.
+function syncSplit(root){
+  root.querySelectorAll(".sbs").forEach(box=>{
+    const cols=box.querySelectorAll(".col");
+    if(cols.length<2)return;
+    const link=(from,to)=>{
+      let lock=false;
+      from.addEventListener("scroll",()=>{
+        if(lock)return;
+        const a=from.scrollHeight-from.clientHeight,b=to.scrollHeight-to.clientHeight;
+        if(a<=0||b<=0)return;
+        lock=true;to.scrollTop=(from.scrollTop/a)*b;
+        requestAnimationFrame(()=>{lock=false;});
+      });
+    };
+    link(cols[0],cols[1]);link(cols[1],cols[0]);
+  });
 }
 
 // Tiles are ordered criminal first, then civil, then the rest.
@@ -500,14 +578,27 @@ const GROUPOF={criminal:0,traffic:0,family:0,bail:0,tenancy:1,consumer:1,work:1,
 
 function countOf(a){return P.filter(p=>p.a===a).length;}
 
-function openArea(a){
+function openArea(a){openA=a;renderArea();}
+
+function renderArea(){
+  const a=openA;
   const meta=AREAS.find(x=>x[0]===a)||["","",""];
   document.querySelectorAll("#p-start .purpose,#p-start .tiles,#p-start .find,#p-start .az,#p-start .entries").forEach(el=>el.style.display="none");
-  document.getElementById("areas").innerHTML=
-    '<h2>'+esc(meta[1])+'</h2><p class="count">'+esc(meta[2])+'</p>'
-    +P.filter(p=>p.a===a).map(card).join("")
+  const box=document.getElementById("areas");
+  box.innerHTML=
+    '<div class="areatop"><div><h2>'+esc(meta[1])+'</h2><p class="count">'+esc(meta[2])+'</p></div>'
+    +'<div class="seg" role="group" aria-label="Reading mode">'
+    +MODES.map(m=>'<button data-m="'+m+'" aria-pressed="'+(m===mode)+'">'+(m==="sbs"?"Side by side":m==="official"?"Official":"Simple")+'</button>').join("")
+    +'</div></div>'
+    +P.filter(p=>p.a===a).map(p=>record(p,mode)).join("")
     +'<p class="count"><button class="top-btn" id="back">All areas</button></p>';
-  document.getElementById("back").onclick=renderAreas;
+  box.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{
+    mode=b.dataset.m;
+    try{localStorage.setItem(MODE_KEY,mode);}catch(e){}
+    renderArea();
+  });
+  document.getElementById("back").onclick=()=>{openA=null;renderAreas();};
+  if(mode==="sbs")syncSplit(box);
   window.scrollTo(0,0);
 }
 
