@@ -1,0 +1,9 @@
+{
+  "name": "wa-law",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WA law platform. Single-page index.html plus a Netlify function proxying the Venice API.",
+  "scripts": {
+    "dev": "netlify dev"
+  }
+}

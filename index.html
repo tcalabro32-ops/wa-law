@@ -595,3 +595,8 @@ list();renderAreas();
 </script>
 </body>
 </html>
+
+Server work: Netlify functions live in netlify/functions. Never put an API key in index.html.
+The Ask pane calls POST /.netlify/functions/ask with {question, context}.
+Env vars VENICE_KEY, SUPABASE_URL, SUPABASE_ANON exist in Netlify only.
+Commit after each task with the task id. Do not push.
