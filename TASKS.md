@@ -1,29 +1,48 @@
-\# Queue
+D1 Replace the Start pane with the directory home page described in the prompt. Wire tile counts. Commit D1.
 
+D2 Add the three-mode segmented control and the side-by-side renderer. Keep the old single-column card as the SIMPLE mode body. Commit D2.
 
+D3 Extend the record shape and migrate all existing records. Update renderer, search and Ask context. Commit D3.
 
-After each task: git add -A, git commit with the task id, then continue.
+D4 Add the Glossary pane, Common mistakes pane, Common scenarios pane and Directory pane, all empty but styled and routed. Commit D4.
 
-Stop only on a task marked BLOCKED or when the list is empty.
+D5 Populate Glossary with 40 terms drawn from existing records. Verify each against the register. Commit D5.
 
-Verify every section against legislation.wa.gov.au before writing it.
+D6 Populate Common mistakes with 15 entries. Commit D6.
 
+D7 Populate Common scenarios with 10 entries, each linking to records. Commit D7.
 
+D8 Criminal: list every verifiable offence in the Criminal Code and Criminal Procedure Act, official text only. Commit D8.
 
-C1 Add COMP.crim for the Criminal Procedure Act 2004 with current compilation, currency and official link from the register.
+D9 Criminal: write pl, el, pen, wear, aka for every D8 record. Commit D9.
 
-C2 Add area \["criminal","Charged with an offence","Arrest, charges, court dates, pleas, penalties."] and 8 cards on arrest, charge, bail hearing, first appearance, plea, mention dates, summary vs indictable, and time limits.
+D10 Traffic: list every verifiable offence in the Road Traffic Act. Commit D10.
 
-C3 Add area \["courts","Going to court","Filing, service, mentions, hearings, appeals."] and 8 cards on filing, service, default, adjournment, appeals, and self-representation.
+D11 Traffic: plain fields for D10. Commit D11.
 
-C4 Add area \["government","Dealing with government","FOI, decisions, complaints, ombudsman."] and 8 cards.
+D12 Family violence: Restraining Orders Act offences and orders. Commit D12.
 
-C5 Add area \["health","Health and hospitals","Consent, records, complaints, mental health."] and 8 cards.
+D13 Family violence: plain fields. Commit D13.
 
-C6 Add area \["housing","Housing and homelessness","Social housing, bond help, crisis accommodation."] and 8 cards.
+D14 Bail: Bail Act records. Commit D14.
 
-C7 Add area \["land","Land and neighbours","Boundaries, fences, dividing fences, encroachment."] and 8 cards.
+D15 Bail: plain fields. Commit D15.
 
-C8 Audit: report any card with a missing compilation date, a dead link, or a trap that only repeats the quote. Fix what you can, list the rest.
+D16 Tenancy: complete the Residential Tenancies Act set. Commit D16.
 
-S1 BLOCKED until a Supabase URL and anon key exist. Note it and finish the rest.
+D17 Tenancy: plain fields. Commit D17.
+
+D18 Consumer: complete the ACL set. Commit D18.
+
+D19 Consumer: plain fields. Commit D19.
+
+D20 Work, debt: remaining records and plain fields. Commit D20.
+
+D21 Courts, government, health, housing, land: records and plain fields, one area per commit.
+
+D22 Audit: every record has src, ver, compilation and currency. List gaps. Commit D22.
+
+D23 Full parse check, mobile pass, report record counts per area. Commit D23.
+
+BLOCKED — Supabase auth for saved research trails. Note and skip.
+

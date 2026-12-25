@@ -32,6 +32,14 @@ npm run dev
 
 `netlify dev` serves the function on `http://localhost:8888` and reads `.env`. The page is the smoke test at `/`; the function is `/.netlify/functions/ask`.
 
+## Check
+
+```powershell
+npm run smoke
+```
+
+Loads `public/index.html` in jsdom, exercises the panes, tiles and search, and fails on any script error. It is not a browser, so it proves the wiring and nothing about looks. Run it before every commit that touches the page.
+
 Migrations are **not** applied automatically locally, and each `netlify dev` opens a fresh local database port. Run `netlify database migrations apply` before testing anything that touches the rate limiter.
 
 ## Deploy

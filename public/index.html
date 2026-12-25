@@ -48,10 +48,33 @@ textarea{min-height:80px;resize:vertical}
 .foot a{color:var(--acc)}
 .top-btn{background:none;border:0;color:var(--acc);font:600 .79rem inherit;cursor:pointer;padding:0}
 .empty{color:var(--mute);font-size:.85rem;padding:12px 0}
+.purpose{font-size:1rem;max-width:62ch;color:var(--ink);margin:0 0 20px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:0 0 22px}
+.tile{background:var(--pan);border:1px solid var(--line);border-left:2px solid var(--line);border-radius:6px;padding:14px;cursor:pointer;display:block;text-align:left;font:inherit;color:inherit}
+.tile:hover,.tile:focus-visible{border-color:var(--acc);border-left-color:var(--acc);background:#111816;outline:0}
+.tile b{display:block;font-size:.97rem;letter-spacing:-.01em}
+.tile .n{display:block;color:var(--mute);font-size:.78rem;margin-top:6px;font-variant-numeric:tabular-nums}
+.tile.grp{grid-column:1/-1;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 0 6px;margin-top:6px;cursor:default;color:var(--mute);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.find{margin:0 0 10px}
+.az{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 20px}
+.az button{background:none;border:1px solid var(--line);color:var(--mute);width:26px;height:26px;border-radius:4px;font:600 .72rem inherit;cursor:pointer;padding:0}
+.az button:hover{border-color:var(--acc);color:var(--acc)}
+.entries{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.entries .btn:hover{border-color:var(--acc);color:var(--acc)}
+@media (max-width:620px){
+  .tiles{grid-template-columns:1fr}
+  .tile.grp{grid-column:auto}
+  nav{flex-wrap:nowrap;overflow-x:auto;gap:2px;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+  nav button{flex:1 0 auto;width:100%;padding:10px 12px;font-size:.8rem}
+  .header,.sub{font-size:.88rem}
+  .entries .btn{flex:1 1 100%;text-align:center;padding:11px 14px}
+  h1{font-size:1.25rem}
+}
+
 </style>
 </head>
 <body>
-<div class="build"><div class="wrap">build 2026-12-15h · single file, no external data</div></div>
+<div class="build"><div class="wrap">build 2026-12-26 · directory home</div></div>
 <header><div class="wrap">
 <h1>WA law in plain English</h1>
 <p class="sub">Western Australian legislation, quoted, with the traps marked. General information, not legal advice.</p>
@@ -73,9 +96,35 @@ textarea{min-height:80px;resize:vertical}
 <main class="wrap">
 
 <div class="pane on" id="p-start">
-<h2>Pick the situation</h2>
+<p class="purpose">Western Australian law, quoted from the official register and explained in plain English. Start with the situation that fits you, or search the charge or topic.</p>
+<div class="tiles" id="tiles"></div>
+<div class="find"><input id="homeq" placeholder="Search a charge or topic, or a section number"></div>
+<div class="az" id="az"></div>
+<div class="entries">
+<button class="btn ghost" data-p="mistakes">Common mistakes</button>
+<button class="btn ghost" data-p="scenarios">Common scenarios</button>
+<button class="btn ghost" data-p="glossary">Glossary</button>
+</div>
 <p class="count" id="total"></p>
 <div id="areas"></div>
+</div>
+
+<div class="pane" id="p-mistakes">
+<h2>Common mistakes</h2>
+<p class="count">Each entry names the mistake, what it costs, and the fix.</p>
+<div id="mistakes"></div>
+</div>
+
+<div class="pane" id="p-scenarios">
+<h2>Common scenarios</h2>
+<p class="count">Walk-throughs for the situations people actually arrive with.</p>
+<div id="scenarios"></div>
+</div>
+
+<div class="pane" id="p-glossary">
+<h2>Glossary</h2>
+<p class="count">Official terms, what they really mean, and the section they come from.</p>
+<div id="glossary"></div>
 </div>
 
 <div class="pane" id="p-search">
@@ -422,14 +471,14 @@ const RAW=[
 ["land","pla","s 122","A building built over the boundary","Where any building on land encroaches on a part of adjoining land, either the encroaching owner or the owner of the adjoining land may apply to the Court to make an order, and if the encroachment was not intentional and did not arise from gross negligence the Court may make an order vesting the encroached part in the encroaching owner.","A garage over the line can be regularised by vesting the strip, instead of being pulled down.","Careless building can defeat the relief. The court can order money as well as land, so survey before you pour a slab."]];
 
 const P=RAW.map(a=>({a:a[0],c:a[1],s:a[2],h:a[3],q:a[4],pl:a[5],tr:a[6]}));
-const PANES=["start","search","ask","acts","cases","comm","events","queries","tools","rules","watch","set"];
+const PANES=["start","mistakes","scenarios","glossary","search","ask","acts","cases","comm","events","queries","tools","rules","watch","set"];
 
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
-  document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));
-  b.classList.add("on");
-  PANES.forEach(p=>document.getElementById("p-"+p).classList.toggle("on",p===b.dataset.p));
+function goPane(p){
+  document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x.dataset.p===p));
+  PANES.forEach(k=>{const el=document.getElementById("p-"+k);if(el)el.classList.toggle("on",k===p);});
   window.scrollTo(0,0);
-});
+}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>goPane(b.dataset.p));
 document.getElementById("totop").onclick=()=>window.scrollTo(0,0);
 
 function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
@@ -444,17 +493,57 @@ function card(p){
    +' &middot; <a href="'+c[3]+'" target="_blank" rel="noopener">official text</a></div></div>';
 }
 
+// Tiles are ordered criminal first, then civil, then the rest.
+const GROUPS=["Criminal and police","Civil","Courts, government and services"];
+const ORDER=["criminal","traffic","family","bail","tenancy","consumer","work","debt","courts","government","health","housing","land"];
+const GROUPOF={criminal:0,traffic:0,family:0,bail:0,tenancy:1,consumer:1,work:1,debt:1,courts:2,government:2,health:2,housing:2,land:2};
+
+function countOf(a){return P.filter(p=>p.a===a).length;}
+
+function openArea(a){
+  const meta=AREAS.find(x=>x[0]===a)||["","",""];
+  document.querySelectorAll("#p-start .purpose,#p-start .tiles,#p-start .find,#p-start .az,#p-start .entries").forEach(el=>el.style.display="none");
+  document.getElementById("areas").innerHTML=
+    '<h2>'+esc(meta[1])+'</h2><p class="count">'+esc(meta[2])+'</p>'
+    +P.filter(p=>p.a===a).map(card).join("")
+    +'<p class="count"><button class="top-btn" id="back">All areas</button></p>';
+  document.getElementById("back").onclick=renderAreas;
+  window.scrollTo(0,0);
+}
+
 function renderAreas(){
-  document.getElementById("areas").innerHTML=AREAS.map(a=>
-    '<div class="area" data-a="'+a[0]+'"><b>'+esc(a[1])+'</b><span>'+esc(a[2])+'</span></div>').join("");
-  document.querySelectorAll(".area").forEach(d=>d.onclick=()=>{
-    const a=d.dataset.a;
-    document.getElementById("areas").innerHTML=P.filter(p=>p.a===a).map(card).join("")
-     +'<p class="count"><button class="top-btn" id="back">All areas</button></p>';
-    document.getElementById("back").onclick=renderAreas;
+  document.querySelectorAll("#p-start .purpose,#p-start .tiles,#p-start .find,#p-start .az,#p-start .entries").forEach(el=>el.style.display="");
+  const sorted=ORDER.map(a=>AREAS.find(x=>x[0]===a)).filter(Boolean)
+    .concat(AREAS.filter(x=>!ORDER.includes(x[0])));
+  let html="",grp=-1;
+  sorted.forEach(a=>{
+    const g=GROUPOF[a[0]]??2;
+    if(g!==grp&&g>grp){grp=g;html+='<div class="tile grp">'+GROUPS[g]+'</div>';}
+    html+='<button class="tile" data-a="'+a[0]+'"><b>'+esc(a[1])+'</b><span class="n">'+countOf(a[0])+' records</span></button>';
   });
+  const tiles=document.getElementById("tiles");
+  tiles.innerHTML=html;
+  tiles.querySelectorAll(".tile[data-a]").forEach(t=>t.onclick=()=>openArea(t.dataset.a));
+
+  const az=document.getElementById("az");
+  if(!az.innerHTML){
+    az.innerHTML="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").map(c=>'<button data-l="'+c+'">'+c+'</button>').join("");
+    az.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+      const q=document.getElementById("q");q.value=b.dataset.l;goPane("search");
+      q.dispatchEvent(new Event("input"));
+    });
+  }
+  document.getElementById("areas").innerHTML="";
 }
 document.getElementById("total").textContent=P.length+" provisions across "+AREAS.length+" areas.";
+
+document.getElementById("homeq").oninput=e=>{
+  const v=e.target.value;
+  if(v.trim().length<2)return;
+  const q=document.getElementById("q");
+  q.value=v;goPane("search");q.dispatchEvent(new Event("input"));
+};
+document.querySelectorAll("#p-start .entries button").forEach(b=>b.onclick=()=>goPane(b.dataset.p));
 
 document.getElementById("q").oninput=e=>{
   const t=e.target.value.trim().toLowerCase();
