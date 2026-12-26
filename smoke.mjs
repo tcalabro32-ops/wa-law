@@ -103,6 +103,9 @@ check("array fields present", RAW.every((r) => ARR.every((k) => Array.isArray(r[
 check("every record has src", RAW.every((r) => /^https:/.test(r.src)));
 check("ver is a known state", RAW.every((r) => r.ver === "VERIFIED" || r.ver === "UNVERIFIED"));
 check("no leftover old index shape", RAW.every((r) => !("tr" in r) || typeof r.tr === "string"));
+check("the shape is exactly the twelve fields", RAW.every((r) => Object.keys(r).filter((k) => !["pt", "dv", "tr"].includes(k)).sort().join() === ["a", "aka", "c", "el", "h", "pen", "pl", "q", "s", "src", "ver", "wear"].sort().join()));
+check("search indexes the plain, proof and penalty fields", /p\.h,p\.pl,p\.tr,p\.s,p\.q,p\.pen,p\.wear/.test(html));
+check("ask context carries the plain text and the penalty", /\[plain: /.test(html) && /\[penalty: /.test(html));
 
 // exercise the optional-field render path on a real record
 const P = dom.window.eval("P");
