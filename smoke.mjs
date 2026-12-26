@@ -161,6 +161,11 @@ check("tenancy rows carry official text", TN.every((p) => p.q && p.q.length > 30
 check("every tenancy offence has a penalty line", TN.filter((p) => p.c === "rta1987" && /\$/.test(p.pen)).length >= 40, TN.filter((p) => /\$/.test(p.pen)).length + "");
 check("the bond and social housing rows survive in housing", ["s 11AA", "s 18A", "s 71F", "s 71G", "s 71I", "s 59D"].every((s) => P.some((p) => p.a === "housing" && p.c === "rta1987" && p.s === s)));
 check("every tenancy record is written up", TN.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
+const CO = P.filter((p) => p.a === "consumer");
+check("consumer set covers the ACL", CO.filter((p) => p.c === "acl").length >= 280, CO.filter((p) => p.c === "acl").length + "");
+check("consumer rows carry official text", CO.every((p) => p.q && p.q.length > 25 && p.h && p.s.startsWith("s ") && p.src));
+check("the Fair Trading Act application row survives", CO.some((p) => p.c === "fta" && p.s === "s 19"));
+check("every ACL offence section has a penalty line", CO.filter((p) => p.c === "acl" && /offence|contraven/i.test(p.q)).every((p) => p.pen && /penalty|fine|\$/i.test(p.pen)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));

@@ -1,0 +1,305 @@
+﻿s 1 | Application of this Schedule | - | -
+s 2 | Definitions | - | -
+s 3 | Meaning of consumer | P | -
+s 3(10) | You are presumed to be a consumer | P | -
+s 4 | Misleading representations with respect to future matters | - | -
+s 5 | When donations are treated as supplies or acquisitions | P | -
+s 6 | Related bodies corporate | - | -
+s 7 | Meaning of manufacturer | - | -
+s 8 | Goods affixed to land or premises | - | -
+s 9 | Meaning of safety defect in relation to goods | - | -
+s 10 | Asserting a right to payment | - | -
+s 11 | References to acquisition, supply and re-supply | - | -
+s 12 | Application of Schedule in relation to leases and licences of land and buildings | - | -
+s 13 | Loss or damage to include injury | - | -
+s 14 | Meaning of continuing credit contract | - | -
+s 15 | Contraventions of this Schedule | - | -
+s 16 | Severability | - | -
+s 17 | References to provisions in this Schedule | - | -
+s 18 | Misleading or deceptive conduct | P | -
+s 19 | Application of this Part to information providers | - | -
+s 20 | Unconscionable conduct within the meaning of the unwritten law | - | -
+s 21 | Unconscionable conduct in connection with goods or services | P | -
+s 22A | Presumptions relating to whether representations are misleading | - | -
+s 23 | Unfair terms of consumer contracts and small business contracts | P | -
+s 24 | Meaning of unfair | P | -
+s 25 | Examples of unfair terms | P | -
+s 26 | Terms that define main subject matter of consumer contracts or small business contracts etc. are unaffected | - | -
+s 27 | Standard form contracts | P | -
+s 28 | Contracts to which this Part does not apply | - | -
+s 28A | This Part does not apply to certain contracts connected with financial markets | - | -
+s 29 | False or misleading representations about goods or services | - | -
+s 30 | False or misleading representations about sale etc. of land | - | -
+s 31 | Misleading conduct relating to employment | - | -
+s 32 | Offering rebates, gifts, prizes etc. | - | -
+s 33 | Misleading conduct as to the nature etc. of goods | - | -
+s 34 | Misleading conduct as to the nature etc. of services | - | -
+s 35 | Bait advertising | - | -
+s 36 | Wrongly accepting payment | - | -
+s 37 | Misleading representations about certain business activities | - | -
+s 38 | Application of provisions of this Division to information providers | - | -
+s 39 | Unsolicited cards etc. | - | -
+s 40 | Assertion of right to payment for unsolicited goods or services | - | -
+s 41 | Liability etc. of recipient for unsolicited goods | - | -
+s 42 | Liability of recipient for unsolicited services | - | -
+s 43 | Assertion of right to payment for unauthorised entries or advertisements | - | -
+s 44 | Participation in pyramid schemes | - | -
+s 45 | Meaning of pyramid scheme | - | -
+s 46 | Marketing schemes as pyramid schemes | - | -
+s 47 | Multiple pricing | - | -
+s 48 | Single price to be specified in certain circumstances | - | -
+s 49 | Referral selling | - | -
+s 50 | Harassment and coercion | - | -
+s 51 | Guarantee as to title | - | -
+s 52 | Guarantee as to undisturbed possession | - | -
+s 53 | Guarantee as to undisclosed securities etc. | - | -
+s 54 | Guarantee as to acceptable quality | - | -
+s 54(1) | Acceptable quality | P | -
+s 54(2) | How acceptable quality is judged | P | -
+s 54(4)-(5) | Faults you were told about | P | -
+s 54(7) | If you inspected it first | P | -
+s 55 | Guarantee as to fitness for any disclosed purpose etc. | - | -
+s 55(1) | Fitness for a purpose you disclosed | P | -
+s 55(3) | When the guarantee falls away | P | -
+s 56 | Guarantee relating to the supply of goods by description | P | -
+s 57 | Guarantees relating to the supply of goods by sample or demonstration model | P | -
+s 58 | Guarantee as to repairs and spare parts | P | -
+s 59 | Guarantee as to express warranties | P | -
+s 60 | Guarantee as to due care and skill | P | -
+s 61 | Guarantees as to fitness for a particular purpose etc. | P | -
+s 62 | Guarantee as to reasonable time for supply | P | -
+s 63 | Services to which this Subdivision does not apply | - | -
+s 64 | Guarantees not to be excluded etc. by contract | P | -
+s 64A | Limitation of liability for failures to comply with guarantees | P | -
+s 65 | Application of this Division to supplies of gas, electricity and telecommunications | - | -
+s 66 | Display notices | - | -
+s 67 | Conflict of laws | - | -
+s 68 | Convention on Contracts for the International Sale of Goods | - | -
+s 69 | Meaning of unsolicited consumer agreement | - | -
+s 70 | Presumption that agreements are unsolicited consumer agreements | - | -
+s 71 | Meaning of dealer | - | -
+s 72 | Meaning of negotiation | - | -
+s 73 | Permitted hours for negotiating an unsolicited consumer agreement | P | -
+s 74 | Disclosing purpose and identity | - | -
+s 75 | Ceasing to negotiate on request | - | -
+s 76 | Informing person of termination period etc. | - | -
+s 77 | Liability of suppliers for contraventions by dealers | - | -
+s 78 | Requirement to give document to the consumer | - | -
+s 79 | Requirements for all unsolicited consumer agreements etc. | - | -
+s 80 | Additional requirements for unsolicited consumer agreements not negotiated by telephone | - | -
+s 81 | Requirements for amendments of unsolicited consumer agreements | - | -
+s 82 | Terminating an unsolicited consumer agreement during the termination period | P | -
+s 83 | Effect of termination | - | -
+s 84 | Obligations of suppliers on termination | - | -
+s 85 | Obligations and rights of consumers on termination | - | -
+s 86 | Prohibition on supplies etc. | - | -
+s 87 | Repayment of payments received after termination | - | -
+s 88 | Prohibition on recovering amounts after termination | - | -
+s 89 | Certain provisions of unsolicited consumer agreements void | - | -
+s 90 | Waiver of rights | - | -
+s 91 | Application of this Division to persons to whom rights of consumers and suppliers are assigned etc. | - | -
+s 92 | Application of this Division to supplies to third parties | - | -
+s 93 | Effect of contravening this Division | - | -
+s 94 | Regulations may limit the application of this Division | - | -
+s 95 | Application of this Division to certain conduct covered by the Corporations Act | - | -
+s 96 | Lay-by agreements must be in writing etc. | P | -
+s 97 | Termination of lay-by agreements by consumers | - | -
+s 98 | Termination of lay-by agreements by suppliers | - | -
+s 99 | Effect of termination | P | -
+s 99A | Meaning of gift card | - | -
+s 99B | Gift cards to be redeemable for at least 3 years | P | -
+s 99C | When gift card ceases to be redeemable to appear prominently on gift card | - | -
+s 99D | Terms and conditions not to allow post-supply fees | P | -
+s 99E | Post-supply fees not to be demanded or received | - | -
+s 99F | Certain terms and conditions of gift card void | - | -
+s 99G | Regulations may limit application of this Division | - | -
+s 100 | Supplier must provide proof of transaction etc. | P | -
+s 101 | Consumer may request an itemised bill | - | -
+s 102 | Prescribed requirements for warranties against defects | - | -
+s 103 | Repairers must comply with prescribed requirements | - | -
+s 104 | Making safety standards for consumer goods and product related services | - | -
+s 106 | Supplying etc. consumer goods that do not comply with safety standards | - | -
+s 107 | Supplying etc. product related services that do not comply with safety standards | - | -
+s 108 | Requirements relating to alternative methods of complying | - | -
+s 108A | Requirement to give information or documents | - | -
+s 109 | Interim bans on consumer goods or product related services that will or may cause injury to any person etc. | - | -
+s 110 | Places in which interim bans apply | - | -
+s 111 | Ban period for interim bans | - | -
+s 112 | Interaction of multiple interim bans | - | -
+s 113 | Revocation of interim bans | - | -
+s 114 | Permanent bans on consumer goods or product related services | - | -
+s 115 | Places in which permanent bans apply | - | -
+s 116 | When permanent bans come into force | - | -
+s 117 | Revocation of permanent bans | - | -
+s 118 | Supplying etc. consumer goods covered by a ban | - | -
+s 119 | Supplying etc. product related services covered by a ban | - | -
+s 122 | Compulsory recall of consumer goods | - | -
+s 123 | Contents of a recall notice | - | -
+s 124 | Obligations of a supplier in relation to a recall notice | - | -
+s 125 | Notification by persons who supply consumer goods outside Australia if there is compulsory recall | - | -
+s 126 | Interaction of multiple recall notices | - | -
+s 127 | Compliance with recall notices | - | -
+s 128 | Notification requirements for a voluntary recall of consumer goods | - | -
+s 129 | Safety warning notices about consumer goods and product related services | - | -
+s 130 | Announcement of the results of an investigation etc. | - | -
+s 131 | Suppliers to report consumer goods associated with the death or serious injury or illness of any person | - | -
+s 132 | Suppliers to report product related services associated with the death or serious injury or illness of any person | - | -
+s 132A | Confidentiality of notices given under this Division | - | -
+s 133 | Liability under a contract of insurance | - | -
+s 134 | Making information standards for goods and services | - | -
+s 136 | Supplying etc. goods that do not comply with information standards | - | -
+s 137 | Supplying etc. services that do not comply with information standards | - | -
+s 137B | Requirement to give information or documents | - | -
+s 138 | Liability for loss or damage suffered by an injured individual | - | -
+s 139 | Liability for loss or damage suffered by a person other than an injured individual | - | -
+s 140 | Liability for loss or damage suffered by a person if other goods are destroyed or damaged | - | -
+s 141 | Liability for loss or damage suffered by a person if land, buildings or fixtures are destroyed or damaged | - | -
+s 142 | Defences to defective goods actions | - | -
+s 143 | Time for commencing defective goods actions | - | -
+s 144 | Liability joint and several | - | -
+s 145 | Survival of actions | - | -
+s 146 | No defective goods action where workersΓÇÖ compensation law etc. applies | - | -
+s 147 | Unidentified manufacturer | - | -
+s 148 | Commonwealth liability for goods that are defective only because of compliance with Commonwealth mandatory standard | - | -
+s 149 | Representative actions by the regulator | - | -
+s 150 | Application of all or any provisions of this Part etc. not to be excluded or modified | - | -
+s 151 | False or misleading representations about goods or services | - | -
+s 152 | False or misleading representations about sale etc. of land | - | -
+s 153 | Misleading conduct relating to employment | - | -
+s 154 | Offering rebates, gifts, prizes etc. | - | -
+s 155 | Misleading conduct as to the nature etc. of goods | - | -
+s 156 | Misleading conduct as to the nature etc. of services | - | -
+s 157 | Bait advertising | - | -
+s 158 | Wrongly accepting payment | - | -
+s 159 | Misleading representations about certain business activities | - | -
+s 160 | Application of provisions of this Division to information providers | - | -
+s 161 | Unsolicited cards etc. | - | -
+s 162 | Assertion of right to payment for unsolicited goods or services | - | -
+s 163 | Assertion of right to payment for unauthorised entries or advertisements | - | -
+s 164 | Participation in pyramid schemes | - | -
+s 165 | Multiple pricing | - | $
+s 166 | Single price to be specified in certain circumstances | - | -
+s 167 | Referral selling | - | -
+s 168 | Harassment and coercion | - | -
+s 169 | Display notices | - | $
+s 170 | Permitted hours for negotiating an unsolicited consumer agreement | - | $
+s 171 | Disclosing purpose and identity | - | $
+s 172 | Ceasing to negotiate on request | - | $
+s 173 | Informing person of termination period etc. | - | $
+s 174 | Requirement to give document to the consumer | - | $
+s 175 | Requirements for all unsolicited consumer agreements etc. | - | $
+s 176 | Additional requirements for unsolicited consumer agreements not negotiated by telephone | - | $
+s 177 | Requirements for amendments of unsolicited consumer agreements | - | $
+s 178 | Obligations of suppliers on termination | - | $
+s 179 | Prohibition on supplies etc. | - | $
+s 180 | Repayment of payments received after termination | - | $
+s 181 | Prohibition on recovering amounts after termination | - | $
+s 182 | Certain provisions of unsolicited consumer agreements void | - | $
+s 183 | Waiver of rights | - | $
+s 184 | Application of this Division to persons to whom rights of consumers and suppliers are assigned etc. | - | -
+s 185 | Application of this Division to supplies to third parties | - | -
+s 186 | Regulations may limit the application of this Division | - | -
+s 187 | Application of this Division to certain conduct covered by the Corporations Act | - | -
+s 188 | Lay-by agreements must be in writing etc. | - | $
+s 189 | Termination charges | - | $
+s 190 | Termination of lay-by agreements by suppliers | - | $
+s 191 | Refund of amounts | - | $
+s 191A | Gift cards to be redeemable for at least 3 years | - | $
+s 191B | When gift card ceases to be redeemable to appear prominently on gift card | - | $
+s 191C | Terms and conditions not to allow post-supply fees | - | $
+s 191D | Post-supply fees not to be demanded or received | - | $
+s 191E | Regulations may limit the application of this Division | - | -
+s 192 | Prescribed requirements for warranties against defects | - | $
+s 193 | Repairers must comply with prescribed requirements | - | $
+s 194 | Supplying etc. consumer goods that do not comply with safety standards | - | -
+s 195 | Supplying etc. product related services that do not comply with safety standards | - | -
+s 196 | Requirement to nominate a safety standard | - | $
+s 197 | Supplying etc. consumer goods covered by a ban | - | -
+s 198 | Supplying etc. product related services covered by a ban | - | -
+s 199 | Compliance with recall orders | - | -
+s 200 | Notification by persons who supply consumer goods outside Australia if there is compulsory recall | - | $
+s 201 | Notification requirements for a voluntary recall of consumer goods | - | $
+s 202 | Suppliers to report consumer goods etc. associated with the death or serious injury or illness of any person | - | $
+s 203 | Supplying etc. goods that do not comply with information standards | - | -
+s 204 | Supplying etc. services that do not comply with information standards | - | -
+s 205 | Compliance with substantiation notices | - | $
+s 206 | False or misleading information etc. | - | $
+s 207 | Reasonable mistake of fact | - | -
+s 208 | Act or default of another person etc. | - | -
+s 209 | Publication of advertisements in the ordinary course of business | - | -
+s 210 | Supplying goods acquired for the purpose of re-supply | - | -
+s 211 | Supplying services acquired for the purpose of re-supply | - | -
+s 212 | Prosecutions to be commenced within 3 years | - | -
+s 213 | Preference must be given to compensation for victims | - | -
+s 214 | Penalties for contraventions of the same nature etc. | - | -
+s 215 | Penalties for previous contraventions of the same nature etc. | - | -
+s 216 | Granting of injunctions etc. | - | -
+s 217 | Criminal proceedings not to be brought for contraventions of Chapter 2 or 3 | - | -
+s 218 | Regulator may accept undertakings | - | -
+s 219 | Regulator may require claims to be substantiated etc. | - | -
+s 220 | Extending periods for complying with substantiation notices | - | -
+s 221 | Compliance with substantiation notices | - | -
+s 222 | False or misleading information etc. | - | -
+s 223 | Regulator may issue a public warning notice | - | -
+s 224 | Pecuniary penalties | P | -
+s 225 | Pecuniary penalties and offences | - | -
+s 226 | Defence | - | -
+s 227 | Preference must be given to compensation for victims | - | -
+s 228 | Civil action for recovery of pecuniary penalties | - | -
+s 229 | Indemnification of officers | - | $
+s 230 | Certain indemnities not authorised and certain documents void | - | -
+s 232 | Injunctions | - | -
+s 233 | Consent injunctions | - | -
+s 234 | Interim injunctions | - | -
+s 235 | Variation and discharge of injunctions | - | -
+s 236 | Actions for damages | - | -
+s 237 | Compensation orders etc. on application by an injured person or the regulator | - | -
+s 238 | Compensation orders etc. arising out of other proceedings | - | -
+s 239 | Orders to redress etc. loss or damage suffered by non-parties | - | -
+s 240 | Determining whether to make a redress order etc. for non-parties | - | -
+s 241 | When a non-party is bound by a redress order etc. | - | -
+s 243 | Kinds of orders that may be made | - | -
+s 243A | Orders made in favour of party to contract containing unfair term | - | -
+s 243B | Orders made on application of the regulator to prevent and remedy unfair contract terms | - | -
+s 245 | Interaction with other provisions | - | -
+s 246 | Non-punitive orders | - | -
+s 247 | Adverse publicity orders | - | -
+s 248 | Order disqualifying a person from managing corporations | - | -
+s 249 | Privilege against exposure to penalty or forfeitureΓÇödisqualification from managing corporations | - | -
+s 250 | Declarations relating to consumer contracts and small business contracts | - | -
+s 251 | Publication of advertisement in the ordinary course of business | - | -
+s 252 | Supplying consumer goods for the purpose of re-supply | - | -
+s 253 | Supplying product related services for the purpose of re-supply | - | -
+s 254 | Overview | - | -
+s 255 | Country of origin representations do not contravene certain provisions | - | -
+s 258 | Proceedings relating to false, misleading or deceptive conduct or representations | - | -
+s 259 | Action against suppliers of goods | P | -
+s 260 | When a failure to comply with a guarantee is a major failure | P | -
+s 261 | How suppliers may remedy a failure to comply with a guarantee | P | -
+s 262 | When consumers are not entitled to reject goods | P | -
+s 263 | Consequences of rejecting goods | P | -
+s 264 | Replaced goods | - | -
+s 265 | Termination of contracts for the supply of services that are connected with rejected goods | - | -
+s 266 | Rights of gift recipients | - | -
+s 267 | Action against suppliers of services | P | -
+s 268 | When a failure to comply with a guarantee is a major failure | - | -
+s 269 | Termination of contracts for the supply of services | - | -
+s 270 | Termination of contracts for the supply of goods that are connected with terminated services | - | -
+s 271 | Action for damages against manufacturers of goods | - | -
+s 272 | Damages that may be recovered by action against manufacturers of goods | - | -
+s 273 | Time limit for actions against manufacturers of goods | - | -
+s 274 | Indemnification of suppliers by manufacturers | - | -
+s 275 | Limitation of liability etc. | - | -
+s 276 | This Part not to be excluded etc. by contract | - | -
+s 276A | Limitation in certain circumstances of liability of manufacturer to seller | - | -
+s 277 | Representative actions by the regulator | - | -
+s 278 | Liability of suppliers and linked credit providers relating to linked credit contracts | - | -
+s 279 | Action by consumer to recover amount of loss or damage | - | -
+s 280 | Cases where a linked credit provider is not liable | - | -
+s 281 | Amount of liability of linked credit providers | - | -
+s 282 | Counter-claims and offsets | - | -
+s 283 | Enforcement of judgments etc. | - | -
+s 284 | Award of interest to consumers | - | -
+s 285 | Liability of suppliers to linked credit providers, and of linked credit providers to suppliers | - | -
+s 286 | Joint liability proceedings and recovery under section 135 of the National Credit Code | - | -
+s 287 | Liability of suppliers and credit providers relating to non-linked credit contracts | - | -
