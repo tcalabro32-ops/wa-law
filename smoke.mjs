@@ -29,6 +29,8 @@ check("total line", /provisions across/.test(document.getElementById("total").te
 
 // criminal must be first tile
 check("criminal first", tiles[0].dataset.a === "criminal", tiles[0].dataset.a);
+check("purpose is a settled statement", document.querySelectorAll("#p-start .purpose br").length === 3);
+check("entry links reach the three panes", ["mistakes", "scenarios", "glossary"].every((p) => document.querySelector('#p-start .entries button[data-p="' + p + '"]')));
 check("count is a number", /^\d+ records$/.test(tiles[0].querySelector(".n").textContent), tiles[0].querySelector(".n").textContent);
 
 // open an area

@@ -1,52 +1,26 @@
-D1 Replace the Start pane with the directory home page described in the prompt. Wire tile counts. Commit D1.
+# Queue
 
-D2 Add the three-mode segmented control and the side-by-side renderer. Keep the old single-column card as the SIMPLE mode body. Commit D2.
+After each task: git add -A, git commit with the task id, then continue.
+Stop only at a BLOCKED item or the end of the list.
+Verify every section against legislation.wa.gov.au before writing it.
 
-D3 Extend the record shape and migrate all existing records. Update renderer, search and Ask context. Commit D3.
-
-D4 Add the Glossary pane, Common mistakes pane, Common scenarios pane and Directory pane, all empty but styled and routed. Commit D4.
-
-D5 Populate Glossary with 40 terms drawn from existing records. Verify each against the register. Commit D5.
-
-D6 Populate Common mistakes with 15 entries. Commit D6.
-
-D7 Populate Common scenarios with 10 entries, each linking to records. Commit D7.
-
-D8 Criminal: list every verifiable offence in the Criminal Code and Criminal Procedure Act, official text only. Commit D8.
-
-D9 Criminal: write pl, el, pen, wear, aka for every D8 record. Commit D9.
-
-D10 Traffic: list every verifiable offence in the Road Traffic Act. Commit D10.
-
-D11 Traffic: plain fields for D10. Commit D11.
-
-D12 Family violence: Restraining Orders Act offences and orders. Commit D12.
-
-D13 Family violence: plain fields. Commit D13.
-
-D14 Bail: Bail Act records. Commit D14.
-
-D15 Bail: plain fields. Commit D15.
-
-D16 Tenancy: complete the Residential Tenancies Act set. Commit D16.
-
-D17 Tenancy: plain fields. Commit D17.
-
-D18 Consumer: complete the ACL set. Commit D18.
-
-D19 Consumer: plain fields. Commit D19.
-
-D20 Work, debt: remaining records and plain fields. Commit D20.
-
-D21 Courts, government, health, housing, land: records and plain fields, one area per commit.
-
-D22 Audit: every record has src, ver, compilation and currency. List gaps. Commit D22.
-
-D23 Full parse check, mobile pass, report record counts per area. Commit D23.
-
-BLOCKED — Supabase auth for saved research trails. Note and skip.
-
-Block note 26 Dec 2026: the trail, note and event panes still save to `localStorage` only. Moving them to a Supabase project needs a project URL, an anon key and a decision on row-level security policies before any client code can be written. No credentials are in the repo and `.env` holds only the Venice key, so this waits on the user.
-
-Done 27 Dec 2026: used Netlify DB, already provisioned for the rate limiter, instead of Supabase. Migration, `store.js` function and offline-retry client sync are in; `S1-DONE.md` records it. One shared workspace behind SSO; no per-user accounts yet.
-
+D1 Replace the Start pane with the directory home page: purpose statement, tile grid ordered criminal first, search box, A to Z strip, links to Common mistakes, Common scenarios and Glossary. Tiles show record counts.
+Status: done — statement is four lines, tiles open with criminal, links reach the three panes.
+D2 Add the three-mode segmented control (OFFICIAL, SIMPLE, SIDE BY SIDE) and the side-by-side renderer with scroll sync and mobile stacking. Default SIDE BY SIDE on desktop, SIMPLE on mobile, remembered in localStorage.
+D3 Extend the record shape to {a,c,s,h,q,pl,el,pen,wear,aka,src,ver} and migrate all existing records. Update renderer, search index and Ask context.
+D4 Add empty styled panes and routes for Common mistakes, Common scenarios, Glossary and Directory.
+D5 Populate Glossary with 40 terms drawn from existing records, each verified.
+D6 Populate Common mistakes with 15 entries.
+D7 Populate Common scenarios with 10 entries linking to records.
+D8a Move records out of index.html into public/data/<area>.json, one per area, plus public/data/index.json with counts. Fetch on open, cache in memory, error cleanly.
+D8b Criminal Code: work the Code's table of contents in order, one grouping per commit: homicide; offences endangering life or health; assault and bodily harm; sexual offences; stealing and like offences; robbery and extortion; fraud and cheating; property damage; corruption and secret commissions; public order; administration of law and justice; remaining offences. Official records first, plain fields second pass per grouping.
+D9 Traffic: every verifiable offence in the Road Traffic Act, official first, then plain fields.
+D10 Family violence: Restraining Orders Act offences and orders, then plain fields.
+D11 Bail: Bail Act records, then plain fields.
+D12 Tenancy: complete the Residential Tenancies Act set, then plain fields.
+D13 Consumer: complete the ACL set, then plain fields.
+D14 Work and debt: remaining records and plain fields.
+D15 Courts, government, health, housing, land: records and plain fields, one area per commit.
+D16 Audit: every record has src, ver, compilation and currency. List gaps.
+D17 Full parse check, mobile pass, report record counts per area.
+BLOCKED Supabase auth for saved research trails. Note and skip.
