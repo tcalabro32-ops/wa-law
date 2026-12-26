@@ -1,0 +1,578 @@
+[
+  {
+    "s": "s 10",
+    "h": "Objects"
+  },
+  {
+    "s": "s 12",
+    "h": "Compliance with Charter by mental health services"
+  },
+  {
+    "s": "s 13",
+    "h": "Capacity of adult to make decisions"
+  },
+  {
+    "s": "s 14",
+    "h": "Capacity of child to make decisions"
+  },
+  {
+    "s": "s 15",
+    "h": "Determining capacity to make decisions"
+  },
+  {
+    "s": "s 16",
+    "h": "Requirements for informed consent"
+  },
+  {
+    "s": "s 17",
+    "h": "People who can give informed consent"
+  },
+  {
+    "s": "s 18",
+    "h": "Determining capacity to make treatment decision"
+  },
+  {
+    "s": "s 19",
+    "h": "Explanation of proposed treatment must be given"
+  },
+  {
+    "s": "s 20",
+    "h": "Sufficient time for consideration"
+  },
+  {
+    "s": "s 21",
+    "h": "Involuntary patient"
+  },
+  {
+    "s": "s 22",
+    "h": "Inpatient treatment order"
+  },
+  {
+    "s": "s 23",
+    "h": "Community treatment order"
+  },
+  {
+    "s": "s 25",
+    "h": "Criteria for involuntary treatment order"
+  },
+  {
+    "s": "s 26",
+    "h": "Referral for examination at authorised hospital or other place"
+  },
+  {
+    "s": "s 27",
+    "h": "Person to be taken to authorised hospital or other place as soon as practicable"
+  },
+  {
+    "s": "s 28",
+    "h": "Detention to enable person to be taken to authorised hospital or other place"
+  },
+  {
+    "s": "s 39",
+    "h": "No referral without assessment"
+  },
+  {
+    "s": "s 42",
+    "h": "Providing information contained in referral to person referred"
+  },
+  {
+    "s": "s 170",
+    "h": "Principles relating to detention"
+  },
+  {
+    "s": "s 173",
+    "h": "Duty to obey directions"
+  },
+  {
+    "s": "s 175",
+    "h": "Informed consent necessary"
+  },
+  {
+    "s": "s 176",
+    "h": "Informed consent must be filed"
+  },
+  {
+    "s": "s 178",
+    "h": "Informed consent not necessary"
+  },
+  {
+    "s": "s 179",
+    "h": "Patient’s psychiatrist must ensure regard had to patient’s wishes"
+  },
+  {
+    "s": "s 186",
+    "h": "Treatment, support and discharge plan"
+  },
+  {
+    "s": "s 187",
+    "h": "Preparation and review of plan"
+  },
+  {
+    "s": "s 193",
+    "h": "ECT offence"
+  },
+  {
+    "s": "s 194",
+    "h": "ECT on child under 14 years prohibited"
+  },
+  {
+    "s": "s 197",
+    "h": "ECT on adult voluntary patient"
+  },
+  {
+    "s": "s 198",
+    "h": "ECT on adult involuntary patient or supervised person"
+  },
+  {
+    "s": "s 199",
+    "h": "Emergency ECT on adult involuntary patient or supervised person"
+  },
+  {
+    "s": "s 203",
+    "h": "Informed consent not required"
+  },
+  {
+    "s": "s 206",
+    "h": "Psychosurgery offence"
+  },
+  {
+    "s": "s 210",
+    "h": "Deep sleep and insulin coma therapy prohibited"
+  },
+  {
+    "s": "s 213",
+    "h": "Seclusion must be authorised"
+  },
+  {
+    "s": "s 216",
+    "h": "Criteria for authorising seclusion"
+  },
+  {
+    "s": "s 229",
+    "h": "Bodily restraint must be authorised"
+  },
+  {
+    "s": "s 232",
+    "h": "Criteria for authorising bodily restraint"
+  },
+  {
+    "s": "s 244",
+    "h": "Rights to be explained to person"
+  },
+  {
+    "s": "s 248",
+    "h": "Right to access medical record and other documents"
+  },
+  {
+    "s": "s 249",
+    "h": "Restrictions on access"
+  },
+  {
+    "s": "s 250",
+    "h": "Providing access to medical practitioner or legal practitioner"
+  },
+  {
+    "s": "s 253",
+    "h": "Duty not to ill-treat or wilfully neglect patients"
+  },
+  {
+    "s": "s 254",
+    "h": "Duty to report certain incidents"
+  },
+  {
+    "s": "s 259",
+    "h": "Personal possessions"
+  },
+  {
+    "s": "s 261",
+    "h": "Freedom of lawful communication"
+  },
+  {
+    "s": "s 262",
+    "h": "Restrictions on freedom of communication"
+  },
+  {
+    "s": "s 266",
+    "h": "Rights of nominated person"
+  },
+  {
+    "s": "s 280",
+    "h": "Carers"
+  },
+  {
+    "s": "s 282",
+    "h": "Acknowledgment of and respect for role of carers and close family members"
+  },
+  {
+    "s": "s 285",
+    "h": "Rights of carers and close family members"
+  },
+  {
+    "s": "s 299",
+    "h": "Best interests of child is a primary consideration"
+  },
+  {
+    "s": "s 306",
+    "h": "Making complaint to service provider or Director of Complaints Office"
+  },
+  {
+    "s": "s 308",
+    "h": "Service provider must have complaints procedure"
+  },
+  {
+    "s": "s 309",
+    "h": "Prescribed service providers must provide Director with information about complaints"
+  },
+  {
+    "s": "s 315",
+    "h": "Who may complain"
+  },
+  {
+    "s": "s 317",
+    "h": "Representative must not be paid"
+  },
+  {
+    "s": "s 320",
+    "h": "Who and what can be complained about"
+  },
+  {
+    "s": "s 328",
+    "h": "Preliminary decision by Director"
+  },
+  {
+    "s": "s 333",
+    "h": "Conduct generally"
+  },
+  {
+    "s": "s 334",
+    "h": "Power to require information and records"
+  },
+  {
+    "s": "s 338",
+    "h": "Respondent or other person to report on remedial action"
+  },
+  {
+    "s": "s 342",
+    "h": "Confidentiality"
+  },
+  {
+    "s": "s 344",
+    "h": "False or misleading information or documents"
+  },
+  {
+    "s": "s 345",
+    "h": "Person must not be penalised because of complaint or investigation"
+  },
+  {
+    "s": "s 351",
+    "h": "Functions of Chief Mental Health Advocate"
+  },
+  {
+    "s": "s 359",
+    "h": "Specific powers of mental health advocates"
+  },
+  {
+    "s": "s 361",
+    "h": "Disclosure by mental health advocate"
+  },
+  {
+    "s": "s 362",
+    "h": "Interfering with exercise of powers"
+  },
+  {
+    "s": "s 386",
+    "h": "Initial review after order made"
+  },
+  {
+    "s": "s 387",
+    "h": "Periodic reviews while order in force"
+  },
+  {
+    "s": "s 390",
+    "h": "Application for review"
+  },
+  {
+    "s": "s 392",
+    "h": "Suspending order pending review"
+  },
+  {
+    "s": "s 395",
+    "h": "What Tribunal may do on completing review"
+  },
+  {
+    "s": "s 398",
+    "h": "Declaration about validity of treatment order"
+  },
+  {
+    "s": "s 427",
+    "h": "Application for review"
+  },
+  {
+    "s": "s 434",
+    "h": "Application for review"
+  },
+  {
+    "s": "s 436",
+    "h": "What Tribunal may do on completing review"
+  },
+  {
+    "s": "s 453",
+    "h": "Legal representation of person with mental illness"
+  },
+  {
+    "s": "s 465",
+    "h": "Offences relating to evidence and documents"
+  },
+  {
+    "s": "s 467",
+    "h": "Hearings to be recorded"
+  },
+  {
+    "s": "s 471",
+    "h": "Giving effect to Tribunal’s decisions"
+  },
+  {
+    "s": "s 494",
+    "h": "Review of decisions of Mental Health Tribunal"
+  },
+  {
+    "s": "s 502",
+    "h": "Publication of information about proceedings"
+  },
+  {
+    "s": "s 520",
+    "h": "Review of treatment"
+  },
+  {
+    "s": "s 522",
+    "h": "Offence to interfere with visit to mental health service"
+  },
+  {
+    "s": "s 526",
+    "h": "Reporting notifiable incidents"
+  },
+  {
+    "s": "s 565",
+    "h": "Interfering with investigation"
+  },
+  {
+    "s": "s 571",
+    "h": "Offences relating to evidence and documents"
+  },
+  {
+    "s": "s 576",
+    "h": "Confidentiality"
+  },
+  {
+    "s": "s 580",
+    "h": "Obstructing or hindering person performing functions"
+  },
+  {
+    "s": "s 4",
+    "h": "Guiding principles for the provision of health services"
+  },
+  {
+    "s": "s 5",
+    "h": "Crown bound"
+  },
+  {
+    "s": "s 10",
+    "h": "Director’s functions"
+  },
+  {
+    "s": "s 17A",
+    "h": "Identity cards"
+  },
+  {
+    "s": "s 19",
+    "h": "Who may complain"
+  },
+  {
+    "s": "s 20",
+    "h": "Representatives of users"
+  },
+  {
+    "s": "s 21",
+    "h": "Representative not to be paid"
+  },
+  {
+    "s": "s 22",
+    "h": "Provider may complain for user"
+  },
+  {
+    "s": "s 23",
+    "h": "Complaints to public providers, referral under administrative instructions"
+  },
+  {
+    "s": "s 24",
+    "h": "Time limit for complaints"
+  },
+  {
+    "s": "s 25",
+    "h": "What complaints can be about"
+  },
+  {
+    "s": "s 26",
+    "h": "Complaints that must be rejected"
+  },
+  {
+    "s": "s 27",
+    "h": "How to complain"
+  },
+  {
+    "s": "s 30",
+    "h": "User or carer must try to resolve matter"
+  },
+  {
+    "s": "s 32",
+    "h": "Referral to other bodies"
+  },
+  {
+    "s": "s 34",
+    "h": "Preliminary assessment by Director"
+  },
+  {
+    "s": "s 35",
+    "h": "Notice to provider and others"
+  },
+  {
+    "s": "s 36",
+    "h": "Assignment of conciliator"
+  },
+  {
+    "s": "s 36B",
+    "h": "Resolving complaints by negotiation"
+  },
+  {
+    "s": "s 37",
+    "h": "Notice of referral for conciliation"
+  },
+  {
+    "s": "s 38",
+    "h": "Role of conciliator"
+  },
+  {
+    "s": "s 40",
+    "h": "Reports by conciliator"
+  },
+  {
+    "s": "s 41",
+    "h": "Parties may resolve complaint"
+  },
+  {
+    "s": "s 44",
+    "h": "Notice of investigation by Director"
+  },
+  {
+    "s": "s 44A",
+    "h": "Director may conduct Director-initiated investigation"
+  },
+  {
+    "s": "s 45",
+    "h": "Further power to investigate"
+  },
+  {
+    "s": "s 48",
+    "h": "Purpose of investigation, and procedure"
+  },
+  {
+    "s": "s 50",
+    "h": "Remedial action where complaint justified"
+  },
+  {
+    "s": "s 51",
+    "h": "Provider must report on remedial action"
+  },
+  {
+    "s": "s 52B",
+    "h": "Director may make interim prohibition order"
+  },
+  {
+    "s": "s 52C",
+    "h": "Notice of interim prohibition order"
+  },
+  {
+    "s": "s 52G",
+    "h": "Offence for failure to comply with interim prohibition order"
+  },
+  {
+    "s": "s 52H",
+    "h": "Director may make prohibition order"
+  },
+  {
+    "s": "s 52I",
+    "h": "Show cause process for prohibition orders"
+  },
+  {
+    "s": "s 52J",
+    "h": "Notice of prohibition order"
+  },
+  {
+    "s": "s 52N",
+    "h": "Offence for failure to comply with prohibition order"
+  },
+  {
+    "s": "s 52P",
+    "h": "Review of decisions to make interim prohibition orders and prohibition orders"
+  },
+  {
+    "s": "s 52Q",
+    "h": "Offence for failure to comply with interstate order"
+  },
+  {
+    "s": "s 52R",
+    "h": "Public health warning statements"
+  },
+  {
+    "s": "s 59",
+    "h": "Restriction on powers"
+  },
+  {
+    "s": "s 60",
+    "h": "Power to summons and related powers"
+  },
+  {
+    "s": "s 61",
+    "h": "False statements"
+  },
+  {
+    "s": "s 62",
+    "h": "Failure to comply with notice or direction given under s. 6 0"
+  },
+  {
+    "s": "s 65",
+    "h": "Execution of warrant"
+  },
+  {
+    "s": "s 66",
+    "h": "Offences relating to warrants"
+  },
+  {
+    "s": "s 67",
+    "h": "Information etc. that may be withheld"
+  },
+  {
+    "s": "s 68",
+    "h": "Register of complaints"
+  },
+  {
+    "s": "s 71",
+    "h": "Confidentiality"
+  },
+  {
+    "s": "s 72",
+    "h": "False statements"
+  },
+  {
+    "s": "s 73",
+    "h": "Person not to be threatened etc. because of complaining to Director"
+  },
+  {
+    "s": "s 75",
+    "h": "Prescribed provider must give certain information"
+  },
+  {
+    "s": "s 76",
+    "h": "Prosecutions"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "s": "s 11A",
+    "h": "Information officially obtained to be confidential"
+  },
+  {
+    "s": "s 11H",
+    "h": "False or misleading information"
+  },
+  {
+    "s": "s 16",
+    "h": "Enforcement"
+  },
+  {
+    "s": "s 19",
+    "h": "Witnesses and inspection of documents"
+  },
+  {
+    "s": "s 22",
+    "h": "Presentation of cases"
+  },
+  {
+    "s": "s 26B",
+    "h": "Retaliatory action taken by lessor"
+  },
+  {
+    "s": "s 27",
+    "h": "Restriction on consideration for tenancy agreement"
+  },
+  {
+    "s": "s 27A",
+    "h": "Written residential tenancy agreement to be in approved form"
+  },
+  {
+    "s": "s 27AA",
+    "h": "Residential tenancy must be offered for rent at fixed amount"
+  },
+  {
+    "s": "s 27B",
+    "h": "Information to be given to tenant by lessor"
+  },
+  {
+    "s": "s 27C",
+    "h": "Property condition report at start and end of tenancy"
+  },
+  {
+    "s": "s 28",
+    "h": "Rent in advance"
+  },
+  {
+    "s": "s 29",
+    "h": "Security bonds"
+  },
+  {
+    "s": "s 30",
+    "h": "Variation of rent (except where calculated by reference to tenant’s income)"
+  },
+  {
+    "s": "s 32",
+    "h": "Limitation of excessive rents in certain circumstances"
+  },
+  {
+    "s": "s 33",
+    "h": "Duty to give receipt for rent"
+  },
+  {
+    "s": "s 34",
+    "h": "Proper records of rent to be kept"
+  },
+  {
+    "s": "s 35",
+    "h": "Payment of rent by post-dated cheques etc. prohibited"
+  },
+  {
+    "s": "s 42",
+    "h": "Lessor’s responsibility for cleanliness and repairs"
+  },
+  {
+    "s": "s 43",
+    "h": "Urgent repairs"
+  },
+  {
+    "s": "s 44",
+    "h": "Quiet enjoyment"
+  },
+  {
+    "s": "s 45",
+    "h": "Securing premises"
+  },
+  {
+    "s": "s 46",
+    "h": "Lessor’s right of entry"
+  },
+  {
+    "s": "s 50A",
+    "h": "Keeping pet at residential premises"
+  },
+  {
+    "s": "s 51",
+    "h": "Tenant to be notified of lessor’s name and address"
+  },
+  {
+    "s": "s 52",
+    "h": "Failure to pay rent with intention it be recovered from security bond"
+  },
+  {
+    "s": "s 53",
+    "h": "Tenant’s name, place of employment and forwarding address"
+  },
+  {
+    "s": "s 54",
+    "h": "Lessor to deliver copy of agreement to tenant"
+  },
+  {
+    "s": "s 56",
+    "h": "Discrimination against tenants with children"
+  },
+  {
+    "s": "s 56A",
+    "h": "Discrimination against tenants subjected or exposed to family violence"
+  },
+  {
+    "s": "s 57",
+    "h": "Accelerated rent and liquidated damages prohibited"
+  },
+  {
+    "s": "s 59E",
+    "h": "Interference with quiet enjoyment"
+  },
+  {
+    "s": "s 59F",
+    "h": "Offences relating to security of residential premises"
+  },
+  {
+    "s": "s 62",
+    "h": "Notice of termination by lessor upon ground of breach of term of agreement"
+  },
+  {
+    "s": "s 63",
+    "h": "Notice of termination by lessor who has entered into contract of sale"
+  },
+  {
+    "s": "s 64",
+    "h": "Notice of termination by lessor without any ground"
+  },
+  {
+    "s": "s 68",
+    "h": "Notice of termination by tenant"
+  },
+  {
+    "s": "s 70A",
+    "h": "Notice of termination by lessor or tenant at end of fixed term tenancy"
+  },
+  {
+    "s": "s 71",
+    "h": "Application by lessor for termination and order for possession"
+  },
+  {
+    "s": "s 71(4)",
+    "h": "Who has to prove it was not retaliation"
+  },
+  {
+    "s": "s 71AB",
+    "h": "Notice of termination of tenant’s interest on ground that tenant subject to family violence"
+  },
+  {
+    "s": "s 79",
+    "h": "Abandoned goods"
+  },
+  {
+    "s": "s 80",
+    "h": "Recovery of possession of premises prohibited except by court order"
+  },
+  {
+    "s": "s 80A",
+    "h": "Abandoned documents"
+  },
+  {
+    "s": "s 81C",
+    "h": "Application for release of security bond"
+  },
+  {
+    "s": "s 82",
+    "h": "Contracting out"
+  },
+  {
+    "s": "s 82C",
+    "h": "Notice of usual use of database"
+  },
+  {
+    "s": "s 82D",
+    "h": "Notice of listing if database used"
+  },
+  {
+    "s": "s 82E",
+    "h": "Listing can be made only for particular breaches by particular persons"
+  },
+  {
+    "s": "s 82F",
+    "h": "Further restriction on listing"
+  },
+  {
+    "s": "s 82G",
+    "h": "Ensuring quality of listing — lessor’s or agent’s obligation"
+  },
+  {
+    "s": "s 82H",
+    "h": "Ensuring quality of listing — database operator’s obligation"
+  },
+  {
+    "s": "s 82I",
+    "h": "Providing copy of personal information listed"
+  },
+  {
+    "s": "s 82K",
+    "h": "Keeping personal information listed"
+  },
+  {
+    "s": "s 93",
+    "h": "All security bonds to be transferred to bond administrator after renewal of agreement or within 18 months"
+  },
+  {
+    "s": "s 95",
+    "h": "Power of Commissioner to obtain information relating to AFI security bond accounts"
+  },
+  {
+    "s": "s 96",
+    "h": "Disposal of security bond held in AFIs"
+  },
+  {
+    "s": "s 99",
+    "h": "Variation of rent for fixed term residential tenancy agreement entered, renewed or extended before commencement"
+  },
+  {
+    "s": "s 100",
+    "h": "Variation of rent for residential tenancy agreement, other than fixed term agreement, entered before commencement"
+  },
+  {
+    "s": "s 101",
+    "h": "Application of Pt. 5A in relation to existing residential tenancy agreements"
+  }
+]
