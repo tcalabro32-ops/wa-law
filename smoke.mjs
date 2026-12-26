@@ -180,6 +180,12 @@ check("courts set covers both court Acts and the rules", CT.filter((p) => ["mca"
 check("every courts record is written up", CT.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen));
 check("the core court limits are present", [["mca", "s 10"], ["mca", "s 15"], ["dca", "s 50"], ["dca", "s 79"]].every(([c, s]) => CT.some((p) => p.c === c && p.s === s)));
 check("court records cite the register", CT.filter((p) => ["mca", "dca"].includes(p.c)).every((p) => /law_a\d+\.html/.test(p.src)));
+const GV = P.filter((p) => p.a === "government");
+check("government set covers access, investigations and review", ["foi", "pca", "sat"].every((c) => GV.filter((p) => p.c === c).length >= 20), GV.length + "");
+check("every government record is written up", GV.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen));
+check("the core access and review steps are present", [["foi", "s 10"], ["foi", "s 39"], ["foi", "s 67"], ["foi", "s 85"], ["pca", "s 14"], ["pca", "s 24"], ["sat", "s 18"]].every(([c, s]) => GV.some((p) => p.c === c && p.s === s)));
+check("the obstruction offence points to the general penalty", GV.some((p) => p.c === "pca" && p.s === "s 24" && /general penalty in s 31/.test(p.pen)));
+check("government records cite the register", GV.filter((p) => ["foi", "pca", "sat"].includes(p.c)).every((p) => /law_a\d+\.html/.test(p.src)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
