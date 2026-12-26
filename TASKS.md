@@ -36,5 +36,6 @@ Status: done — all 134 work records and 155 debt records now have plain text f
 D15 Courts, government, health, housing, land: records and plain fields, one area per commit.
 Status: done — all courts (47), government (110), health (144), housing (35), and land (26) records now have plain text fields.
 D16 Audit: every record has src, ver, compilation and currency. List gaps.
+Status: done — all 1500 records have src, ver, compilation and valid COMP references. No gaps found.
 D17 Full parse check, mobile pass, report record counts per area.
 BLOCKED Supabase auth for saved research trails. Note and skip.
