@@ -206,6 +206,10 @@ check("every record carries a verification state", P.every((p) => p.ver === "VER
 const COMPD = dom.window.eval("COMP");
 check("every record has a compiled Act with compilation and currency", P.every((p) => COMPD[p.c] && COMPD[p.c][1] && COMPD[p.c][2]));
 check("most records are verified against the register", P.filter((p) => p.ver === "VERIFIED").length > 1400, P.filter((p) => p.ver === "VERIFIED").length + "");
+check("saved work talks to the site database", dom.window.eval("typeof post") === "function" && /\/\.netlify\/functions\/store/.test(dom.window.eval("STORE")));
+check("saved work keeps a local offline copy", dom.window.eval("typeof enqueue") === "function" && dom.window.eval("typeof loadServer") === "function" && dom.window.eval("typeof save") === "function");
+check("the settings text names the database", /site database/.test(dom.window.document.getElementById("p-set").textContent));
+check("the store function covers every saved pane", ["trail_cases", "trail_comm", "trail_events", "trail_queries", "watch"].every((t) => readFileSync("netlify/functions/store.js", "utf8").includes(t)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));

@@ -282,17 +282,17 @@ textarea{min-height:80px;resize:vertical}
 <p>Use the site as you find it. Content may be wrong, out of date, or incomplete. Verify against the official text before acting. The operator is not liable for loss arising from reliance on the site.</p>
 <p>Quotes are reproduced under the CC BY 4.0 licence. Anything else here may be reused with attribution.</p>
 <h3>Privacy</h3>
-<p>Notes, posts, events and queries are stored in your browser only, in localStorage. They are not sent to a server. The only thing sent is your question and the quoted provisions, when you press Ask.</p>
-<p>Clearing your browser data deletes them. Use Export in Settings for a copy. There are no cookies, no analytics and no tracking.</p>
-<p>Do not put anything confidential in a post until accounts exist.</p>
+<p>Notes, posts, events, queries and Watch baselines are saved to this site's own database so they follow you between devices. A copy is kept in this browser for offline use. The only other thing sent is your question and the quoted provisions, when you press Ask.</p>
+<p>Clearing your browser data clears the local copy; the saved work stays on the server. Use Delete everything in Settings to remove it there too. Export gives you a JSON copy. There are no advertising cookies, no analytics and no tracking.</p>
+<p>Everyone who passes the site login shares the same workspace, so do not put anything confidential in a post yet.</p>
 <h3>Moderation</h3>
-<p>Community posts are stored locally, so moderation is by deletion. Keep it to the law, keep it civil, and do not post identifying details about a live matter you are a party to.</p>
+<p>Saved work is shared, so moderation is by deletion. Keep it to the law, keep it civil, and do not post identifying details about a live matter you are a party to.</p>
 <p>Advertising, referral links and repeated cross-posting will be trimmed.</p>
 </div>
 
 <div class="pane" id="p-set">
 <h2>Settings</h2>
-<p class="count">Saved in this browser only. Nothing is sent anywhere except the API call when you press Ask.</p>
+<p class="count">Saved to the site database, with a copy in this browser for offline use. Nothing else is sent anywhere except the API call when you press Ask.</p>
 <p class="count">The Venice API key is held on the server in a Netlify environment variable, so there is nothing to paste here.</p>
 <h3>Your data</h3>
 <button class="btn ghost" id="exp">Export all as JSON</button>
@@ -2264,6 +2264,41 @@ document.getElementById("acts").innerHTML=Object.keys(COMP).map(k=>{
 
 const DB=JSON.parse(localStorage.getItem("waLaw")||'{"cases":[],"comm":[],"events":[],"queries":[],"key":"","watch":{}}');
 function save(){localStorage.setItem("waLaw",JSON.stringify(DB));}
+
+// Saved work lives in the site database. localStorage stays as the offline copy.
+const STORE="/.netlify/functions/store";
+let pending=[],busy=false,serverOk=false;
+function post(body){return fetch(STORE,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});}
+function enqueue(body){pending.push(body);flush();}
+async function flush(){
+  if(busy)return;busy=true;
+  while(pending.length){
+    try{
+      const r=await post(pending[0]);
+      if(!r.ok)throw 0;
+      if(pending[0].action==="add"&&pending[0].row){
+        try{const j=await r.json();pending[0].row.id=j.row&&j.row.id;}catch(e){}
+      }
+      pending.shift();
+    }catch(e){break;}
+  }
+  busy=false;
+  if(pending.length&&serverOk)setTimeout(flush,5000);
+}
+async function loadServer(){
+  try{
+    const r=await post({action:"load"});
+    if(!r.ok)return;
+    const j=await r.json();
+    const keep=k=>DB[k].filter(x=>!x.id);
+    DB.cases=[...(j.cases||[]),...keep("cases")];
+    DB.comm=[...(j.comm||[]),...keep("comm")];
+    DB.events=[...(j.events||[]),...keep("events")];
+    DB.queries=[...(j.queries||[]),...keep("queries")];
+    DB.watch={...(j.watch||{}),...DB.watch};
+    save();list();serverOk=true;flush();
+  }catch(e){}
+}
 function list(){
   document.getElementById("clist").innerHTML=DB.cases.map(c=>'<div class="card"><b>'+esc(c.t)+'</b> <span class="sec">'+esc(c.r)+'</span><div class="plain">'+esc(c.n)+'</div></div>').join("")||'<p class="empty">No notes yet.</p>';
   document.getElementById("mlist").innerHTML=DB.comm.map(m=>'<div class="card"><b>'+esc(m.t)+'</b><div class="plain">'+esc(m.n)+'</div></div>').join("")||'<p class="empty">No posts yet.</p>';
@@ -2272,27 +2307,32 @@ function list(){
 }
 document.getElementById("cadd").onclick=()=>{
   const t=ct.value.trim(); if(!t)return;
-  DB.cases.push({t:t,r:cr.value.trim(),n:cn.value.trim()});ct.value=cr.value=cn.value="";save();list();
+  const row={t:t,r:cr.value.trim(),n:cn.value.trim()};
+  DB.cases.push(row);ct.value=cr.value=cn.value="";save();list();enqueue({action:"add",table:"cases",row:row});
 };
 document.getElementById("madd").onclick=()=>{
   const n=mn.value.trim(); if(!n)return;
-  DB.comm.push({t:mt.value.trim()||"Anonymous",n:n});mn.value="";save();list();
+  const row={t:mt.value.trim()||"Anonymous",n:n};
+  DB.comm.push(row);mn.value="";save();list();enqueue({action:"add",table:"comm",row:row});
 };
 document.getElementById("eadd").onclick=()=>{
   const t=et.value.trim(); if(!t)return;
-  DB.events.push({t:t,w:ewh.value.trim(),w2:ew.value,c:ec.value.trim()});et.value=ewh.value=ew.value=ec.value="";save();list();
+  const row={t:t,w:ewh.value.trim(),w2:ew.value,c:ec.value.trim()};
+  DB.events.push(row);et.value=ewh.value=ew.value=ec.value="";save();list();enqueue({action:"add",table:"events",row:row});
 };
 document.getElementById("qadd").onclick=()=>{
   const t=qt.value.trim(); if(!t)return;
-  DB.queries.push({t:t,g:qg.value,w:qw.value.trim()});qt.value=qg.value=qw.value="";save();list();
+  const row={t:t,g:qg.value,w:qw.value.trim()};
+  DB.queries.push(row);qt.value=qg.value=qw.value="";save();list();enqueue({action:"add",table:"queries",row:row});
 };
 document.getElementById("exp").onclick=()=>{
   const a=document.createElement("a");
   a.href=URL.createObjectURL(new Blob([JSON.stringify(DB,null,2)],{type:"application/json"}));
   a.download="wa-law-backup.json";a.click();
 };
-document.getElementById("wipe").onclick=()=>{
+document.getElementById("wipe").onclick=async()=>{
   if(!confirm("Delete all saved notes, posts and events?"))return;
+  try{await post({action:"wipe"});}catch(e){}
   localStorage.removeItem("waLaw");location.reload();
 };
 
@@ -2334,7 +2374,7 @@ document.getElementById("wcheck").onclick=async()=>{
       box.innerHTML+=wrow(k,"feed blocked, open manually","");
     }
   }
-  save();
+  save();enqueue({action:"watch",watch:DB.watch});
   msg.textContent=bad?bad+" Act"+(bad===1?"":"s")+" changed since baseline. Re-read the affected cards.":"No change since baseline.";
 };
 
@@ -2348,7 +2388,7 @@ document.getElementById("wreset").onclick=async()=>{
       DB.watch[k]=[...t.matchAll(/<updated>([^<]+)</g)].map(m=>m[1]).sort().pop()||"";
     }catch(e){}
   }
-  save();msg.textContent="Baselines reset.";
+  save();enqueue({action:"watch",watch:DB.watch});msg.textContent="Baselines reset.";
 };
 
 document.getElementById("clear").onclick=()=>{
@@ -2381,7 +2421,7 @@ document.getElementById("send").onclick=async()=>{
   }catch(e){out.innerHTML='<p class="empty">Request failed. Check your connection and try again.</p>';}
 };
 
-list();renderAreas();
+list();renderAreas();loadServer();
 </script>
 </body>
 </html>

@@ -40,7 +40,15 @@ npm run smoke
 
 Loads `public/index.html` in jsdom, exercises the panes, tiles and search, and fails on any script error. It is not a browser, so it proves the wiring and nothing about looks. Run it before every commit that touches the page.
 
-Migrations are **not** applied automatically locally, and each `netlify dev` opens a fresh local database port. Run `netlify database migrations apply` before testing anything that touches the rate limiter.
+Migrations are **not** applied automatically locally, and each `netlify dev` opens a fresh local database port. Run `netlify database migrations apply` before testing anything that touches saved work or the rate limiter. On deploy, Netlify applies migrations automatically just before publish.
+
+## Saved work
+
+Notes, posts, events, queries and Watch baselines live in the Netlify database, one shared workspace behind the SSO gate. The browser keeps a localStorage copy for offline use; every add is queued and retried until the server takes it. `.netlify/functions/store.js` is the only writer.
+
+Tables: `trail_cases`, `trail_comm`, `trail_events`, `trail_queries`, `watch`. Add a migration for any change; do not edit a table by hand.
+
+`node storetest.mjs` and `node clienttest.mjs` exercise the function and the page wiring against a running `netlify dev` on port 8891.
 
 ## Deploy
 

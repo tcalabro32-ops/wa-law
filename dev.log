@@ -1,0 +1,74 @@
+﻿npm notice run wa-law@0.1.0 npx
+npm notice run ^"netlify^" dev --offline --port 8891
+Γ¼Ñ Injected netlify.toml file env vars: NODE_VERSION
+Γ¼Ñ Injected .env file env vars: VENICE_KEY, ALLOWED_ORIGINS
+Γ¼Ñ No app server detected. Using simple static server
+Γ¼Ñ Running static server from "current model\public"
+Γ¼Ñ Setting up local dev server
+
+Γ¼Ñ Static server listening to 3999
+
+   Γò¡ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ Γ¼ÑΓÇë ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò«
+   Γöé                                                   Γöé
+   Γöé   Local dev server ready: http://localhost:8891   Γöé
+   Γöé                                                   Γöé
+   Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓò»
+
+Γ¼Ñ Loaded function ask
+Γ¼Ñ Loaded function store
+(node:10028) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 936 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 249 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 206 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 200 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 194 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 199 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 234 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 246 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 256 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 235 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 400 in 231 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 400 in 219 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 400 in 218 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 235 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 245 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 284 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 242 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 403 in 229 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 288 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 242 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 251 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 203 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 199 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 263 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 220 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 280 ms.
+Request from ::1: POST /.netlify/functions/store
+Response with status 200 in 316 ms.
