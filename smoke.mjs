@@ -228,6 +228,8 @@ check("no pane is still a placeholder", !/Nothing here yet/.test(
 check("scenarios filled", document.querySelectorAll("#scenarios .entry").length === 10);
 const SC = dom.window.eval("SCENARIOS");
 check("each scenario links records", SC.every((s) => s.links.length >= 2 && s.links.every((i) => P[i])));
+check("each scenario is written out", SC.every((s) => s.body.length >= 2 && s.body.every((x) => x.length > 30)));
+check("scenario links do not repeat", SC.every((s) => new Set(s.links).size === s.links.length));
 check("scenario every link has a label", document.querySelectorAll("#scenarios .links .go").length === SC.reduce((n, s) => n + s.links.length, 0));
 check("scenario link opens record", (() => { document.querySelector("#scenarios .links .go").click(); return document.querySelector("#areas .card, #areas .sbs") !== null; })());
 check("glossary filled", document.querySelectorAll("#glossary .term").length === 40);

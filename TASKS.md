@@ -17,6 +17,7 @@ Status: done — 40 sorted, unique terms, each opening a VERIFIED record and sho
 D6 Populate Common mistakes with 15 entries.
 Status: done — every entry has its cost, fix and a live record, and each cites that record's Act and section.
 D7 Populate Common scenarios with 10 entries linking to records.
+Status: done — ten written scenarios, each with several distinct record links.
 D8a Move records out of index.html into public/data/<area>.json, one per area, plus public/data/index.json with counts. Fetch on open, cache in memory, error cleanly.
 D8b Criminal Code: work the Code's table of contents in order, one grouping per commit: homicide; offences endangering life or health; assault and bodily harm; sexual offences; stealing and like offences; robbery and extortion; fraud and cheating; property damage; corruption and secret commissions; public order; administration of law and justice; remaining offences. Official records first, plain fields second pass per grouping.
 D9 Traffic: every verifiable offence in the Road Traffic Act, official first, then plain fields.
