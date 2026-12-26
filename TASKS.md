@@ -26,6 +26,7 @@ D9 Traffic: every verifiable offence in the Road Traffic Act, official first, th
 D10 Family violence: Restraining Orders Act offences and orders, then plain fields.
 Status: done — all 100 family violence records now have plain text fields.
 D11 Bail: Bail Act records, then plain fields.
+Status: done — all 74 bail records now have plain text fields.
 D12 Tenancy: complete the Residential Tenancies Act set, then plain fields.
 D13 Consumer: complete the ACL set, then plain fields.
 D14 Work and debt: remaining records and plain fields.
