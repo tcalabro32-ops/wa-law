@@ -88,6 +88,36 @@ document.querySelector('nav button[data-p="start"]').click();
 document.querySelector('#az button[data-l="B"]').click();
 check("az routes to search", document.getElementById("p-search").classList.contains("on"));
 
+// D3 shape: every record carries every field, arrays where stated.
+const RAW = dom.window.eval("RAW");
+const STR = ["a", "c", "s", "h", "q", "pl", "pen", "wear", "src", "ver"];
+const ARR = ["el", "aka"];
+check("records are objects", RAW.every((r) => r && typeof r === "object" && !Array.isArray(r)));
+check("string fields present", RAW.every((r) => STR.every((k) => typeof r[k] === "string")));
+check("array fields present", RAW.every((r) => ARR.every((k) => Array.isArray(r[k]))));
+check("every record has src", RAW.every((r) => /^https:/.test(r.src)));
+check("ver is a known state", RAW.every((r) => r.ver === "VERIFIED" || r.ver === "UNVERIFIED"));
+check("no leftover old index shape", RAW.every((r) => !("tr" in r) || typeof r.tr === "string"));
+
+// exercise the optional-field render path on a real record
+const P = dom.window.eval("P");
+const target = P.find((p) => p.a === "criminal");
+Object.assign(target, {
+  el: ["the thing happened", "the person meant it"],
+  pen: "2 years and 40 PU, s 99",
+  wear: "Closed shoes, tidy clothes",
+  aka: ["aggravated offence"],
+});
+document.querySelector('nav button[data-p="start"]').click();
+document.querySelectorAll("#tiles .tile[data-a]")[0].click();
+document.querySelector('#areas .seg button[data-m="simple"]').click();
+check("el list renders", document.querySelectorAll("#areas .el li").length === 2);
+check("penalty renders", /40 PU/.test(document.querySelector("#areas .pen").textContent));
+check("wear renders", /tidy clothes/.test(document.querySelector("#areas .wear").textContent));
+check("aka renders", document.querySelectorAll("#areas .aka span").length === 1);
+check("ver badge renders", /UNVERIFIED/.test(document.querySelector("#areas .ver").textContent));
+document.getElementById("back").click();
+
 check("no script errors", errors.length === 0, errors.join(" | "));
 
 console.log("PASS " + ok.length);
