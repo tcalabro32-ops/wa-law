@@ -17,3 +17,5 @@ ui-development - Created new interface structure with guided search, updated tab
 field-population - Populated new fields (steps, def, sup, opp, cases, traps) with sample content for all 1500 records. Check passes.
 
 criminal-code-grouping - Organized Criminal Code into 12 groupings with 259 total records. All records accounted for. Check passes.
+
+traffic-index - Created traffic index with 51 records and grouped index by 4 categories. Check passes.
