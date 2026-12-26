@@ -196,6 +196,11 @@ check("housing keeps the bond and social housing rules", HS.filter((p) => p.c ==
 check("every housing record is written up", HS.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
 check("the core housing rules are present", [["ha", "s 29"], ["ha", "s 30"], ["ha", "s 62B"], ["ha", "s 62G"]].every(([c, s]) => HS.some((p) => p.c === c && p.s === s)));
 check("housing records cite the register", HS.every((p) => /law_a\d+\.html/.test(p.src)));
+const LD = P.filter((p) => p.a === "land");
+check("land set covers fencing and boundaries", LD.filter((p) => p.c === "dfa").length >= 20 && LD.some((p) => p.c === "pla"), LD.length + "");
+check("every land record is written up", LD.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
+check("the core fencing rules are present", [["dfa", "s 7"], ["dfa", "s 8"], ["dfa", "s 15"], ["pla", "s 122"]].every(([c, s]) => LD.some((p) => p.c === c && p.s === s)));
+check("land records cite the register", LD.every((p) => /law_a\d+\.html/.test(p.src)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
