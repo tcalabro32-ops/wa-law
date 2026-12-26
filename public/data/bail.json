@@ -1,5 +1,6 @@
 [
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 5",
@@ -17,6 +18,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 6",
@@ -36,6 +38,7 @@
     "tr": "The officer can release on bail or hold you for court. A refusal at the station is not the end of it."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 6A",
@@ -53,6 +56,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7",
@@ -71,6 +75,7 @@
     "tr": "This is why a silent accused still gets a bail decision."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7A",
@@ -88,6 +93,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7B",
@@ -105,6 +111,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7C",
@@ -121,6 +128,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7D",
@@ -138,6 +146,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7E",
@@ -156,6 +165,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 8",
@@ -173,6 +183,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 9",
@@ -190,6 +201,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 11",
@@ -208,6 +220,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 12",
@@ -224,6 +237,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 13",
@@ -241,6 +255,7 @@
     "tr": "Home detention and electronic monitoring conditions can only be imposed by a judicial officer."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 14",
@@ -258,6 +273,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 15",
@@ -274,6 +290,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16",
@@ -292,6 +309,7 @@
     "tr": "There is also no bail before the court where the warrant was issued for absconding, or for an offence against s 51."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16A",
@@ -310,6 +328,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16B",
@@ -327,6 +346,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 17",
@@ -345,6 +365,7 @@
     "tr": "Reporting, curfew, residence and no-contact are the common ones. They can be varied on application."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 17AA",
@@ -361,6 +382,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 20",
@@ -381,6 +403,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 22",
@@ -397,6 +420,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 23",
@@ -413,6 +437,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 25",
@@ -429,6 +454,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 28",
@@ -447,6 +473,7 @@
     "tr": "Breaching the undertaking is the offence, not breaching bail in the abstract."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 29",
@@ -463,6 +490,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 31",
@@ -480,6 +508,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 31A",
@@ -497,6 +526,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 33",
@@ -514,6 +544,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 34",
@@ -530,6 +561,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 35",
@@ -546,6 +578,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 36",
@@ -562,6 +595,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 37",
@@ -580,6 +614,7 @@
     "tr": "The declaration must be completed before approval. A surety who was not told can argue the forfeiture."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 38",
@@ -596,6 +631,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 39",
@@ -612,6 +648,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 46",
@@ -630,6 +667,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 48",
@@ -647,6 +685,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 49",
@@ -664,6 +703,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 50",
@@ -683,6 +723,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 51",
@@ -704,6 +745,7 @@
     "tr": "The costs of finding and arresting you can be added. A reasonable cause, such as an ambulance, is a defence."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 54",
@@ -723,6 +765,7 @@
     "tr": "You are entitled to be heard. Bring the reason for the breach."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 55",
@@ -740,6 +783,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 57",
@@ -757,6 +801,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 58",
@@ -774,6 +819,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 59A",
@@ -791,6 +837,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 59B",
@@ -811,6 +858,7 @@
     "tr": "Hand yourself in. A surrender is treated far better than an arrest."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 60",
@@ -830,6 +878,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 61",
@@ -849,6 +898,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 62",
@@ -868,6 +918,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 64",
@@ -884,6 +935,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 65",
@@ -900,6 +952,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 1A",
@@ -918,6 +971,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 1",
@@ -936,6 +990,7 @@
     "tr": "The presumption of bail is not in s 6. Section 6 is only the arresting officer's duty. The test is in Schedule 1."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 2",
@@ -955,6 +1010,7 @@
     "tr": "It is subject to the clauses on serious offences and to a responsible person undertaking."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3",
@@ -971,6 +1027,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3AA",
@@ -988,6 +1045,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3AB",
@@ -1004,6 +1062,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3A",
@@ -1023,6 +1082,7 @@
     "tr": "This is the clause that keeps people in. Ordinary hardship is not exceptional."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3B",
@@ -1040,6 +1100,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3C",
@@ -1058,6 +1119,7 @@
     "tr": "The same formula applies to high risk serious offenders, terrorism-linked accused, and repeat family violence offenders."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3D",
@@ -1075,6 +1137,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3E",
@@ -1092,6 +1155,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3F",
@@ -1111,6 +1175,7 @@
     "tr": "Where the accused is already bound by an FVRO for a category A offence, a justice cannot grant bail. It must be a judicial officer."
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3G",
@@ -1128,6 +1193,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 5",
@@ -1144,6 +1210,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 6",
@@ -1160,6 +1227,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 7",
@@ -1177,6 +1245,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 8",
@@ -1195,6 +1264,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 9",
@@ -1211,6 +1281,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 1",
@@ -1227,6 +1298,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 2",
@@ -1243,6 +1315,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 3",
@@ -1260,6 +1333,7 @@
     "ver": "UNVERIFIED"
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt E cl 1",
