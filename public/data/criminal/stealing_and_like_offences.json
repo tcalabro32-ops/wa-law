@@ -1,0 +1,31 @@
+[
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
+    "s": "s 401",
+    "h": "Burglary",
+    "q": "(1)A person who enters or is in the place of another person, without that other person’s consent, with intent to commit an offence in that place is guilty of a crime and is liable — (a)if the offence is an aggravated home burglary, to imprisonment for 20 years; or (ba)if the offence is not a home burglary but is committed in circumstances of aggravation, to imprisonment for 20 years; or (b)if the offence is a home burglary not committed in circumstances of aggravation, to imprisonment for 18 years; or (c)in any other case, to imprisonment for 14 years. Summary conviction penalty: (a)in a case to which paragraph (a) applies where the only circumstance of aggravation is that the offender is in company with another person or other persons — imprisonment for 3 years and a fine of $36 000; or (ba)in a case to which paragraph (ba) applies where the only circumstance of aggravation is that the offender is in company with another person or other persons — imprisonment for 3 years and a fine of $36 000; or (b)in a case to which paragraph (b) applies — imprisonment for 3 years and a fine of $3",
+    "pl": "Burglary is entering or being in someone's place without consent with intent to commit an offence there. The maximum depends on whether it is a home and whether there is aggravation.",
+    "el": [
+      "That you entered or were in the place",
+      "That it was another person's place",
+      "That you lacked consent",
+      "That you intended to commit an offence there"
+    ],
+    "pen": "14 years generally; 18 or 20 years for a home, aggravated or not.",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [
+      "burglary"
+    ],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "UNVERIFIED",
+    "tr": "Being found inside is enough; there is no need to prove forced entry.",
+    "steps": [],
+    "def": [],
+    "sup": [],
+    "opp": [],
+    "cases": [],
+    "traps": []
+  }
+]

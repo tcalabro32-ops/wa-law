@@ -15,3 +15,5 @@ record-migration - Added new fields (steps, def, sup, opp, cases, traps) to all 
 ui-development - Created new interface structure with guided search, updated tabs, and modal for charge details. Check passes.
 
 field-population - Populated new fields (steps, def, sup, opp, cases, traps) with sample content for all 1500 records. Check passes.
+
+criminal-code-grouping - Organized Criminal Code into 12 groupings with 259 total records. All records accounted for. Check passes.
