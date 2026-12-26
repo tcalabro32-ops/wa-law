@@ -175,6 +175,11 @@ check("work and debt rows carry official text", [...WK, ...DB].every((p) => p.q 
 check("every work and debt record is written up", [...WK, ...DB].every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
 check("the core work terms are present", [["mces", "s 20"], ["lsl", "s 8"], ["whs", "s 19"], ["whs", "s 31"]].every(([c, s]) => WK.some((p) => p.c === c && p.s === s)));
 check("the core debt steps are present", [["cje", "s 33"], ["cje", "s 59"], ["fpi", "s 21C"], ["lim", "s 14"]].every(([c, s]) => DB.some((p) => p.c === c && p.s === s)));
+const CT = P.filter((p) => p.a === "courts");
+check("courts set covers both court Acts and the rules", CT.filter((p) => ["mca", "dca"].includes(p.c)).length >= 45 && CT.some((p) => p.c === "rsc"), CT.length + "");
+check("every courts record is written up", CT.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen));
+check("the core court limits are present", [["mca", "s 10"], ["mca", "s 15"], ["dca", "s 50"], ["dca", "s 79"]].every(([c, s]) => CT.some((p) => p.c === c && p.s === s)));
+check("court records cite the register", CT.filter((p) => ["mca", "dca"].includes(p.c)).every((p) => /law_a\d+\.html/.test(p.src)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
