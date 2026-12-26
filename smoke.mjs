@@ -166,6 +166,7 @@ check("consumer set covers the ACL", CO.filter((p) => p.c === "acl").length >= 2
 check("consumer rows carry official text", CO.every((p) => p.q && p.q.length > 25 && p.h && p.s.startsWith("s ") && p.src));
 check("the Fair Trading Act application row survives", CO.some((p) => p.c === "fta" && p.s === "s 19"));
 check("every ACL offence section has a penalty line", CO.filter((p) => p.c === "acl" && /offence|contraven/i.test(p.q)).every((p) => p.pen && /penalty|fine|\$/i.test(p.pen)));
+check("every consumer record is written up", CO.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
