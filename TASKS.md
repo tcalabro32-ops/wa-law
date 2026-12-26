@@ -46,3 +46,5 @@ D23 Full parse check, mobile pass, report record counts per area. Commit D23.
 
 BLOCKED — Supabase auth for saved research trails. Note and skip.
 
+Block note 26 Dec 2026: the trail, note and event panes still save to `localStorage` only. Moving them to a Supabase project needs a project URL, an anon key and a decision on row-level security policies before any client code can be written. No credentials are in the repo and `.env` holds only the Venice key, so this waits on the user.
+
