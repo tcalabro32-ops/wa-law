@@ -43,6 +43,26 @@ textarea{min-height:80px;resize:vertical}
 .aka span{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:2px 7px;margin:0 4px 4px 0;font-size:.76rem;color:var(--mute)}
 .ver{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-left:6px;font-size:.64rem;letter-spacing:.05em;color:var(--amber)}
 .ver.ok{color:var(--acc);border-color:#1d3b30}
+.entry{background:var(--pan);border:1px solid var(--line);border-left:2px solid var(--line);border-radius:6px;padding:12px 13px;margin:0 0 9px}
+.entry:target,.entry.flash{border-left-color:var(--acc)}
+.entry h3{font-size:.92rem;margin:0 0 6px;color:var(--ink)}
+.entry .lbl{display:block;color:var(--mute);font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;margin:8px 0 2px}
+.entry p{margin:0 0 6px;font-size:.87rem}
+.entry .cost{color:#f2d79b}
+.entry .fix{border-left:2px solid #1d3b30;padding-left:9px;color:#b9c5c1}
+.entry .go{background:none;border:0;color:var(--acc);font:600 .76rem inherit;cursor:pointer;padding:4px 0 0;text-decoration:underline}
+.term{background:var(--pan);border:1px solid var(--line);border-radius:6px;padding:11px 13px;margin:0 0 8px}
+.term b{display:block;font-size:.88rem;color:var(--acc);margin-bottom:4px}
+.term p{margin:0 0 5px;font-size:.87rem}
+.term .where{color:var(--mute);font-size:.72rem}
+.dirletter{color:var(--acc);font-size:.74rem;letter-spacing:.12em;border-bottom:1px solid var(--line);padding:14px 0 4px;margin:0 0 8px}
+.dirgroup{margin:0 0 10px}
+.dirgroup .pdt{color:var(--acc);font-size:.8rem;font-weight:600;margin:2px 0}
+.dirgroup .tit{font-size:.9rem;display:block;margin:0 0 2px}
+.dirgroup .cit{color:var(--mute);font-size:.7rem}
+.dirgroup .secs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 0} 
+.dirgroup .secs button{background:var(--pan);border:1px solid var(--line);border-radius:4px;color:var(--mute);font:600 .7rem inherit;padding:3px 6px;cursor:pointer}
+.dirgroup .secs button:hover{border-color:var(--acc);color:var(--acc)}
 .meta{color:var(--mute);font-size:.7rem;margin-top:9px;border-top:1px solid var(--line);padding-top:7px}
 .meta a{color:var(--mute)}
 .area{background:var(--pan);border:1px solid var(--line);border-radius:8px;padding:13px;margin-bottom:10px;cursor:pointer}
@@ -114,6 +134,10 @@ textarea{min-height:80px;resize:vertical}
 <p class="sub">Western Australian legislation, quoted, with the traps marked. General information, not legal advice.</p>
 <nav>
 <button data-p="start" class="on">Start</button>
+<button data-p="directory">Directory</button>
+<button data-p="mistakes">Mistakes</button>
+<button data-p="scenarios">Scenarios</button>
+<button data-p="glossary">Glossary</button>
 <button data-p="search">Search</button>
 <button data-p="ask">Ask</button>
 <button data-p="acts">Acts</button>
@@ -145,20 +169,26 @@ textarea{min-height:80px;resize:vertical}
 
 <div class="pane" id="p-mistakes">
 <h2>Common mistakes</h2>
-<p class="count">Each entry names the mistake, what it costs, and the fix.</p>
-<div id="mistakes"></div>
+<p class="count">Each entry names the mistake, what it costs, and the fix. Fifteen of the ones that cost people most.</p>
+<div id="mistakes"><p class="empty">Nothing here yet.</p></div>
 </div>
 
 <div class="pane" id="p-scenarios">
 <h2>Common scenarios</h2>
-<p class="count">Walk-throughs for the situations people actually arrive with.</p>
-<div id="scenarios"></div>
+<p class="count">Walk-throughs for the situations people actually arrive with, each linking to the provisions that govern it.</p>
+<div id="scenarios"><p class="empty">Nothing here yet.</p></div>
 </div>
 
 <div class="pane" id="p-glossary">
 <h2>Glossary</h2>
 <p class="count">Official terms, what they really mean, and the section they come from.</p>
-<div id="glossary"></div>
+<div id="glossary"><p class="empty">Nothing here yet.</p></div>
+</div>
+
+<div class="pane" id="p-directory">
+<h2>Directory</h2>
+<p class="count">Acts held here, A to Z, with every section recorded. The register's own arrangement, by Act and part.</p>
+<div id="directory"></div>
 </div>
 
 <div class="pane" id="p-search">
@@ -512,11 +542,12 @@ const RAW=[
 ];
 
 const P=RAW;
-const PANES=["start","mistakes","scenarios","glossary","search","ask","acts","cases","comm","events","queries","tools","rules","watch","set"];
+const PANES=["start","directory","mistakes","scenarios","glossary","search","ask","acts","cases","comm","events","queries","tools","rules","watch","set"];
 
 function goPane(p){
   document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x.dataset.p===p));
   PANES.forEach(k=>{const el=document.getElementById("p-"+k);if(el)el.classList.toggle("on",k===p);});
+  if(p==="directory")renderDirectory();
   window.scrollTo(0,0);
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>goPane(b.dataset.p));
@@ -566,10 +597,11 @@ function readMode(){
 let mode=readMode();
 let openA=null;
 
-function record(p,m){
-  if(m==="official")return '<div class="card">'+officialBody(p)+citation(p)+'</div>';
-  if(m==="simple")return card(p);
-  return '<div class="sbs"><div class="col">'+officialBody(p)+citation(p)+'</div>'
+function record(p,m,i){
+  const id=' id="r-'+i+'" data-i="'+i+'"';
+  if(m==="official")return '<div class="card"'+id+'>'+officialBody(p)+citation(p)+'</div>';
+  if(m==="simple")return '<div class="card"'+id+'>'+plainhead(p)+plainBody(p)+citation(p)+'</div>';
+  return '<div class="sbs"'+id+'><div class="col">'+officialBody(p)+citation(p)+'</div>'
    +'<div class="col">'+plainhead(p)+plainBody(p)+'</div></div>';
 }
 
@@ -611,7 +643,7 @@ function renderArea(){
     +'<div class="seg" role="group" aria-label="Reading mode">'
     +MODES.map(m=>'<button data-m="'+m+'" aria-pressed="'+(m===mode)+'">'+(m==="sbs"?"Side by side":m==="official"?"Official":"Simple")+'</button>').join("")
     +'</div></div>'
-    +P.filter(p=>p.a===a).map(p=>record(p,mode)).join("")
+    +P.filter(p=>p.a===a).map(p=>record(p,mode,P.indexOf(p))).join("")
     +'<p class="count"><button class="top-btn" id="back">All areas</button></p>';
   box.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{
     mode=b.dataset.m;
@@ -621,6 +653,49 @@ function renderArea(){
   document.getElementById("back").onclick=()=>{openA=null;renderAreas();};
   if(mode==="sbs")syncSplit(box);
   window.scrollTo(0,0);
+}
+
+function openRecord(i){
+  const p=P[i];
+  if(!p)return;
+  openA=p.a;
+  goPane("start");
+  renderArea();
+  const el=document.getElementById("r-"+i);
+  if(el){
+    el.scrollIntoView({block:"center"});
+    el.classList.add("flash");
+  }
+}
+
+// The register's own arrangement: acts A to Z, parts and divisions where held.
+function renderDirectory(){
+  const box=document.getElementById("directory");
+  const acts=Object.keys(COMP)
+    .map(k=>({k,c:COMP[k],n:P.filter(p=>p.c===k).length}))
+    .filter(x=>x.n>0)
+    .sort((a,b)=>a.c[0].localeCompare(b.c[0]));
+  let html="",letter="";
+  acts.forEach(a=>{
+    const l=a.c[0][0].toUpperCase();
+    if(l!==letter){letter=l;html+='<div class="dirletter">'+l+'</div>';}
+    const recs=P.map((p,i)=>({p,i})).filter(x=>x.p.c===a.k);
+    const groups=new Map();
+    recs.forEach(x=>{
+      const g=x.p.pt?"Part "+x.p.pt:"";
+      if(!groups.has(g))groups.set(g,[]);
+      groups.get(g).push(x);
+    });
+    html+='<div class="dirgroup"><span class="tit">'+esc(a.c[0])+'</span>'
+      +'<span class="cit">'+a.n+' section'+(a.n===1?"":"s")+' &middot; compilation '+esc(a.c[1])+' &middot; currency '+esc(a.c[2])+'</span>';
+    groups.forEach((list,g)=>{
+      if(g)html+='<div class="pdt">'+esc(g)+'</div>';
+      html+='<div class="secs">'+list.map(x=>'<button data-i="'+x.i+'">'+esc(x.p.s)+'</button>').join("")+'</div>';
+    });
+    html+='</div>';
+  });
+  box.innerHTML=html||'<p class="empty">Nothing here yet.</p>';
+  box.querySelectorAll(".secs button").forEach(b=>b.onclick=()=>openRecord(Number(b.dataset.i)));
 }
 
 function renderAreas(){

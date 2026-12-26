@@ -8,6 +8,7 @@ const dom = new JSDOM(html, {
   pretendToBeVisual: true,
   beforeParse(w) {
     w.scrollTo = () => {};
+    w.Element.prototype.scrollIntoView = () => {};
   },
 });
 const { document } = dom.window;
@@ -117,6 +118,26 @@ check("wear renders", /tidy clothes/.test(document.querySelector("#areas .wear")
 check("aka renders", document.querySelectorAll("#areas .aka span").length === 1);
 check("ver badge renders", /UNVERIFIED/.test(document.querySelector("#areas .ver").textContent));
 document.getElementById("back").click();
+
+// D4 panes exist, route, and the directory builds from real data
+for (const pane of ["mistakes", "scenarios", "glossary", "directory"]) {
+  check(pane + " pane exists", document.getElementById("p-" + pane) !== null);
+  const btn = document.querySelector('nav button[data-p="' + pane + '"]');
+  check(pane + " has nav button", btn !== null);
+  btn.click();
+  check(pane + " pane routes", document.getElementById("p-" + pane).classList.contains("on"));
+  check(pane + " nav marks active", btn.classList.contains("on"));
+}
+const dl = document.querySelectorAll("#directory .dirgroup");
+check("directory lists every act held", dl.length === new Set(P.map((p) => p.c)).size, "got " + dl.length);
+const chips = document.querySelectorAll("#directory .secs button");
+check("directory lists every section", chips.length === P.length, chips.length + " vs " + P.length);
+chips[0].click();
+check("chip opens the record", document.getElementById("r-" + chips[0].dataset.i) !== null);
+check("chip lands on start pane", document.getElementById("p-start").classList.contains("on"));
+check("directory has letters", document.querySelectorAll("#directory .dirletter").length > 5);
+check("empty panes say so", /Nothing here yet/.test(document.getElementById("mistakes").innerHTML));
+check("glossary empty too", /Nothing here yet/.test(document.getElementById("glossary").innerHTML));
 
 check("no script errors", errors.length === 0, errors.join(" | "));
 
