@@ -191,6 +191,11 @@ check("health set covers consent, treatment and complaints", HL.filter((p) => p.
 check("every health record is written up", HL.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen));
 check("the core mental health rights are present", [["mha", "s 13"], ["mha", "s 17"], ["mha", "s 178"], ["mha", "s 248"], ["mha", "s 386"], ["hdc", "s 19"], ["hdc", "s 25"]].every(([c, s]) => HL.some((p) => p.c === c && p.s === s)));
 check("health records cite the register", HL.every((p) => /law_a\d+\.html/.test(p.src)));
+const HS = P.filter((p) => p.a === "housing");
+check("housing keeps the bond and social housing rules", HS.filter((p) => p.c === "rta1987").length === 7 && HS.filter((p) => p.c === "ha").length >= 28, HS.length + "");
+check("every housing record is written up", HS.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
+check("the core housing rules are present", [["ha", "s 29"], ["ha", "s 30"], ["ha", "s 62B"], ["ha", "s 62G"]].every(([c, s]) => HS.some((p) => p.c === c && p.s === s)));
+check("housing records cite the register", HS.every((p) => /law_a\d+\.html/.test(p.src)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
