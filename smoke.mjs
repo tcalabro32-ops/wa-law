@@ -221,6 +221,7 @@ check("the store function covers every saved pane", ["trail_cases", "trail_comm"
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
+check("each mistake cites its record's Act and section", [...document.querySelectorAll("#mistakes .entry")].every((el, k) => { const p = P[MK[k].i]; return el.querySelector(".where").textContent === dom.window.eval("COMP")[p.c][0] + " " + p.s; }));
 check("mistake link opens record", (() => { document.querySelector("#mistakes .go").click(); return document.querySelector("#areas .card, #areas .sbs") !== null; })());
 check("no pane is still a placeholder", !/Nothing here yet/.test(
   ["mistakes", "scenarios", "glossary", "directory"].map((k) => document.getElementById(k).innerHTML).join("")));
