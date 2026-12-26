@@ -1,0 +1,59 @@
+const AREA_ORDER=["criminal","traffic","family","bail","tenancy","consumer","work","debt","courts","government","health","housing","land"];
+const IDX={total:0,off:{},count:{}};
+const RAW=[];
+const P=RAW;
+const CACHE=new Set();
+const LOADING={};
+let allP=null;
+
+function countOf(a){return IDX.count[a]||0;}
+
+async function loadIndex(){
+  const r=await fetch("data/index.json",{cache:"no-store"});
+  if(!r.ok)throw new Error("index "+r.status);
+  const j=await r.json();
+  let off=0;
+  for(const e of j.areas){IDX.off[e.a]=off;IDX.count[e.a]=e.n;off+=e.n;}
+  IDX.total=off;RAW.length=off;
+}
+
+function ensureArea(a){
+  if(CACHE.has(a)||!IDX.count[a])return Promise.resolve();
+  if(LOADING[a])return LOADING[a];
+  LOADING[a]=fetch("data/"+a+".json").then(r=>{
+    if(!r.ok)throw new Error(a+" "+r.status);
+    return r.json();
+  }).then(list=>{
+    const off=IDX.off[a];
+    list.forEach((p,k)=>{RAW[off+k]=p;});
+    CACHE.add(a);
+  }).finally(()=>{delete LOADING[a];});
+  return LOADING[a];
+}
+
+function loadAll(){
+  allP=allP||Promise.all(AREA_ORDER.map(ensureArea));
+  return allP;
+}
+
+function areaOf(i){
+  for(const a of AREA_ORDER){
+    const o=IDX.off[a];
+    if(o!==undefined&&i>=o&&i<o+IDX.count[a])return a;
+  }
+  return null;
+}
+
+async function boot(){
+  const total=document.getElementById("total");
+  total.textContent="Loading the directory...";
+  try{
+    await loadIndex();
+    total.textContent=IDX.total+" provisions across "+AREA_ORDER.length+" areas.";
+    renderAreas();
+  }catch(e){
+    total.textContent="";
+    document.getElementById("areas").innerHTML='<div class="card"><b>The directory could not load.</b><p class="count">Check the connection, then try again.</p><button class="btn ghost" id="bootretry">Try again</button></div>';
+    document.getElementById("bootretry").onclick=boot;
+  }
+}
