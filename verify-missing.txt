@@ -1,0 +1,40 @@
+rtc r 11 | Obeying a police officer | A person must obey a direction given by a police officer or an authori
+rtc r 40 | Speed limits | A driver must not drive at a speed over the speed limit applying to th
+rtc r 109 | Red lights | A driver approaching or at traffic lights showing a red circle must st
+rtc r 265 | Using a mobile phone | A driver must not use a mobile phone while the vehicle is moving, or i
+rtaa s 89 | Infringement notices | An authorised officer who has reason to believe that a person has comm
+rtaa s 91 | What a notice must contain | An infringement notice must identify the alleged offence and contain t
+rtaa s 97 | Paying the modified penalty | The modified penalty is payable within the period specified in the not
+rtaa s 101 | Electing to go to court | A person may elect to have the alleged offence dealt with by a court.
+fta s 19 | How the ACL applies in WA | Under s 19(1) the ACL text consists of Schedule 2 to the Competition a
+ira s 23A(3)-(6) | What the Commission can order | the Commission may order the employer to reinstate the employee, to re
+ira s 23A(8) | The compensation cap | the amount ordered to be paid under subsection (6) is not to exceed 6 
+ira s 29(3) | Extending the deadline | the Commission may accept a referral that is out of time if the Commis
+ira s 29AA | When the claim cannot be determined | a claim cannot be determined if the employee's salary exceeds the pres
+ira s 27(1)(c) | No costs for lawyers | the Commission may order costs, but so that no costs are allowed for t
+ira s 83B | Enforcing an unfair dismissal order | if the employer contravenes an order made under section 23A, the court
+ira s 83A | Unpaid wages and superannuation | the court must order payment of the amount of the unpaid monetary enti
+ira s 84Q | Compliance notices for unpaid wages | an industrial inspector may issue a compliance notice requiring the em
+ira s 96C | Discrimination for union membership | an employer must not discriminate against an employee because of membe
+ira s 7(1) | Redundancy | redundancy is dealt with as an industrial matter
+cia s 137 | What you are owed the moment you are arrested | The arrested person is entitled to any necessary medical treatment, to
+cia s 138 | Rights of a suspect, and a call to a lawyer | In addition to the rights in section 137 an arrested suspect is entitl
+cia s 140 | How long police can hold you | Detention of an arrested suspect must not exceed 6 hours from the arre
+rsc O. 4A r. 3 | You can run your own case | any person may begin and carry on proceedings in the Supreme Court by 
+rsc O. 5A r. 7 | What you leave with the court | the plaintiff or his solicitor shall, on presenting a writ for sealing
+rsc O. 9 r. 1(4) | Proof of service you need to get default judgment | the plaintiff is not entitled to enter judgment against the defendant 
+rsc O. 26 r. 17 | What an adjournment is for | The Court may adjourn a hearing or other proceeding, and may do so for
+code s 204B | Using electronic communication to procure, or expose to indecent matter, child under 16 | (2)An adult who uses electronic communication with intent to procure a
+code s 318 | Serious assault | (1)Any person who assaults a public officer performing their functions
+code s 557K | Child sex offenders not to be in or near places where children are regularly present | (6)A child sex offender who, without reasonable excuse, is in or near 
+rta s 49AB | What counts as aggravation | the person was driving the vehicle concerned on a road at a speed that
+rta s 59 | Dangerous driving causing death or grievous bodily harm | If a person drives a motor vehicle on a road at a speed or in a manner
+rta s 60 | Reckless driving | A person who drives a motor vehicle on a road in a manner (including s
+rta s 60B | Penalties for reckless driving | First offence: 120 PU or 9 months imprisonment, and disqualification f
+rta s 64 | Driving at 0.08 or above | A person who drives a motor vehicle on a road while the concentration 
+rta s 106A | Disqualification cannot be discounted | If a person is convicted of an offence to which this section applies, 
+rta1987 s 18A | Seven days to fight a bond claim | Before giving notice to the parties, the court must give each party to
+rta1987 s 27C | The condition report and your replies | A lessor must prepare a condition report within 7 days after the tenan
+rta1987 s 71F | Getting eligibility for public housing reviewed | Before giving notice of termination on the ground that the tenant is n
+rta1987 s 71G | No eviction before the review, then 60 days | A notice of termination cannot be given before the later of the end of
+rta1987 s 71I | Being moved to other social housing | The lessor may give termination notice on the ground that the lessor h

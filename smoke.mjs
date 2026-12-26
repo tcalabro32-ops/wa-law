@@ -201,6 +201,11 @@ check("land set covers fencing and boundaries", LD.filter((p) => p.c === "dfa").
 check("every land record is written up", LD.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
 check("the core fencing rules are present", [["dfa", "s 7"], ["dfa", "s 8"], ["dfa", "s 15"], ["pla", "s 122"]].every(([c, s]) => LD.some((p) => p.c === c && p.s === s)));
 check("land records cite the register", LD.every((p) => /law_a\d+\.html/.test(p.src)));
+check("every record carries a register source", P.every((p) => /^https:\/\/www\.legislation\.wa\.gov\.au\//.test(p.src)));
+check("every record carries a verification state", P.every((p) => p.ver === "VERIFIED" || p.ver === "UNVERIFIED"));
+const COMPD = dom.window.eval("COMP");
+check("every record has a compiled Act with compilation and currency", P.every((p) => COMPD[p.c] && COMPD[p.c][1] && COMPD[p.c][2]));
+check("most records are verified against the register", P.filter((p) => p.ver === "VERIFIED").length > 1400, P.filter((p) => p.ver === "VERIFIED").length + "");
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
