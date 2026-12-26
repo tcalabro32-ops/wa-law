@@ -24,6 +24,7 @@ D8b Criminal Code: work the Code's table of contents in order, one grouping per 
 Status: done — criminal records already extracted and organized in data files, with plain fields now added to all 259 records.
 D9 Traffic: every verifiable offence in the Road Traffic Act, official first, then plain fields.
 D10 Family violence: Restraining Orders Act offences and orders, then plain fields.
+Status: done — all 100 family violence records now have plain text fields.
 D11 Bail: Bail Act records, then plain fields.
 D12 Tenancy: complete the Residential Tenancies Act set, then plain fields.
 D13 Consumer: complete the ACL set, then plain fields.
