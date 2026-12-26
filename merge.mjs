@@ -8,9 +8,9 @@ const end = html.indexOf("\n];", start);
 if (start < 0 || end < 0) throw new Error("RAW bounds");
 
 const lines = html.slice(start, end).split(/\r?\n/);
-const keep = lines.filter((l) => !/"c":"code"/.test(l) && !/"c":"crim"/.test(l) && !/"c":"rta"/.test(l) && !/"c":"roa"/.test(l) && !/"c":"bail"/.test(l));
+const keep = lines.filter((l) => !/"c":"code"/.test(l) && !/"c":"crim"/.test(l) && !/"c":"rta"/.test(l) && !/"c":"roa"/.test(l) && !/"c":"bail"/.test(l) && !/"a":"tenancy","c":"rta1987"/.test(l));
 
-const add = ["crim-out.txt", "extra-out.txt", "cpa-out.txt", "rta-out.txt", "roa-out.txt", "bail-out.txt"]
+const add = ["crim-out.txt", "extra-out.txt", "cpa-out.txt", "rta-out.txt", "roa-out.txt", "bail-out.txt", "tenancy-out.txt"]
   .flatMap((f) => readFileSync(f, "utf8").split(/\r?\n/).filter(Boolean));
 
 html = html.slice(0, start) + keep.join("\r\n") + "\r\n" + add.join("\r\n") + html.slice(end);
