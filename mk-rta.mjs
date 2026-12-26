@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
+import { execSync } from "node:child_process";
 import { JSDOM } from "jsdom";
 
 const text = readFileSync("rta.txt", "utf8");
@@ -68,7 +69,10 @@ heads.forEach((h, i) => {
   if (!prev || body.length > prev.q.length) seen.set(h.num, { s: h.num, h: title, q: qCut, pen: penn });
 });
 
-const dom = new JSDOM(readFileSync("public/index.html", "utf8"), {
+const oldHtml = process.env.OLDHTML === "HEAD"
+  ? execSync("git show HEAD:public/index.html", { maxBuffer: 1 << 28 }).toString()
+  : readFileSync(process.env.OLDHTML || "public/index.html", "utf8");
+const dom = new JSDOM(oldHtml, {
   runScripts: "dangerously", beforeParse(w) { w.scrollTo = () => {}; },
 });
 const old = new Map();

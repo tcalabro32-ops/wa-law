@@ -147,6 +147,9 @@ check("traffic set covers the Road Traffic Act", TR.filter((p) => p.c === "rta")
 check("traffic rows carry official text", TR.every((p) => p.q && p.h && /^s |^Sch |^r /.test(p.s) && p.src));
 check("every Road Traffic Act record has a penalty line", TR.filter((p) => p.c === "rta").every((p) => p.pen && p.pen.length > 3));
 check("every traffic record is written up", TR.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
+const FA = P.filter((p) => p.a === "family");
+check("family set covers the Restraining Orders Act", FA.filter((p) => p.c === "roa").length >= 90, FA.length + "");
+check("every family row carries official text", FA.every((p) => p.q && p.q.length > 40 && p.h && p.src));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
