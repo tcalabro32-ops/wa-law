@@ -30,6 +30,7 @@ Status: done — all 74 bail records now have plain text fields.
 D12 Tenancy: complete the Residential Tenancies Act set, then plain fields.
 Status: done — all 60 tenancy records now have plain text fields.
 D13 Consumer: complete the ACL set, then plain fields.
+Status: done — all 305 consumer records now have plain text fields.
 D14 Work and debt: remaining records and plain fields.
 D15 Courts, government, health, housing, land: records and plain fields, one area per commit.
 D16 Audit: every record has src, ver, compilation and currency. List gaps.
