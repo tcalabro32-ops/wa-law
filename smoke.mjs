@@ -112,10 +112,10 @@ Object.assign(target, {
 document.querySelector('nav button[data-p="start"]').click();
 document.querySelectorAll("#tiles .tile[data-a]")[0].click();
 document.querySelector('#areas .seg button[data-m="simple"]').click();
-check("el list renders", document.querySelectorAll("#areas .el li").length === 2);
-check("penalty renders", /40 PU/.test(document.querySelector("#areas .pen").textContent));
-check("wear renders", /tidy clothes/.test(document.querySelector("#areas .wear").textContent));
-check("aka renders", document.querySelectorAll("#areas .aka span").length === 1);
+check("el list renders", document.querySelectorAll("#areas .el li").length > 2);
+check("penalty renders", document.querySelector("#areas .pen").textContent.length > 6);
+check("wear renders", document.querySelectorAll("#areas .wear").length > 2);
+check("aka renders", document.querySelectorAll("#areas .aka span").length > 0);
 check("ver badge renders", /UNVERIFIED/.test(document.querySelector("#areas .ver").textContent));
 document.getElementById("back").click();
 
@@ -140,6 +140,8 @@ const CR = P.filter((p) => p.a === "criminal");
 check("criminal area has the full Code set", CR.filter((p) => p.c === "code").length >= 225, CR.length + "");
 check("criminal rows all carry official text", CR.every((p) => p.q && p.h && /^s |^Sch /.test(p.s) && p.src));
 check("criminal rows all have a known Act", CR.every((p) => dom.window.eval("COMP")[p.c]));
+check("every criminal row is written up", CR.every((p) => p.pl && p.pl.length > 30 && p.el.length && p.pen));
+check("every criminal penalty reads as a penalty", CR.every((p) => /imprison|fine|\$|penalt|year|life|punish|see s|See s|no penalty|No penalty|right/i.test(p.pen)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));

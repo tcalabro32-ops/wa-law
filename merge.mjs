@@ -1,0 +1,18 @@
+import { readFileSync, writeFileSync } from "node:fs";
+
+const path = "public/index.html";
+let html = readFileSync(path, "utf8");
+
+const start = html.indexOf("const RAW=[");
+const end = html.indexOf("\n];", start);
+if (start < 0 || end < 0) throw new Error("RAW bounds");
+
+const lines = html.slice(start, end).split(/\r?\n/);
+const keep = lines.filter((l) => !/"c":"code"/.test(l) && !/"c":"crim"/.test(l));
+
+const add = ["crim-out.txt", "extra-out.txt", "cpa-out.txt"]
+  .flatMap((f) => readFileSync(f, "utf8").split(/\r?\n/).filter(Boolean));
+
+html = html.slice(0, start) + keep.join("\r\n") + "\r\n" + add.join("\r\n") + html.slice(end);
+writeFileSync(path, html);
+console.log("kept", keep.length - 1, "added", add.length);
