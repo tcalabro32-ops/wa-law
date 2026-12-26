@@ -134,6 +134,7 @@ for (const pane of ["mistakes", "scenarios", "glossary", "directory"]) {
   btn.click();
   check(pane + " pane routes", document.getElementById("p-" + pane).classList.contains("on"));
   check(pane + " nav marks active", btn.classList.contains("on"));
+  check(pane + " has a heading", document.querySelector("#p-" + pane + " h2") !== null);
 }
 const dl = document.querySelectorAll("#directory .dirgroup");
 check("directory lists every act held", dl.length === new Set(P.map((p) => p.c)).size, "got " + dl.length);

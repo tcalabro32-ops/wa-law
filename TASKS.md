@@ -11,6 +11,7 @@ Status: done — syncSplit keeps the columns aligned, the split stacks under 760
 D3 Extend the record shape to {a,c,s,h,q,pl,el,pen,wear,aka,src,ver} and migrate all existing records. Update renderer, search index and Ask context.
 Status: done — every record has exactly those fields, and search and Ask read them.
 D4 Add empty styled panes and routes for Common mistakes, Common scenarios, Glossary and Directory.
+Status: done — each pane, nav route and heading is in place.
 D5 Populate Glossary with 40 terms drawn from existing records, each verified.
 D6 Populate Common mistakes with 15 entries.
 D7 Populate Common scenarios with 10 entries linking to records.
