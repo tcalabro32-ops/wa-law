@@ -2,7 +2,16 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { JSDOM } from "jsdom";
 
 const dom = new JSDOM(readFileSync("public/index.html", "utf8"), {
-  runScripts: "dangerously", beforeParse(w) { w.scrollTo = () => {}; },
+  runScripts: "dangerously", 
+  beforeParse(w) { 
+    w.scrollTo = () => {}; 
+    // Mock localStorage to avoid SecurityError
+    w.localStorage = {
+      getItem: () => null,
+      setItem: () => {},
+      removeItem: () => {}
+    };
+  },
 });
 const P = dom.window.eval("P");
 
