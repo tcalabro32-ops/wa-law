@@ -28,6 +28,7 @@ Status: done — all 100 family violence records now have plain text fields.
 D11 Bail: Bail Act records, then plain fields.
 Status: done — all 74 bail records now have plain text fields.
 D12 Tenancy: complete the Residential Tenancies Act set, then plain fields.
+Status: done — all 60 tenancy records now have plain text fields.
 D13 Consumer: complete the ACL set, then plain fields.
 D14 Work and debt: remaining records and plain fields.
 D15 Courts, government, health, housing, land: records and plain fields, one area per commit.
