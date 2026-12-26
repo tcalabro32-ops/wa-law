@@ -51,6 +51,10 @@ textarea{min-height:80px;resize:vertical}
 .entry .cost{color:#f2d79b}
 .entry .fix{border-left:2px solid #1d3b30;padding-left:9px;color:#b9c5c1}
 .entry .go{background:none;border:0;color:var(--acc);font:600 .76rem inherit;cursor:pointer;padding:4px 0 0;text-decoration:underline}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}
+.links .go{border:1px solid var(--line);border-radius:4px;padding:4px 8px;text-decoration:none;color:var(--acc);font-size:.74rem}
+.links .go:hover{border-color:var(--acc)}
+.entry .where{color:var(--mute);font-size:.72rem;margin:8px 0 2px}
 .term{background:var(--pan);border:1px solid var(--line);border-radius:6px;padding:11px 13px;margin:0 0 8px}
 .term b{display:block;font-size:.88rem;color:var(--acc);margin-bottom:4px}
 .term p{margin:0 0 5px;font-size:.87rem}
@@ -175,7 +179,7 @@ textarea{min-height:80px;resize:vertical}
 
 <div class="pane" id="p-scenarios">
 <h2>Common scenarios</h2>
-<p class="count">Walk-throughs for the situations people actually arrive with, each linking to the provisions that govern it.</p>
+<p class="count">Ten situations people actually arrive with, the steps that matter, and the sections that govern each.</p>
 <div id="scenarios"><p class="empty">Nothing here yet.</p></div>
 </div>
 
@@ -607,6 +611,60 @@ const MISTAKES=[
 {t:"Building the fence then billing the neighbour the lot",cost:"Liability is half. Only half is recoverable, however the approach was made.",fix:"Get agreement or an order first, then build and claim the half with the invoices.",i:177},
 {t:"Doing nothing because the neighbour cannot be found",cost:"No fence gets built, and an order made behind the neighbour does not by itself recover the half.",fix:"Show reasonable inquiries, such as a title search and letters, and apply to the court ex parte.",i:181},
 ];
+
+// Ten walk-throughs. Each names the situation, the steps, and the sections that govern it.
+const SCENARIOS=[
+{t:"Police pull you over and want a breath test",body:[
+"Pull over, stop the engine and give your name and address. A preliminary test can be required at the roadside.",
+"Over 0.05 for a full licence is an offence, and 0.02 applies to novices and special licence holders. Refusing the test is its own offence.",
+"Ask for the reading and the time. You can ask for a blood sample if you doubt the machine, but only in the way the Act sets out.",
+],links:[8,9,6]},
+{t:"You are fined and cannot pay it by the due date",body:[
+"An unpaid infringement becomes enforceable and the fine is registered. From there the licence can be suspended.",
+"Ask the Fines Enforcement Registry for a payment arrangement before the suspension bites.",
+"A time to pay order keeps the licence alive. Breach it and the enforcement comes back.",
+],links:[24,25,134]},
+{t:"The hot water has failed and the agent is ignoring you",body:[
+"Hot water is an urgent repair. The landlord must act within the short period the Act sets.",
+"Give written notice of the fault, with a date and time, and keep a copy.",
+"If nothing happens, you can arrange the repair and recover the cost, up to the statutory cap, following the section.",
+],links:[32,31]},
+{t:"The landlord wants to keep the bond",body:[
+"Get the condition report out. It is the evidence, and your comments on it are what count.",
+"The bond is held by the Bond Administrator, not the landlord, so a claim is made on the form rather than by argument.",
+"Dispute it in writing before the release is signed, and photograph the place on the day you leave.",
+],links:[28,29,49]},
+{t:"You bought a dud car from a dealer",body:[
+"Goods sold in trade must be of acceptable quality: safe, durable and free of defects. A dealer sale is covered; a private sale is not.",
+"Ask the dealer in writing to repair, replace or refund, and say which remedy you want.",
+"If the failure is major, or repairs keep failing, the choice of refund or replacement is yours. Keep every docket and message.",
+],links:[59,82,81]},
+{t:"You are charged and the police oppose bail",body:[
+"Bail is decided on the questions in the Act, and the prosecutor must raise any ground of opposition.",
+"A surety can be offered: someone who promises the court you will appear and pays if you do not.",
+"Once bail is granted, the undertaking is the promise. Missing a date without reasonable cause is the offence.",
+],links:[101,115,112]},
+{t:"The neighbour's fence is falling down and they will not pay",body:[
+"Repair is shared in equal proportions once a notice is given. The neighbour cannot leave you with the lot.",
+"Give the notice the Act requires, then get a quote or two.",
+"If they still stall, the court can order the work and the contribution.",
+],links:[183,177]},
+{t:"Police have just removed your partner for the night",body:[
+"A police order runs for 72 hours and needs no court. It buys time.",
+"Use that time to apply for a family violence restraining order. Conduct, not just injury, is enough.",
+"Keep a dated diary and report every breach. Breach of an order is a criminal offence.",
+],links:[93,89,90]},
+{t:"Your wages have not been paid",body:[
+"Ask for the shortfall in writing, with the hours and the rate, and keep the roster.",
+"The inspectorate can issue a compliance notice requiring the employer to fix it.",
+"If the job ends over it, dismissal can be challenged as unfair within the time limit.",
+],links:[123,124]},
+{t:"A judgment has been entered against you for a debt",body:[
+"Enforcement starts with a means inquiry, where you show what you can afford.",
+"Ask for an instalment order. It fixes a payment plan and holds off seizure.",
+"Turn up. Defaulting on the order opens the door to taking your wages or your property.",
+],links:[127,130]},
+];
 const PANES=["start","directory","mistakes","scenarios","glossary","search","ask","acts","cases","comm","events","queries","tools","rules","watch","set"];
 
 function goPane(p){
@@ -614,8 +672,7 @@ function goPane(p){
   PANES.forEach(k=>{const el=document.getElementById("p-"+k);if(el)el.classList.toggle("on",k===p);});
   if(p==="directory")renderDirectory();
   if(p==="glossary")renderGloss();
-  if(p==="mistakes")renderMistakes();
-  window.scrollTo(0,0);
+  if(p==="mistakes")renderMistakes();if(p==="scenarios")renderScenarios();  window.scrollTo(0,0);
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>goPane(b.dataset.p));
 document.getElementById("totop").onclick=()=>window.scrollTo(0,0);
@@ -720,6 +777,19 @@ function renderArea(){
   document.getElementById("back").onclick=()=>{openA=null;renderAreas();};
   if(mode==="sbs")syncSplit(box);
   window.scrollTo(0,0);
+}
+
+function renderScenarios(){
+  const box=document.getElementById("scenarios");
+  box.innerHTML=SCENARIOS.map((s,k)=>
+    '<div class="entry"><h3>'+esc(s.t)+'</h3>'
+    +s.body.map(x=>'<p>'+esc(x)+'</p>').join("")
+    +'<span class="lbl">The sections</span>'
+    +'<div class="links">'+s.links.map(i=>{
+      const p=P[i];
+      return '<button class="go" data-k="'+k+'" data-i="'+i+'">'+esc(COMP[p.c][0])+' '+esc(p.s)+'</button>';
+    }).join("")+'</div></div>').join("");
+  box.querySelectorAll(".links .go").forEach(b=>b.onclick=()=>openRecord(Number(b.dataset.i)));
 }
 
 function renderMistakes(){

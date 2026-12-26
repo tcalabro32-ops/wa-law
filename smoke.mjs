@@ -140,7 +140,13 @@ check("mistakes filled", document.querySelectorAll("#mistakes .entry").length ==
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
 check("mistake link opens record", (() => { document.querySelector("#mistakes .go").click(); return document.querySelector("#areas .card, #areas .sbs") !== null; })());
-check("empty panes say so", /Nothing here yet/.test(document.getElementById("scenarios").innerHTML));
+check("no pane is still a placeholder", !/Nothing here yet/.test(
+  ["mistakes", "scenarios", "glossary", "directory"].map((k) => document.getElementById(k).innerHTML).join("")));
+check("scenarios filled", document.querySelectorAll("#scenarios .entry").length === 10);
+const SC = dom.window.eval("SCENARIOS");
+check("each scenario links records", SC.every((s) => s.links.length >= 2 && s.links.every((i) => P[i])));
+check("scenario every link has a label", document.querySelectorAll("#scenarios .links .go").length === SC.reduce((n, s) => n + s.links.length, 0));
+check("scenario link opens record", (() => { document.querySelector("#scenarios .links .go").click(); return document.querySelector("#areas .card, #areas .sbs") !== null; })());
 check("glossary filled", document.querySelectorAll("#glossary .term").length === 40);
 check("glossary sorted", [...document.querySelectorAll("#glossary .term b")].map((b) => b.textContent).join("|") === [...document.querySelectorAll("#glossary .term b")].map((b) => b.textContent).sort().join("|"));
 check("glossary cites where", /Act|s /.test(document.querySelector("#glossary .where").textContent));
