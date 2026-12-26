@@ -13,6 +13,7 @@ Status: done — every record has exactly those fields, and search and Ask read 
 D4 Add empty styled panes and routes for Common mistakes, Common scenarios, Glossary and Directory.
 Status: done — each pane, nav route and heading is in place.
 D5 Populate Glossary with 40 terms drawn from existing records, each verified.
+Status: done — 40 sorted, unique terms, each opening a VERIFIED record and showing its Act and section.
 D6 Populate Common mistakes with 15 entries.
 D7 Populate Common scenarios with 10 entries linking to records.
 D8a Move records out of index.html into public/data/<area>.json, one per area, plus public/data/index.json with counts. Fetch on open, cache in memory, error cleanly.

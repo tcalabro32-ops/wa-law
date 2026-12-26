@@ -237,6 +237,7 @@ check("gloss has 40 rows", GLOSS.length === 40);
 check("gloss rows point at real records", GLOSS.every((g) => P[g.i] && g.t && g.pl));
 check("gloss has no duplicate terms", new Set(GLOSS.map((g) => g.t)).size === GLOSS.length);
 check("gloss ver states are known", GLOSS.every((g) => g.ver === "VERIFIED" || g.ver === "ACT"));
+check("gloss rows keep the record's Act and section", [...document.querySelectorAll("#glossary .term")].every((el, i) => { const p = P[GLOSS[i].i]; const w = el.querySelector(".where").textContent; return w.includes(p.s) && w.includes(dom.window.eval("COMP")[p.c][0]); }));
 document.querySelector("#glossary .go").click();
 check("glossary link opens record", document.querySelector("#areas .card, #areas .sbs") !== null);
 
