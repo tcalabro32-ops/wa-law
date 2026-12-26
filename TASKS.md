@@ -7,6 +7,7 @@ Verify every section against legislation.wa.gov.au before writing it.
 D1 Replace the Start pane with the directory home page: purpose statement, tile grid ordered criminal first, search box, A to Z strip, links to Common mistakes, Common scenarios and Glossary. Tiles show record counts.
 Status: done — statement is four lines, tiles open with criminal, links reach the three panes.
 D2 Add the three-mode segmented control (OFFICIAL, SIMPLE, SIDE BY SIDE) and the side-by-side renderer with scroll sync and mobile stacking. Default SIDE BY SIDE on desktop, SIMPLE on mobile, remembered in localStorage.
+Status: done — syncSplit keeps the columns aligned, the split stacks under 760px, and the choice persists.
 D3 Extend the record shape to {a,c,s,h,q,pl,el,pen,wear,aka,src,ver} and migrate all existing records. Update renderer, search index and Ask context.
 D4 Add empty styled panes and routes for Common mistakes, Common scenarios, Glossary and Directory.
 D5 Populate Glossary with 40 terms drawn from existing records, each verified.

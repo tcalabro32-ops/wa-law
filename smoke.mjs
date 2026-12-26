@@ -56,6 +56,8 @@ check("official mode pressed", document.querySelector('#areas .seg button[data-m
 check("official shows quote, no plain", document.querySelector("#areas .quote") !== null && document.querySelector("#areas .plain") === null);
 check("official shows act title", document.querySelector("#areas .act") !== null);
 check("mode stored", dom.window.localStorage.getItem("waLawMode") === "official");
+check("split keeps the columns on one line", dom.window.eval("typeof syncSplit") === "function");
+check("split stacks under 760px", /@media \(max-width:760px\)\{[\s\S]*?\.sbs\{grid-template-columns:1fr\}/.test(html));
 
 // simple mode keeps the old card body
 document.querySelector('#areas .seg button[data-m="simple"]').click();
