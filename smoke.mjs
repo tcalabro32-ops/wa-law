@@ -154,6 +154,7 @@ check("every family record is written up", FA.every((p) => p.pl && p.el && p.el.
 const BA = P.filter((p) => p.a === "bail");
 check("bail set covers the Bail Act", BA.length >= 65, BA.length + "");
 check("every bail row carries official text and a penalty line", BA.every((p) => p.q && p.q.length > 30 && p.h && p.src && p.pen));
+check("every bail record is written up", BA.every((p) => p.pl && p.pl.length > 25 && p.el && p.el.length && p.pen && p.wear));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
