@@ -137,7 +137,16 @@ check("chip opens the record", document.getElementById("r-" + chips[0].dataset.i
 check("chip lands on start pane", document.getElementById("p-start").classList.contains("on"));
 check("directory has letters", document.querySelectorAll("#directory .dirletter").length > 5);
 check("empty panes say so", /Nothing here yet/.test(document.getElementById("mistakes").innerHTML));
-check("glossary empty too", /Nothing here yet/.test(document.getElementById("glossary").innerHTML));
+check("glossary filled", document.querySelectorAll("#glossary .term").length === 40);
+check("glossary sorted", [...document.querySelectorAll("#glossary .term b")].map((b) => b.textContent).join("|") === [...document.querySelectorAll("#glossary .term b")].map((b) => b.textContent).sort().join("|"));
+check("glossary cites where", /Act|s /.test(document.querySelector("#glossary .where").textContent));
+const GLOSS = dom.window.eval("GLOSS");
+check("gloss has 40 rows", GLOSS.length === 40);
+check("gloss rows point at real records", GLOSS.every((g) => P[g.i] && g.t && g.pl));
+check("gloss has no duplicate terms", new Set(GLOSS.map((g) => g.t)).size === GLOSS.length);
+check("gloss ver states are known", GLOSS.every((g) => g.ver === "VERIFIED" || g.ver === "ACT"));
+document.querySelector("#glossary .go").click();
+check("glossary link opens record", document.querySelector("#areas .card, #areas .sbs") !== null);
 
 check("no script errors", errors.length === 0, errors.join(" | "));
 
