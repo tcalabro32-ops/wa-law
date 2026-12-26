@@ -186,6 +186,11 @@ check("every government record is written up", GV.every((p) => p.pl && p.pl.leng
 check("the core access and review steps are present", [["foi", "s 10"], ["foi", "s 39"], ["foi", "s 67"], ["foi", "s 85"], ["pca", "s 14"], ["pca", "s 24"], ["sat", "s 18"]].every(([c, s]) => GV.some((p) => p.c === c && p.s === s)));
 check("the obstruction offence points to the general penalty", GV.some((p) => p.c === "pca" && p.s === "s 24" && /general penalty in s 31/.test(p.pen)));
 check("government records cite the register", GV.filter((p) => ["foi", "pca", "sat"].includes(p.c)).every((p) => /law_a\d+\.html/.test(p.src)));
+const HL = P.filter((p) => p.a === "health");
+check("health set covers consent, treatment and complaints", HL.filter((p) => p.c === "mha").length >= 80 && HL.filter((p) => p.c === "hdc").length >= 45, HL.length + "");
+check("every health record is written up", HL.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen));
+check("the core mental health rights are present", [["mha", "s 13"], ["mha", "s 17"], ["mha", "s 178"], ["mha", "s 248"], ["mha", "s 386"], ["hdc", "s 19"], ["hdc", "s 25"]].every(([c, s]) => HL.some((p) => p.c === c && p.s === s)));
+check("health records cite the register", HL.every((p) => /law_a\d+\.html/.test(p.src)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
