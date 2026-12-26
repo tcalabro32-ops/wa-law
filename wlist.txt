@@ -1,0 +1,125 @@
+﻿mces s 5 | Minimum conditions extend to and bind all employers and employees | -
+mces s 7 | Enforcement of minimum conditions | -
+mces s 9A | Maximum hours of work | -
+mces s 9B | Reasonable additional hours | -
+mces s 10 | Entitlement of employees to be paid minimum rate of pay | -
+mces s 11 | Minimum rate of pay for casual employees includes loading | -
+mces s 12 | Minimum weekly rate of pay for employees aged 21 or more | -
+mces s 13 | Minimum weekly rate of pay for employees aged under 2 | -
+mces s 17B | Employee not to be compelled to accept other than money for pay | -
+mces s 17BA | Employees and prospective employees not to be unreasonably compelled to spend or pay amount | -
+mces s 17C | Methods for paying employee | -
+mces s 17D | Authorised deductions from pay | -
+mces s 17E | Certain terms of no effect | -
+mces s 19 | Personal leave | -
+mces s 20 | Entitlement to paid personal leave | -
+mces s 20A | Taking paid personal leave | -
+mces s 21 | Entitlement to unpaid personal leave | -
+mces s 23 | Entitlement to paid annual leave | -
+mces s 24 | Taking paid annual leave | -
+mces s 25 | When employee must be paid for paid annual leave | -
+mces s 26 | Paying out paid annual leave when employment ends | -
+mces s 27 | Entitlement to paid bereavement leave | -
+mces s 30 | Employee entitled to be absent from work on public holiday | -
+mces s 31 | Employee entitled to be paid for public holiday | -
+mces s 32 | Substituted public holiday | -
+mces s 39A | Term used: unpaid family and domestic violence leave | -
+mces s 39B | Entitlement to unpaid family and domestic violence leave | -
+mces s 39C | Taking unpaid family and domestic violence leave | -
+mces s 39F | Employee may request flexible working arrangement | -
+mces s 39G | Formal requirements | -
+mces s 39H | Responding to flexible working arrangement request | -
+mces s 39I | Reasonable business grounds for refusing request | -
+mces s 39J | Employer must explain grounds for refusal | -
+mces s 39K | Employer and employee must attempt to resolve dispute by discussions at workplace level | -
+mces s 40 | Terms used | -
+mces s 41 | Employee to be informed | -
+mces s 43 | Paid leave for job interviews, entitlement to | -
+lsl s 5 | Cashing out of accrued long service leave | -
+lsl s 6 | Continuous employment | -
+lsl s 6A | Calculating length of continuous employment | -
+lsl s 7 | Ordinary pay: general | -
+lsl s 7A | Ordinary pay: shift premiums, overtime, penalty rates or allowances | -
+lsl s 7B | Ordinary pay: casual employeesΓÇÖ loading | -
+lsl s 8 | Long service leave | -
+lsl s 9 | Taking long service leave and payment on termination | -
+lsl s 10 | Taking leave in advance | -
+lsl s 26 | Keeping of employment records | -
+lsl s 26A | Access to employment records kept by employer | -
+lsl s 27 | Prohibition of employment during long service leave | -
+whs s 13 | Principles that apply to duties | -
+whs s 14 | Duties not transferable | -
+whs s 18 | What is reasonably practicable in ensuring health and safety | -
+whs s 19 | Primary duty of care | -
+whs s 20 | Duty of persons conducting businesses or undertakings involving management or control of workplaces | -
+whs s 21 | Duty of persons conducting businesses or undertakings involving management or control of fixtures, fittings or plant at workplaces | -
+whs s 22 | Duties of persons conducting businesses or undertakings that design plant, substances or structures | -
+whs s 27 | Duty of officers | -
+whs s 28 | Duties of workers | -
+whs s 29 | Duties of other persons at the workplace | $
+whs s 31 | Failure to comply with health and safety duty ΓÇö Category | $
+whs s 32 | Failure to comply with health and safety duty ΓÇö Category | -
+whs s 35 | What is a notifiable incident | -
+whs s 36 | What is a serious injury or illness | -
+whs s 37 | What is a dangerous incident | -
+whs s 38 | Duty to notify of notifiable incidents | $
+whs s 41 | Requirements for authorisation of workplaces | $
+whs s 44 | Requirements for prescribed qualifications or experience | $
+whs s 46 | Duty to consult with other duty holders | $
+whs s 47 | Duty to consult workers | $
+whs s 49 | When consultation is required | -
+whs s 52 | Negotiations for determination of work group | $
+whs s 53 | Notice to workers | $
+whs s 55 | Determination of work groups of multiple businesses | $
+whs s 57 | Notice to workers | $
+whs s 61 | Procedure for election of health and safety representatives | $
+whs s 68 | Powers and functions of health and safety representatives | -
+whs s 70 | General obligations of person conducting business or undertaking | $
+whs s 71 | Exceptions from obligations under section 70(1) | $
+whs s 72 | Obligation to train health and safety representatives | $
+whs s 74 | List of health and safety representatives | $
+whs s 75 | Health and safety committees | $
+whs s 79 | Duties of person conducting business or undertaking | $
+whs s 81 | Resolution of health and safety issues | -
+whs s 85 | Health and safety representative may direct that unsafe work cease | -
+whs s 86 | Worker to notify if ceases work | -
+whs s 87 | Alternative work | -
+whs s 88 | Continuity of engagement of worker | -
+whs s 90 | Provisional improvement notices | -
+whs s 95 | Issue of provisional improvement notice | -
+whs s 97 | Display of provisional improvement notice | $
+whs s 99 | Offence to contravene a provisional improvement notice | $
+whs s 104 | Prohibition on discriminatory conduct | $
+whs s 105 | What is discriminatory conduct | -
+whs s 106 | What is a prohibited reason | -
+whs s 107 | Prohibition of requesting, instructing, inducing, encouraging, authorising or assisting discriminatory conduct | $
+whs s 108 | Prohibition of coercion or inducement | $
+whs s 109 | Misrepresentation | $
+whs s 111 | Order for compensation or reinstatement | -
+whs s 152 | Functions of regulator | -
+whs s 155 | Powers of regulator to obtain information | $
+whs s 155B | Power of regulator to require independent report | $
+whs s 160 | Functions and powers of inspectors | -
+whs s 163 | Powers of entry | -
+whs s 165 | General powers on entry under section 163 | $
+whs s 167C | General powers when executing entry warrant | $
+whs s 171 | Power to require documents and answers to questions | $
+whs s 172 | Abrogation of privilege against self-incrimination | -
+whs s 175 | Power to seize things | -
+whs s 177 | Powers supporting seizure | $
+whs s 185 | Power to require name and address | $
+whs s 188 | Offence to hinder or obstruct inspector | $
+whs s 191 | Issue of improvement notices | -
+whs s 193 | Compliance with improvement notice | $
+whs s 196 | Contents of prohibition notice | -
+whs s 197 | Compliance with prohibition notice | $
+whs s 200 | Compliance with non-disturbance notice | $
+whs s 210 | Display of notice | $
+whs s 216 | Regulator may accept WHS undertakings | -
+whs s 217 | Notice of decision and reasons for decision | -
+whs s 219 | Compliance with WHS undertaking | $
+whs s 229 | Application for external review | -
+whs s 242 | Offence to fail to comply with order | $
+whs s 268 | Offence to give false or misleading information | $
+whs s 271 | Confidentiality of information | $
+whs s 272A | No insurance or other indemnities against fines | $

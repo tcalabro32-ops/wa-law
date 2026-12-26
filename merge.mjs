@@ -8,9 +8,9 @@ const end = html.indexOf("\n];", start);
 if (start < 0 || end < 0) throw new Error("RAW bounds");
 
 const lines = html.slice(start, end).split(/\r?\n/);
-const keep = lines.filter((l) => !/"c":"code"/.test(l) && !/"c":"crim"/.test(l) && !/"c":"rta"/.test(l) && !/"c":"roa"/.test(l) && !/"c":"bail"/.test(l) && !/"c":"rta1987"/.test(l) && !/"c":"acl"/.test(l));
+const keep = lines.filter((l) => !/"c":"code"/.test(l) && !/"c":"crim"/.test(l) && !/"c":"rta"/.test(l) && !/"c":"roa"/.test(l) && !/"c":"bail"/.test(l) && !/"c":"rta1987"/.test(l) && !/"c":"acl"/.test(l) && !/"c":"mces"/.test(l) && !/"c":"lsl"/.test(l) && !/"c":"whs"/.test(l) && !/"c":"cje"/.test(l) && !/"c":"fpi"/.test(l) && !/"c":"lim"/.test(l));
 
-const add = ["crim-out.txt", "extra-out.txt", "cpa-out.txt", "rta-out.txt", "roa-out.txt", "bail-out.txt", "tenancy-out.txt", "consumer-out.txt"]
+const add = ["crim-out.txt", "extra-out.txt", "cpa-out.txt", "rta-out.txt", "roa-out.txt", "bail-out.txt", "tenancy-out.txt", "consumer-out.txt", "workdebt-out.txt"]
   .flatMap((f) => readFileSync(f, "utf8").split(/\r?\n/).filter(Boolean));
 
 html = html.slice(0, start) + keep.join("\r\n") + "\r\n" + add.join("\r\n") + html.slice(end);

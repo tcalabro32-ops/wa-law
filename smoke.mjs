@@ -167,6 +167,14 @@ check("consumer rows carry official text", CO.every((p) => p.q && p.q.length > 2
 check("the Fair Trading Act application row survives", CO.some((p) => p.c === "fta" && p.s === "s 19"));
 check("every ACL offence section has a penalty line", CO.filter((p) => p.c === "acl" && /offence|contraven/i.test(p.q)).every((p) => p.pen && /penalty|fine|\$/i.test(p.pen)));
 check("every consumer record is written up", CO.every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
+const WK = P.filter((p) => p.a === "work");
+const DB = P.filter((p) => p.a === "debt");
+check("work set covers the employment Acts", WK.filter((p) => ["mces", "lsl", "whs", "ira"].includes(p.c)).length >= 120, WK.length + "");
+check("debt set covers the enforcement Acts", DB.filter((p) => ["cje", "fpi", "lim"].includes(p.c)).length >= 140, DB.length + "");
+check("work and debt rows carry official text", [...WK, ...DB].every((p) => p.q && p.h && p.s.startsWith("s ") && p.src));
+check("every work and debt record is written up", [...WK, ...DB].every((p) => p.pl && p.pl.length > 20 && p.el && p.el.length && p.pen && p.wear));
+check("the core work terms are present", [["mces", "s 20"], ["lsl", "s 8"], ["whs", "s 19"], ["whs", "s 31"]].every(([c, s]) => WK.some((p) => p.c === c && p.s === s)));
+check("the core debt steps are present", [["cje", "s 33"], ["cje", "s 59"], ["fpi", "s 21C"], ["lim", "s 14"]].every(([c, s]) => DB.some((p) => p.c === c && p.s === s)));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));
