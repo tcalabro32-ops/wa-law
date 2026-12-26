@@ -169,7 +169,7 @@ textarea{min-height:80px;resize:vertical}
 
 <div class="pane" id="p-mistakes">
 <h2>Common mistakes</h2>
-<p class="count">Each entry names the mistake, what it costs, and the fix. Fifteen of the ones that cost people most.</p>
+<p class="count">Fifteen mistakes that cost people most, what each one costs, and the fix. Every entry names the section that governs it.</p>
 <div id="mistakes"><p class="empty">Nothing here yet.</p></div>
 </div>
 
@@ -588,6 +588,25 @@ const GLOSS=[
 {"t":"unconscionable conduct","pl":"Dealing so harshly or one-sidedly that no reasonable party would accept it.","i":54,"ver":"VERIFIED"},
 {"t":"urgent repair","pl":"A repair the landlord must do within a set short time, such as a burst pipe.","i":32,"ver":"VERIFIED"},
 ];
+
+// Fifteen mistakes that cost people most, with the section that governs each.
+const MISTAKES=[
+{t:"Returning the condition report blank",cost:"The report is the main evidence at a bond dispute. Yours carries no comments, so the landlord's version stands.",fix:"Photograph everything on day one, write your comments on the report and return it within 7 days.",i:28},
+{t:"Paying more than four weeks' rent as a bond",cost:"Any excess is unlawful, and money held by the landlord instead of the Bond Administrator is much harder to get back.",fix:"Check the cap, pay the Bond Administrator, and keep the receipt and bond form. A pet bond is capped separately.",i:29},
+{t:"Moving out when the agent tells you to",cost:"Only a court order removes possession. A landlord who changes the locks without one commits an offence carrying $20,000.",fix:"Stay until the bailiff or the court order arrives, and keep a copy of the order.",i:45},
+{t:"Ignoring a notice of termination for breach",cost:"The notice gives 14 days to fix the breach and 7 days to vacate. Let it run and the tenancy ends.",fix:"Fix the breach inside the 14 days and confirm in writing to the agent that it is done.",i:38},
+{t:"Expecting consumer guarantees on a private car sale",cost:"The guarantees apply in trade or commerce and not at auction, so a private seller is outside them entirely.",fix:"Buy from a licensed dealer, or pay for an inspection and get the description in writing.",i:59},
+{t:"Accepting a repair when the fault keeps returning",cost:"Repeated failed repairs point to a major failure, and taking the repair can be read as choosing it.",fix:"Keep every repair docket, then ask for a refund or replacement once repairs fail more than once.",i:82},
+{t:"Waiting for police before applying for an order",cost:"Family violence includes a pattern of behaviour, not only an assault, so nothing is lost by applying on conduct alone.",fix:"Keep a dated diary of incidents and apply to the Magistrates Court yourself. Police can also apply for you.",i:89},
+{t:"Treating bail conditions as informal",cost:"Breaching the undertaking is the offence: up to $10,000 or 3 years, plus the cost of finding and arresting you.",fix:"Diarise every date and tell the court before the date if you cannot get there.",i:112},
+{t:"Letting a surety sign without the notice",cost:"The surety must receive the terms, the information and the declaration first. Signing blind is how people forfeit money they never understood.",fix:"Read the notice and the declaration before signing, and ask for the conditions in writing.",i:115},
+{t:"Doing nothing about a judgment debt",cost:"Default opens the door to an earnings appropriation or a seizure and sale order.",fix:"Apply for an instalment order before enforcement starts, and turn up to any means inquiry.",i:130},
+{t:"Serving a claim and not filing proof",cost:"Default judgment can be set aside if the affidavit of service is late or thin, wasting the whole filing fee.",fix:"File the affidavit of service within 3 days, naming the day, the place and the person served.",i:147},
+{t:"Sending an FOI request to the Information Commissioner",cost:"The Commissioner only reviews. A misdirected request stalls the 45 day clock before it starts.",fix:"Apply to the agency that holds the document, and ask for internal review if it is refused.",i:152},
+{t:"Assuming a quiet patient has capacity",cost:"Capacity needs five abilities, including weighing the options. Failing to object is not consent.",fix:"Ask for the section 19 explanation and have the answer recorded, or ask for an independent review.",i:163},
+{t:"Building the fence then billing the neighbour the lot",cost:"Liability is half. Only half is recoverable, however the approach was made.",fix:"Get agreement or an order first, then build and claim the half with the invoices.",i:177},
+{t:"Doing nothing because the neighbour cannot be found",cost:"No fence gets built, and an order made behind the neighbour does not by itself recover the half.",fix:"Show reasonable inquiries, such as a title search and letters, and apply to the court ex parte.",i:181},
+];
 const PANES=["start","directory","mistakes","scenarios","glossary","search","ask","acts","cases","comm","events","queries","tools","rules","watch","set"];
 
 function goPane(p){
@@ -595,6 +614,7 @@ function goPane(p){
   PANES.forEach(k=>{const el=document.getElementById("p-"+k);if(el)el.classList.toggle("on",k===p);});
   if(p==="directory")renderDirectory();
   if(p==="glossary")renderGloss();
+  if(p==="mistakes")renderMistakes();
   window.scrollTo(0,0);
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>goPane(b.dataset.p));
@@ -700,6 +720,19 @@ function renderArea(){
   document.getElementById("back").onclick=()=>{openA=null;renderAreas();};
   if(mode==="sbs")syncSplit(box);
   window.scrollTo(0,0);
+}
+
+function renderMistakes(){
+  const box=document.getElementById("mistakes");
+  box.innerHTML=MISTAKES.map((m,k)=>{
+    const p=P[m.i];
+    return '<div class="entry"><h3>'+esc(m.t)+'</h3>'
+      +'<span class="lbl">What it costs</span><p class="cost">'+esc(m.cost)+'</p>'
+      +'<span class="lbl">The fix</span><p class="fix">'+esc(m.fix)+'</p>'
+      +'<p class="where">'+esc(COMP[p.c][0])+' '+esc(p.s)+'</p>'
+      +'<button class="go" data-k="'+k+'">Open the section</button></div>';
+  }).join("");
+  box.querySelectorAll(".go").forEach(b=>b.onclick=()=>openRecord(MISTAKES[Number(b.dataset.k)].i));
 }
 
 function renderGloss(){
