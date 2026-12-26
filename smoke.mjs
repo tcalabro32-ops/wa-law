@@ -142,6 +142,10 @@ check("criminal rows all carry official text", CR.every((p) => p.q && p.h && /^s
 check("criminal rows all have a known Act", CR.every((p) => dom.window.eval("COMP")[p.c]));
 check("every criminal row is written up", CR.every((p) => p.pl && p.pl.length > 30 && p.el.length && p.pen));
 check("every criminal penalty reads as a penalty", CR.every((p) => /imprison|fine|\$|penalt|year|life|punish|see s|See s|no penalty|No penalty|right/i.test(p.pen)));
+const TR = P.filter((p) => p.a === "traffic");
+check("traffic set covers the Road Traffic Act", TR.filter((p) => p.c === "rta").length >= 45, TR.filter((p) => p.c === "rta").length + "");
+check("traffic rows carry official text", TR.every((p) => p.q && p.h && /^s |^Sch |^r /.test(p.s) && p.src));
+check("every Road Traffic Act record has a penalty line", TR.filter((p) => p.c === "rta").every((p) => p.pen && p.pen.length > 3));
 check("mistakes filled", document.querySelectorAll("#mistakes .entry").length === 15);
 const MK = dom.window.eval("MISTAKES");
 check("each mistake has cost and fix", MK.every((m) => m.t && m.cost && m.fix && P[m.i]));

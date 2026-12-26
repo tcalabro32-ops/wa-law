@@ -1,0 +1,10 @@
+import { readFileSync } from "node:fs";
+import { execSync } from "node:child_process";
+import { JSDOM } from "jsdom";
+const html = execSync("git show HEAD:public/index.html", { maxBuffer: 1 << 28 }).toString();
+const dom = new JSDOM(html, { runScripts: "dangerously", beforeParse(w) { w.scrollTo = () => {}; } });
+const P = dom.window.eval("P");
+const byC = {};
+for (const p of P) byC[p.c] = (byC[p.c] || 0) + 1;
+console.log("HEAD total", P.length, JSON.stringify(byC));
+for (const p of P) if (p.a === "housing") console.log("housing", p.c, p.s, "|", p.h);
