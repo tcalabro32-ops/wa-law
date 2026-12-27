@@ -1,0 +1,206 @@
+[
+  {
+    "s": "s 49",
+    "h": "Driving without a licence"
+  },
+  {
+    "s": "s 49AB",
+    "h": "What counts as aggravation"
+  },
+  {
+    "s": "s 50A",
+    "h": "Driver using foreign country’s driver’s licence etc. to carry it etc"
+  },
+  {
+    "s": "s 54",
+    "h": "Failing to stop after an injury crash"
+  },
+  {
+    "s": "s 55",
+    "h": "Driver in incident occasioning property damage to stop and give information"
+  },
+  {
+    "s": "s 56",
+    "h": "Reporting a crash to police"
+  },
+  {
+    "s": "s 59",
+    "h": "Dangerous driving causing death or grievous bodily harm"
+  },
+  {
+    "s": "s 59A",
+    "h": "Dangerous driving causing bodily harm"
+  },
+  {
+    "s": "s 59BA",
+    "h": "Careless driving causing death, grievous bodily harm or bodily harm"
+  },
+  {
+    "s": "s 60",
+    "h": "Reckless driving"
+  },
+  {
+    "s": "s 60B",
+    "h": "Penalties for reckless driving"
+  },
+  {
+    "s": "s 61",
+    "h": "Dangerous driving"
+  },
+  {
+    "s": "s 62",
+    "h": "Careless driving"
+  },
+  {
+    "s": "s 62A",
+    "h": "Causing excessive noise or smoke from vehicle’s tyres"
+  },
+  {
+    "s": "s 62B",
+    "h": "Providing driving instruction: blood alcohol content"
+  },
+  {
+    "s": "s 62C",
+    "h": "Providing driving instruction with prescribed illicit drug in oral fluid or blood"
+  },
+  {
+    "s": "s 63",
+    "h": "Driving under the influence"
+  },
+  {
+    "s": "s 64",
+    "h": "Driving at 0.08 or above"
+  },
+  {
+    "s": "s 64A",
+    "h": "Novice and special licence holders at 0.02"
+  },
+  {
+    "s": "s 64AA",
+    "h": "Driving at 0.05 or above"
+  },
+  {
+    "s": "s 64AAA",
+    "h": "Certain persons driving with any blood alcohol content"
+  },
+  {
+    "s": "s 64AB",
+    "h": "Driving impaired by drugs"
+  },
+  {
+    "s": "s 64AC",
+    "h": "Driving with prescribed illicit drug in oral fluid or blood"
+  },
+  {
+    "s": "s 64B",
+    "h": "Driving with blood alcohol content of or above 0.05 with prescribed illicit drug in oral fluid or blood"
+  },
+  {
+    "s": "s 64C",
+    "h": "Certain persons driving with any blood alcohol content with prescribed illicit drug in oral fluid or blood"
+  },
+  {
+    "s": "s 67",
+    "h": "Failure to comply with s. 66 requirement to provide sample, allow sample to be taken or to accompany police officer"
+  },
+  {
+    "s": "s 67A",
+    "h": "Failure to comply with other requirements of police officer"
+  },
+  {
+    "s": "s 67AA",
+    "h": "Failure to comply with s. 66A or 66B requirement to do driver assessment, provide blood sample or accompany police officer"
+  },
+  {
+    "s": "s 67AB",
+    "h": "Failure to comply with s. 66D or 66E requirement to provide oral fluid, blood sample or accompany police officer"
+  },
+  {
+    "s": "s 67AC",
+    "h": "Failure to comply with drug test requirement for certain persons with any blood alcohol content"
+  },
+  {
+    "s": "s 67AD",
+    "h": "Failure to comply with drug test requirement for persons with blood alcohol content of or above 0.05"
+  },
+  {
+    "s": "s 68A",
+    "h": "Failure to comply with s. 66, 66C, 66D or 66E requirement: instructors"
+  },
+  {
+    "s": "s 71B",
+    "h": "Police powers for preventing use of vehicle by alleged offender"
+  },
+  {
+    "s": "s 79",
+    "h": "Impounding offence (driving), police powers to impound vehicle used in"
+  },
+  {
+    "s": "s 79A",
+    "h": "Impounding offence (driver’s licence), police powers to impound vehicle used in"
+  },
+  {
+    "s": "s 79BB",
+    "h": "Consequences of surrender notice"
+  },
+  {
+    "s": "s 79BC",
+    "h": "Acquittal etc. of pending charge of impounding offence (driving), effect of"
+  },
+  {
+    "s": "s 79BCB",
+    "h": "Consequences of surrender substitute vehicle notice"
+  },
+  {
+    "s": "s 79BCE",
+    "h": "Consequences of surrender alternative vehicle notice"
+  },
+  {
+    "s": "s 80A",
+    "h": "Confiscation of vehicles used in certain impounding offences (driving)"
+  },
+  {
+    "s": "s 80B",
+    "h": "Impounding offence (driver’s licence) by previous offender, court may impound vehicle of"
+  },
+  {
+    "s": "s 80C",
+    "h": "Impounding offence (driver’s licence) by previous offender, court may confiscate vehicle of"
+  },
+  {
+    "s": "s 80CA",
+    "h": "Road rage offence, court may impound offender’s vehicle for"
+  },
+  {
+    "s": "s 80CB",
+    "h": "Road rage offence, court may confiscate offender’s vehicle for"
+  },
+  {
+    "s": "s 80Q",
+    "h": "Consequences of surrender notice"
+  },
+  {
+    "s": "s 81F",
+    "h": "Offences"
+  },
+  {
+    "s": "s 81G",
+    "h": "Offence to drive motor vehicle with radar detector fitted to, within or on vehicle"
+  },
+  {
+    "s": "s 90",
+    "h": "Unlawfully interfering with parts of motor vehicles"
+  },
+  {
+    "s": "s 105",
+    "h": "Towing charges"
+  },
+  {
+    "s": "s 105A",
+    "h": "Storage charges"
+  },
+  {
+    "s": "s 106A",
+    "h": "Disqualification cannot be discounted"
+  }
+]

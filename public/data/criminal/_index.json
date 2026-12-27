@@ -240,6 +240,14 @@
     "h": "False statements in connection with an election"
   },
   {
+    "s": "s 109",
+    "h": "View by jury"
+  },
+  {
+    "s": "s 111",
+    "h": "Jury not to separate or communicate with others"
+  },
+  {
     "s": "s 121",
     "h": "Judicial corruption"
   },
@@ -660,6 +668,10 @@
     "h": "Criminal defamation"
   },
   {
+    "s": "Sch 3 cl 4(8)",
+    "h": "Proof by written statement"
+  },
+  {
     "s": "s 378",
     "h": "Penalty for stealing"
   },
@@ -912,6 +924,42 @@
     "h": "Fraudulent dealing by judgment debtor"
   },
   {
+    "s": "s 529",
+    "h": "Agent corruptly receiving or soliciting reward etc"
+  },
+  {
+    "s": "s 530",
+    "h": "Corruptly giving or offering agent reward etc"
+  },
+  {
+    "s": "s 531",
+    "h": "Gift to agent’s parent etc"
+  },
+  {
+    "s": "s 532",
+    "h": "Giving agent, or agent using, false receipt etc"
+  },
+  {
+    "s": "s 533",
+    "h": "Secret commission given by third party to person advising another to contract with third party etc"
+  },
+  {
+    "s": "s 534",
+    "h": "Secret commission for advice to another"
+  },
+  {
+    "s": "s 535",
+    "h": "Secret commission to trustee for substituted appointment"
+  },
+  {
+    "s": "s 536",
+    "h": "Aiding etc"
+  },
+  {
+    "s": "s 537",
+    "h": "Liability of director etc"
+  },
+  {
     "s": "s 547",
     "h": "Joint stock company officer concealing information etc. as to reduction of capital"
   },
@@ -986,53 +1034,5 @@
   {
     "s": "s 563B",
     "h": "Dealing with property used in connection with an offence"
-  },
-  {
-    "s": "s 529",
-    "h": "Agent corruptly receiving or soliciting reward etc"
-  },
-  {
-    "s": "s 530",
-    "h": "Corruptly giving or offering agent reward etc"
-  },
-  {
-    "s": "s 531",
-    "h": "Gift to agent’s parent etc"
-  },
-  {
-    "s": "s 532",
-    "h": "Giving agent, or agent using, false receipt etc"
-  },
-  {
-    "s": "s 533",
-    "h": "Secret commission given by third party to person advising another to contract with third party etc"
-  },
-  {
-    "s": "s 534",
-    "h": "Secret commission for advice to another"
-  },
-  {
-    "s": "s 535",
-    "h": "Secret commission to trustee for substituted appointment"
-  },
-  {
-    "s": "s 536",
-    "h": "Aiding etc"
-  },
-  {
-    "s": "s 537",
-    "h": "Liability of director etc"
-  },
-  {
-    "s": "s 109",
-    "h": "View by jury"
-  },
-  {
-    "s": "s 111",
-    "h": "Jury not to separate or communicate with others"
-  },
-  {
-    "s": "Sch 3 cl 4(8)",
-    "h": "Proof by written statement"
   }
 ]

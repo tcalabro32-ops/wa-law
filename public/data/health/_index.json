@@ -1,7 +1,19 @@
 [
   {
+    "s": "s 4",
+    "h": "Guiding principles for the provision of health services"
+  },
+  {
+    "s": "s 5",
+    "h": "Crown bound"
+  },
+  {
     "s": "s 10",
     "h": "Objects"
+  },
+  {
+    "s": "s 10",
+    "h": "Director’s functions"
   },
   {
     "s": "s 12",
@@ -28,6 +40,10 @@
     "h": "People who can give informed consent"
   },
   {
+    "s": "s 17A",
+    "h": "Identity cards"
+  },
+  {
     "s": "s 18",
     "h": "Determining capacity to make treatment decision"
   },
@@ -36,44 +52,236 @@
     "h": "Explanation of proposed treatment must be given"
   },
   {
+    "s": "s 19",
+    "h": "Who may complain"
+  },
+  {
     "s": "s 20",
     "h": "Sufficient time for consideration"
+  },
+  {
+    "s": "s 20",
+    "h": "Representatives of users"
   },
   {
     "s": "s 21",
     "h": "Involuntary patient"
   },
   {
+    "s": "s 21",
+    "h": "Representative not to be paid"
+  },
+  {
     "s": "s 22",
     "h": "Inpatient treatment order"
+  },
+  {
+    "s": "s 22",
+    "h": "Provider may complain for user"
   },
   {
     "s": "s 23",
     "h": "Community treatment order"
   },
   {
+    "s": "s 23",
+    "h": "Complaints to public providers, referral under administrative instructions"
+  },
+  {
+    "s": "s 24",
+    "h": "Time limit for complaints"
+  },
+  {
     "s": "s 25",
     "h": "Criteria for involuntary treatment order"
+  },
+  {
+    "s": "s 25",
+    "h": "What complaints can be about"
   },
   {
     "s": "s 26",
     "h": "Referral for examination at authorised hospital or other place"
   },
   {
+    "s": "s 26",
+    "h": "Complaints that must be rejected"
+  },
+  {
     "s": "s 27",
     "h": "Person to be taken to authorised hospital or other place as soon as practicable"
+  },
+  {
+    "s": "s 27",
+    "h": "How to complain"
   },
   {
     "s": "s 28",
     "h": "Detention to enable person to be taken to authorised hospital or other place"
   },
   {
+    "s": "s 30",
+    "h": "User or carer must try to resolve matter"
+  },
+  {
+    "s": "s 32",
+    "h": "Referral to other bodies"
+  },
+  {
+    "s": "s 34",
+    "h": "Preliminary assessment by Director"
+  },
+  {
+    "s": "s 35",
+    "h": "Notice to provider and others"
+  },
+  {
+    "s": "s 36",
+    "h": "Assignment of conciliator"
+  },
+  {
+    "s": "s 36B",
+    "h": "Resolving complaints by negotiation"
+  },
+  {
+    "s": "s 37",
+    "h": "Notice of referral for conciliation"
+  },
+  {
+    "s": "s 38",
+    "h": "Role of conciliator"
+  },
+  {
     "s": "s 39",
     "h": "No referral without assessment"
   },
   {
+    "s": "s 40",
+    "h": "Reports by conciliator"
+  },
+  {
+    "s": "s 41",
+    "h": "Parties may resolve complaint"
+  },
+  {
     "s": "s 42",
     "h": "Providing information contained in referral to person referred"
+  },
+  {
+    "s": "s 44",
+    "h": "Notice of investigation by Director"
+  },
+  {
+    "s": "s 44A",
+    "h": "Director may conduct Director-initiated investigation"
+  },
+  {
+    "s": "s 45",
+    "h": "Further power to investigate"
+  },
+  {
+    "s": "s 48",
+    "h": "Purpose of investigation, and procedure"
+  },
+  {
+    "s": "s 50",
+    "h": "Remedial action where complaint justified"
+  },
+  {
+    "s": "s 51",
+    "h": "Provider must report on remedial action"
+  },
+  {
+    "s": "s 52B",
+    "h": "Director may make interim prohibition order"
+  },
+  {
+    "s": "s 52C",
+    "h": "Notice of interim prohibition order"
+  },
+  {
+    "s": "s 52G",
+    "h": "Offence for failure to comply with interim prohibition order"
+  },
+  {
+    "s": "s 52H",
+    "h": "Director may make prohibition order"
+  },
+  {
+    "s": "s 52I",
+    "h": "Show cause process for prohibition orders"
+  },
+  {
+    "s": "s 52J",
+    "h": "Notice of prohibition order"
+  },
+  {
+    "s": "s 52N",
+    "h": "Offence for failure to comply with prohibition order"
+  },
+  {
+    "s": "s 52P",
+    "h": "Review of decisions to make interim prohibition orders and prohibition orders"
+  },
+  {
+    "s": "s 52Q",
+    "h": "Offence for failure to comply with interstate order"
+  },
+  {
+    "s": "s 52R",
+    "h": "Public health warning statements"
+  },
+  {
+    "s": "s 59",
+    "h": "Restriction on powers"
+  },
+  {
+    "s": "s 60",
+    "h": "Power to summons and related powers"
+  },
+  {
+    "s": "s 61",
+    "h": "False statements"
+  },
+  {
+    "s": "s 62",
+    "h": "Failure to comply with notice or direction given under s. 6 0"
+  },
+  {
+    "s": "s 65",
+    "h": "Execution of warrant"
+  },
+  {
+    "s": "s 66",
+    "h": "Offences relating to warrants"
+  },
+  {
+    "s": "s 67",
+    "h": "Information etc. that may be withheld"
+  },
+  {
+    "s": "s 68",
+    "h": "Register of complaints"
+  },
+  {
+    "s": "s 71",
+    "h": "Confidentiality"
+  },
+  {
+    "s": "s 72",
+    "h": "False statements"
+  },
+  {
+    "s": "s 73",
+    "h": "Person not to be threatened etc. because of complaining to Director"
+  },
+  {
+    "s": "s 75",
+    "h": "Prescribed provider must give certain information"
+  },
+  {
+    "s": "s 76",
+    "h": "Prosecutions"
   },
   {
     "s": "s 170",
@@ -366,213 +574,5 @@
   {
     "s": "s 580",
     "h": "Obstructing or hindering person performing functions"
-  },
-  {
-    "s": "s 4",
-    "h": "Guiding principles for the provision of health services"
-  },
-  {
-    "s": "s 5",
-    "h": "Crown bound"
-  },
-  {
-    "s": "s 10",
-    "h": "Director’s functions"
-  },
-  {
-    "s": "s 17A",
-    "h": "Identity cards"
-  },
-  {
-    "s": "s 19",
-    "h": "Who may complain"
-  },
-  {
-    "s": "s 20",
-    "h": "Representatives of users"
-  },
-  {
-    "s": "s 21",
-    "h": "Representative not to be paid"
-  },
-  {
-    "s": "s 22",
-    "h": "Provider may complain for user"
-  },
-  {
-    "s": "s 23",
-    "h": "Complaints to public providers, referral under administrative instructions"
-  },
-  {
-    "s": "s 24",
-    "h": "Time limit for complaints"
-  },
-  {
-    "s": "s 25",
-    "h": "What complaints can be about"
-  },
-  {
-    "s": "s 26",
-    "h": "Complaints that must be rejected"
-  },
-  {
-    "s": "s 27",
-    "h": "How to complain"
-  },
-  {
-    "s": "s 30",
-    "h": "User or carer must try to resolve matter"
-  },
-  {
-    "s": "s 32",
-    "h": "Referral to other bodies"
-  },
-  {
-    "s": "s 34",
-    "h": "Preliminary assessment by Director"
-  },
-  {
-    "s": "s 35",
-    "h": "Notice to provider and others"
-  },
-  {
-    "s": "s 36",
-    "h": "Assignment of conciliator"
-  },
-  {
-    "s": "s 36B",
-    "h": "Resolving complaints by negotiation"
-  },
-  {
-    "s": "s 37",
-    "h": "Notice of referral for conciliation"
-  },
-  {
-    "s": "s 38",
-    "h": "Role of conciliator"
-  },
-  {
-    "s": "s 40",
-    "h": "Reports by conciliator"
-  },
-  {
-    "s": "s 41",
-    "h": "Parties may resolve complaint"
-  },
-  {
-    "s": "s 44",
-    "h": "Notice of investigation by Director"
-  },
-  {
-    "s": "s 44A",
-    "h": "Director may conduct Director-initiated investigation"
-  },
-  {
-    "s": "s 45",
-    "h": "Further power to investigate"
-  },
-  {
-    "s": "s 48",
-    "h": "Purpose of investigation, and procedure"
-  },
-  {
-    "s": "s 50",
-    "h": "Remedial action where complaint justified"
-  },
-  {
-    "s": "s 51",
-    "h": "Provider must report on remedial action"
-  },
-  {
-    "s": "s 52B",
-    "h": "Director may make interim prohibition order"
-  },
-  {
-    "s": "s 52C",
-    "h": "Notice of interim prohibition order"
-  },
-  {
-    "s": "s 52G",
-    "h": "Offence for failure to comply with interim prohibition order"
-  },
-  {
-    "s": "s 52H",
-    "h": "Director may make prohibition order"
-  },
-  {
-    "s": "s 52I",
-    "h": "Show cause process for prohibition orders"
-  },
-  {
-    "s": "s 52J",
-    "h": "Notice of prohibition order"
-  },
-  {
-    "s": "s 52N",
-    "h": "Offence for failure to comply with prohibition order"
-  },
-  {
-    "s": "s 52P",
-    "h": "Review of decisions to make interim prohibition orders and prohibition orders"
-  },
-  {
-    "s": "s 52Q",
-    "h": "Offence for failure to comply with interstate order"
-  },
-  {
-    "s": "s 52R",
-    "h": "Public health warning statements"
-  },
-  {
-    "s": "s 59",
-    "h": "Restriction on powers"
-  },
-  {
-    "s": "s 60",
-    "h": "Power to summons and related powers"
-  },
-  {
-    "s": "s 61",
-    "h": "False statements"
-  },
-  {
-    "s": "s 62",
-    "h": "Failure to comply with notice or direction given under s. 6 0"
-  },
-  {
-    "s": "s 65",
-    "h": "Execution of warrant"
-  },
-  {
-    "s": "s 66",
-    "h": "Offences relating to warrants"
-  },
-  {
-    "s": "s 67",
-    "h": "Information etc. that may be withheld"
-  },
-  {
-    "s": "s 68",
-    "h": "Register of complaints"
-  },
-  {
-    "s": "s 71",
-    "h": "Confidentiality"
-  },
-  {
-    "s": "s 72",
-    "h": "False statements"
-  },
-  {
-    "s": "s 73",
-    "h": "Person not to be threatened etc. because of complaining to Director"
-  },
-  {
-    "s": "s 75",
-    "h": "Prescribed provider must give certain information"
-  },
-  {
-    "s": "s 76",
-    "h": "Prosecutions"
   }
 ]

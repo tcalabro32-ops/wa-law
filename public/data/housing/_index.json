@@ -1,39 +1,15 @@
 [
   {
-    "s": "s 11AA",
-    "h": "The court and the Authority can see your bond file"
-  },
-  {
-    "s": "s 18A",
-    "h": "Seven days to fight a bond claim"
-  },
-  {
-    "s": "s 27C",
-    "h": "The condition report and your replies"
-  },
-  {
-    "s": "s 71F",
-    "h": "Getting eligibility for public housing reviewed"
-  },
-  {
-    "s": "s 71G",
-    "h": "No eviction before the review, then 60 days"
-  },
-  {
-    "s": "s 71I",
-    "h": "Being moved to other social housing"
-  },
-  {
-    "s": "s 59D",
-    "h": "Compensation bonds when a landlord will not pay up"
-  },
-  {
     "s": "s 4",
     "h": "Objects"
   },
   {
     "s": "s 5",
     "h": "Terms used"
+  },
+  {
+    "s": "s 11AA",
+    "h": "The court and the Authority can see your bond file"
   },
   {
     "s": "s 11A",
@@ -52,6 +28,10 @@
     "h": "Applications"
   },
   {
+    "s": "s 18A",
+    "h": "Seven days to fight a bond claim"
+  },
+  {
     "s": "s 22",
     "h": "Powers in relation to development and management of land"
   },
@@ -62,6 +42,10 @@
   {
     "s": "s 26",
     "h": "Power to sell"
+  },
+  {
+    "s": "s 27C",
+    "h": "The condition report and your replies"
   },
   {
     "s": "s 28",
@@ -94,6 +78,10 @@
   {
     "s": "s 38",
     "h": "Loans to persons generally to improve houses"
+  },
+  {
+    "s": "s 59D",
+    "h": "Compensation bonds when a landlord will not pay up"
   },
   {
     "s": "s 60",
@@ -134,6 +122,18 @@
   {
     "s": "s 70",
     "h": "Regulations generally"
+  },
+  {
+    "s": "s 71F",
+    "h": "Getting eligibility for public housing reviewed"
+  },
+  {
+    "s": "s 71G",
+    "h": "No eviction before the review, then 60 days"
+  },
+  {
+    "s": "s 71I",
+    "h": "Being moved to other social housing"
   },
   {
     "s": "s 73",

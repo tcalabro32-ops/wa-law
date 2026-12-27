@@ -4,8 +4,36 @@
     "h": "Minimum conditions extend to and bind all employers and employees"
   },
   {
+    "s": "s 5",
+    "h": "Cashing out of accrued long service leave"
+  },
+  {
+    "s": "s 6",
+    "h": "Continuous employment"
+  },
+  {
+    "s": "s 6A",
+    "h": "Calculating length of continuous employment"
+  },
+  {
     "s": "s 7",
     "h": "Enforcement of minimum conditions"
+  },
+  {
+    "s": "s 7",
+    "h": "Ordinary pay: general"
+  },
+  {
+    "s": "s 7A",
+    "h": "Ordinary pay: shift premiums, overtime, penalty rates or allowances"
+  },
+  {
+    "s": "s 7B",
+    "h": "Ordinary pay: casual employees’ loading"
+  },
+  {
+    "s": "s 8",
+    "h": "Long service leave"
   },
   {
     "s": "s 9A",
@@ -16,8 +44,16 @@
     "h": "Reasonable additional hours"
   },
   {
+    "s": "s 9",
+    "h": "Taking long service leave and payment on termination"
+  },
+  {
     "s": "s 10",
     "h": "Entitlement of employees to be paid minimum rate of pay"
+  },
+  {
+    "s": "s 10",
+    "h": "Taking leave in advance"
   },
   {
     "s": "s 11",
@@ -30,6 +66,14 @@
   {
     "s": "s 13",
     "h": "Minimum weekly rate of pay for employees aged under 21"
+  },
+  {
+    "s": "s 13",
+    "h": "Principles that apply to duties"
+  },
+  {
+    "s": "s 14",
+    "h": "Duties not transferable"
   },
   {
     "s": "s 17B",
@@ -52,8 +96,16 @@
     "h": "Certain terms of no effect"
   },
   {
+    "s": "s 18",
+    "h": "What is reasonably practicable in ensuring health and safety"
+  },
+  {
     "s": "s 19",
     "h": "Personal leave"
+  },
+  {
+    "s": "s 19",
+    "h": "Primary duty of care"
   },
   {
     "s": "s 20",
@@ -64,8 +116,20 @@
     "h": "Taking paid personal leave"
   },
   {
+    "s": "s 20",
+    "h": "Duty of persons conducting businesses or undertakings involving management or control of workplaces"
+  },
+  {
     "s": "s 21",
     "h": "Entitlement to unpaid personal leave"
+  },
+  {
+    "s": "s 21",
+    "h": "Duty of persons conducting businesses or undertakings involving management or control of fixtures, fittings or plant at workplaces"
+  },
+  {
+    "s": "s 22",
+    "h": "Duties of persons conducting businesses or undertakings that design plant, substances or structures"
   },
   {
     "s": "s 23",
@@ -84,8 +148,32 @@
     "h": "Paying out paid annual leave when employment ends"
   },
   {
+    "s": "s 26",
+    "h": "Keeping of employment records"
+  },
+  {
+    "s": "s 26A",
+    "h": "Access to employment records kept by employer"
+  },
+  {
     "s": "s 27",
     "h": "Entitlement to paid bereavement leave"
+  },
+  {
+    "s": "s 27",
+    "h": "Prohibition of employment during long service leave"
+  },
+  {
+    "s": "s 27",
+    "h": "Duty of officers"
+  },
+  {
+    "s": "s 28",
+    "h": "Duties of workers"
+  },
+  {
+    "s": "s 29",
+    "h": "Duties of other persons at the workplace"
   },
   {
     "s": "s 30",
@@ -96,8 +184,32 @@
     "h": "Employee entitled to be paid for public holiday"
   },
   {
+    "s": "s 31",
+    "h": "Failure to comply with health and safety duty — Category 1"
+  },
+  {
     "s": "s 32",
     "h": "Substituted public holiday"
+  },
+  {
+    "s": "s 32",
+    "h": "Failure to comply with health and safety duty — Category 2"
+  },
+  {
+    "s": "s 35",
+    "h": "What is a notifiable incident"
+  },
+  {
+    "s": "s 36",
+    "h": "What is a serious injury or illness"
+  },
+  {
+    "s": "s 37",
+    "h": "What is a dangerous incident"
+  },
+  {
+    "s": "s 38",
+    "h": "Duty to notify of notifiable incidents"
   },
   {
     "s": "s 39A",
@@ -136,6 +248,10 @@
     "h": "Employer and employee must attempt to resolve dispute by discussions at workplace level"
   },
   {
+    "s": "s 39",
+    "h": "Duty to preserve incident sites"
+  },
+  {
     "s": "s 40",
     "h": "Terms used"
   },
@@ -144,132 +260,16 @@
     "h": "Employee to be informed"
   },
   {
-    "s": "s 43",
-    "h": "Paid leave for job interviews, entitlement to"
-  },
-  {
-    "s": "s 5",
-    "h": "Cashing out of accrued long service leave"
-  },
-  {
-    "s": "s 6",
-    "h": "Continuous employment"
-  },
-  {
-    "s": "s 6A",
-    "h": "Calculating length of continuous employment"
-  },
-  {
-    "s": "s 7",
-    "h": "Ordinary pay: general"
-  },
-  {
-    "s": "s 7A",
-    "h": "Ordinary pay: shift premiums, overtime, penalty rates or allowances"
-  },
-  {
-    "s": "s 7B",
-    "h": "Ordinary pay: casual employees’ loading"
-  },
-  {
-    "s": "s 8",
-    "h": "Long service leave"
-  },
-  {
-    "s": "s 9",
-    "h": "Taking long service leave and payment on termination"
-  },
-  {
-    "s": "s 10",
-    "h": "Taking leave in advance"
-  },
-  {
-    "s": "s 26",
-    "h": "Keeping of employment records"
-  },
-  {
-    "s": "s 26A",
-    "h": "Access to employment records kept by employer"
-  },
-  {
-    "s": "s 27",
-    "h": "Prohibition of employment during long service leave"
-  },
-  {
-    "s": "s 13",
-    "h": "Principles that apply to duties"
-  },
-  {
-    "s": "s 14",
-    "h": "Duties not transferable"
-  },
-  {
-    "s": "s 18",
-    "h": "What is reasonably practicable in ensuring health and safety"
-  },
-  {
-    "s": "s 19",
-    "h": "Primary duty of care"
-  },
-  {
-    "s": "s 20",
-    "h": "Duty of persons conducting businesses or undertakings involving management or control of workplaces"
-  },
-  {
-    "s": "s 21",
-    "h": "Duty of persons conducting businesses or undertakings involving management or control of fixtures, fittings or plant at workplaces"
-  },
-  {
-    "s": "s 22",
-    "h": "Duties of persons conducting businesses or undertakings that design plant, substances or structures"
-  },
-  {
-    "s": "s 27",
-    "h": "Duty of officers"
-  },
-  {
-    "s": "s 28",
-    "h": "Duties of workers"
-  },
-  {
-    "s": "s 29",
-    "h": "Duties of other persons at the workplace"
-  },
-  {
-    "s": "s 31",
-    "h": "Failure to comply with health and safety duty — Category 1"
-  },
-  {
-    "s": "s 32",
-    "h": "Failure to comply with health and safety duty — Category 2"
-  },
-  {
-    "s": "s 35",
-    "h": "What is a notifiable incident"
-  },
-  {
-    "s": "s 36",
-    "h": "What is a serious injury or illness"
-  },
-  {
-    "s": "s 37",
-    "h": "What is a dangerous incident"
-  },
-  {
-    "s": "s 38",
-    "h": "Duty to notify of notifiable incidents"
-  },
-  {
-    "s": "s 39",
-    "h": "Duty to preserve incident sites"
-  },
-  {
     "s": "s 41",
     "h": "Requirements for authorisation of workplaces"
   },
   {
     "s": "s 42",
     "h": "Requirements for authorisation of plant or substance"
+  },
+  {
+    "s": "s 43",
+    "h": "Paid leave for job interviews, entitlement to"
   },
   {
     "s": "s 43",

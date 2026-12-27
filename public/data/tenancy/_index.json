@@ -156,10 +156,6 @@
     "h": "Application by lessor for termination and order for possession"
   },
   {
-    "s": "s 71(4)",
-    "h": "Who has to prove it was not retaliation"
-  },
-  {
     "s": "s 71AB",
     "h": "Notice of termination of tenant’s interest on ground that tenant subject to family violence"
   },
@@ -238,5 +234,9 @@
   {
     "s": "s 101",
     "h": "Application of Pt. 5A in relation to existing residential tenancy agreements"
+  },
+  {
+    "s": "s 71(4)",
+    "h": "Who has to prove it was not retaliation"
   }
 ]

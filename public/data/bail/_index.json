@@ -48,12 +48,80 @@
     "h": "Accused’s rights following grant of bail"
   },
   {
+    "s": "Sch 1 Pt C cl 1A",
+    "h": "Terms used"
+  },
+  {
+    "s": "Sch 1 Pt C cl 1",
+    "h": "Bail before conviction at discretion of court or judicial officer except for child"
+  },
+  {
+    "s": "Sch 1 Pt D cl 1",
+    "h": "Conditions as to forfeiture, sureties, security etc"
+  },
+  {
+    "s": "Sch 1 Pt E cl 1",
+    "h": "Electronic monitoring condition"
+  },
+  {
     "s": "s 12",
     "h": "Rights in s. 7A(2) and 11, limitations on"
   },
   {
+    "s": "Sch 1 Pt C cl 2",
+    "h": "Child to have qualified right to bail"
+  },
+  {
+    "s": "Sch 1 Pt D cl 2",
+    "h": "Other conditions"
+  },
+  {
     "s": "s 13",
     "h": "Jurisdiction to grant bail and exercise of jurisdiction"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3",
+    "h": "Matters relevant to cl. 1(a)"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3AA",
+    "h": "Additional relevant matters in cases of sexual offences against child victims"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3AB",
+    "h": "Concerns of child victims"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3A",
+    "h": "Bail for accused charged with serious offence committed while on bail or early release for another serious offence"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3B",
+    "h": "Exceptional reasons under cl. 3A(1), determining"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3C",
+    "h": "Bail in murder cases"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3D",
+    "h": "Bail in cases under High Risk Serious Offenders Act 2020 section 80(1)"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3E",
+    "h": "Bail in cases of person linked to terrorism"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3F",
+    "h": "Bail in cases of family violence offence (category B) involving serial family violence offender"
+  },
+  {
+    "s": "Sch 1 Pt C cl 3G",
+    "h": "Bail in cases of family violence offence (category A) involving accused bound by family violence restraining order"
+  },
+  {
+    "s": "Sch 1 Pt D cl 3",
+    "h": "Home detention condition"
   },
   {
     "s": "s 14",
@@ -62,6 +130,10 @@
   {
     "s": "s 15",
     "h": "Accused charged with murder, jurisdiction as to bail for"
+  },
+  {
+    "s": "Sch 1 Pt C cl 5",
+    "h": "Exception to cl. 4A for bail in appeal under Criminal Appeals Act"
   },
   {
     "s": "s 16",
@@ -76,12 +148,28 @@
     "h": "Person linked to terrorism"
   },
   {
+    "s": "Sch 1 Pt C cl 6",
+    "h": "Bail of people on community or similar orders"
+  },
+  {
     "s": "s 17",
     "h": "Conditions on bail which may be imposed"
   },
   {
     "s": "s 17AA",
     "h": "Conditions on bail that must be imposed"
+  },
+  {
+    "s": "Sch 1 Pt C cl 7",
+    "h": "Bail for initial appearance to be for not more than 30 days"
+  },
+  {
+    "s": "Sch 1 Pt C cl 8",
+    "h": "Bail on adjournment in court of summary jurisdiction to be for not more than 30 days except by consent"
+  },
+  {
+    "s": "Sch 1 Pt C cl 9",
+    "h": "Calculating periods for cl. 7 and 8"
   },
   {
     "s": "s 20",
@@ -206,93 +294,5 @@
   {
     "s": "s 65",
     "h": "Bail undertakings by child, effect of"
-  },
-  {
-    "s": "Sch 1 Pt C cl 1A",
-    "h": "Terms used"
-  },
-  {
-    "s": "Sch 1 Pt C cl 1",
-    "h": "Bail before conviction at discretion of court or judicial officer except for child"
-  },
-  {
-    "s": "Sch 1 Pt C cl 2",
-    "h": "Child to have qualified right to bail"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3",
-    "h": "Matters relevant to cl. 1(a)"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3AA",
-    "h": "Additional relevant matters in cases of sexual offences against child victims"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3AB",
-    "h": "Concerns of child victims"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3A",
-    "h": "Bail for accused charged with serious offence committed while on bail or early release for another serious offence"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3B",
-    "h": "Exceptional reasons under cl. 3A(1), determining"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3C",
-    "h": "Bail in murder cases"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3D",
-    "h": "Bail in cases under High Risk Serious Offenders Act 2020 section 80(1)"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3E",
-    "h": "Bail in cases of person linked to terrorism"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3F",
-    "h": "Bail in cases of family violence offence (category B) involving serial family violence offender"
-  },
-  {
-    "s": "Sch 1 Pt C cl 3G",
-    "h": "Bail in cases of family violence offence (category A) involving accused bound by family violence restraining order"
-  },
-  {
-    "s": "Sch 1 Pt C cl 5",
-    "h": "Exception to cl. 4A for bail in appeal under Criminal Appeals Act"
-  },
-  {
-    "s": "Sch 1 Pt C cl 6",
-    "h": "Bail of people on community or similar orders"
-  },
-  {
-    "s": "Sch 1 Pt C cl 7",
-    "h": "Bail for initial appearance to be for not more than 30 days"
-  },
-  {
-    "s": "Sch 1 Pt C cl 8",
-    "h": "Bail on adjournment in court of summary jurisdiction to be for not more than 30 days except by consent"
-  },
-  {
-    "s": "Sch 1 Pt C cl 9",
-    "h": "Calculating periods for cl. 7 and 8"
-  },
-  {
-    "s": "Sch 1 Pt D cl 1",
-    "h": "Conditions as to forfeiture, sureties, security etc"
-  },
-  {
-    "s": "Sch 1 Pt D cl 2",
-    "h": "Other conditions"
-  },
-  {
-    "s": "Sch 1 Pt D cl 3",
-    "h": "Home detention condition"
-  },
-  {
-    "s": "Sch 1 Pt E cl 1",
-    "h": "Electronic monitoring condition"
   }
 ]

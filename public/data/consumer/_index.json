@@ -12,10 +12,6 @@
     "h": "Meaning of consumer"
   },
   {
-    "s": "s 3(10)",
-    "h": "You are presumed to be a consumer"
-  },
-  {
     "s": "s 4",
     "h": "Misleading representations with respect to future matters"
   },
@@ -224,32 +220,8 @@
     "h": "Guarantee as to acceptable quality"
   },
   {
-    "s": "s 54(1)",
-    "h": "Acceptable quality"
-  },
-  {
-    "s": "s 54(2)",
-    "h": "How acceptable quality is judged"
-  },
-  {
-    "s": "s 54(4)-(5)",
-    "h": "Faults you were told about"
-  },
-  {
-    "s": "s 54(7)",
-    "h": "If you inspected it first"
-  },
-  {
     "s": "s 55",
     "h": "Guarantee as to fitness for any disclosed purpose etc."
-  },
-  {
-    "s": "s 55(1)",
-    "h": "Fitness for a purpose you disclosed"
-  },
-  {
-    "s": "s 55(3)",
-    "h": "When the guarantee falls away"
   },
   {
     "s": "s 56",
@@ -1218,5 +1190,33 @@
   {
     "s": "s 287",
     "h": "Liability of suppliers and credit providers relating to non-linked credit contracts"
+  },
+  {
+    "s": "s 3(10)",
+    "h": "You are presumed to be a consumer"
+  },
+  {
+    "s": "s 54(1)",
+    "h": "Acceptable quality"
+  },
+  {
+    "s": "s 54(2)",
+    "h": "How acceptable quality is judged"
+  },
+  {
+    "s": "s 54(7)",
+    "h": "If you inspected it first"
+  },
+  {
+    "s": "s 55(1)",
+    "h": "Fitness for a purpose you disclosed"
+  },
+  {
+    "s": "s 55(3)",
+    "h": "When the guarantee falls away"
+  },
+  {
+    "s": "s 54(4)-(5)",
+    "h": "Faults you were told about"
   }
 ]

@@ -1,7 +1,39 @@
 [
   {
+    "s": "s 4",
+    "h": "General principles relating to enforcement of fines"
+  },
+  {
+    "s": "s 4A",
+    "h": "Hardship"
+  },
+  {
+    "s": "s 4",
+    "h": "Application of limitation periods under this Act"
+  },
+  {
+    "s": "s 6",
+    "h": "Personal injury actions — accrual, limitation periods"
+  },
+  {
+    "s": "s 6A",
+    "h": "Special provisions for child sexual abuse actions: no limitation period"
+  },
+  {
+    "s": "s 6B",
+    "h": "Special provisions for subsequent action in respect of subsequent dust disease: no limitation period"
+  },
+  {
+    "s": "s 7",
+    "h": "Special provisions for certain personal injury actions relating to childbirth"
+  },
+  {
     "s": "s 8",
     "h": "Interest on judgment sums"
+  },
+  {
+    "s": "s 8",
+    "h": "Special provisions for certain defamation actions"
   },
   {
     "s": "s 11",
@@ -16,184 +48,44 @@
     "h": "Court’s leave to enforce needed in some cases"
   },
   {
+    "s": "s 13",
+    "h": "General limitation period — 6 years"
+  },
+  {
     "s": "s 14",
     "h": "Partnerships, enforcement against"
-  },
-  {
-    "s": "s 15",
-    "h": "Suspension order"
-  },
-  {
-    "s": "s 16",
-    "h": "Suspension order, effect of"
-  },
-  {
-    "s": "s 18",
-    "h": "Enforcement orders, applicability of"
-  },
-  {
-    "s": "s 19",
-    "h": "Enforcement orders, application for etc."
-  },
-  {
-    "s": "s 20",
-    "h": "Enforcement and other orders, making of"
-  },
-  {
-    "s": "s 21",
-    "h": "Certain orders only available at or after means inquiry"
-  },
-  {
-    "s": "s 26",
-    "h": "Means inquiry, nature of"
-  },
-  {
-    "s": "s 27",
-    "h": "Means inquiry, application for by judgment creditor"
-  },
-  {
-    "s": "s 28",
-    "h": "Means inquiry, application for by judgment debtor"
-  },
-  {
-    "s": "s 29",
-    "h": "Means inquiry, summons to attend"
-  },
-  {
-    "s": "s 30",
-    "h": "Means inquiry, conduct of"
-  },
-  {
-    "s": "s 31",
-    "h": "Orders at or after a means inquiry"
-  },
-  {
-    "s": "s 32",
-    "h": "Time for payment order"
-  },
-  {
-    "s": "s 33",
-    "h": "Instalment order"
-  },
-  {
-    "s": "s 35",
-    "h": "Earnings appropriation order"
-  },
-  {
-    "s": "s 36",
-    "h": "Earnings appropriation order, content and service of"
-  },
-  {
-    "s": "s 37",
-    "h": "Earnings appropriation order, effect of"
-  },
-  {
-    "s": "s 38",
-    "h": "Third person’s obligations"
-  },
-  {
-    "s": "s 42",
-    "h": "Earnings appropriation order, failure to obey"
-  },
-  {
-    "s": "s 44",
-    "h": "Employees, protection of"
-  },
-  {
-    "s": "s 46",
-    "h": "Available debt in relation to a judgment debtor"
-  },
-  {
-    "s": "s 48",
-    "h": "Available debts, provisions about"
-  },
-  {
-    "s": "s 49",
-    "h": "Debt appropriation order"
-  },
-  {
-    "s": "s 51",
-    "h": "Debt appropriation order, effect of"
-  },
-  {
-    "s": "s 52",
-    "h": "Third person’s obligations"
-  },
-  {
-    "s": "s 56",
-    "h": "Debt appropriation order, failure to obey"
-  },
-  {
-    "s": "s 59",
-    "h": "Property (seizure and sale) order"
-  },
-  {
-    "s": "s 60",
-    "h": "Property (seizure and sale) order, content and service of"
-  },
-  {
-    "s": "s 74",
-    "h": "Property (seizure and sale) order, effect of"
-  },
-  {
-    "s": "s 75",
-    "h": "Seizing personal property, powers enabling"
-  },
-  {
-    "s": "s 76",
-    "h": "Property that cannot be seized and sold"
-  },
-  {
-    "s": "s 77",
-    "h": "Seizure notice to be issued"
-  },
-  {
-    "s": "s 91",
-    "h": "Imprisonment for default, judgment creditor’s duties"
-  },
-  {
-    "s": "s 98",
-    "h": "Disobeying judgment is a contempt of court"
-  },
-  {
-    "s": "s 99",
-    "h": "Court may order act to be done at expense of obligated person"
-  },
-  {
-    "s": "s 102",
-    "h": "Duration and renewal of orders and warrants"
-  },
-  {
-    "s": "s 103",
-    "h": "Amending and cancelling orders etc."
-  },
-  {
-    "s": "s 116",
-    "h": "Protection of person acting under sealed court order"
-  },
-  {
-    "s": "s 118",
-    "h": "Impersonating an officer, offence of"
-  },
-  {
-    "s": "s 4",
-    "h": "General principles relating to enforcement of fines"
-  },
-  {
-    "s": "s 4A",
-    "h": "Hardship"
   },
   {
     "s": "s 14",
     "h": "Final demand may be issued if modified penalty not paid"
   },
   {
+    "s": "s 14",
+    "h": "Personal injury, Fatal Accidents Act 1959 actions — 3 years"
+  },
+  {
+    "s": "s 15",
+    "h": "Suspension order"
+  },
+  {
     "s": "s 15",
     "h": "Infringement notice may be registered"
   },
   {
+    "s": "s 15",
+    "h": "Defamation — one year from publication"
+  },
+  {
+    "s": "s 16",
+    "h": "Suspension order, effect of"
+  },
+  {
     "s": "s 16",
     "h": "Registration of infringement notice: enforcement certificate"
+  },
+  {
+    "s": "s 16",
+    "h": "Trespass to the person etc. — 3 years"
   },
   {
     "s": "s 17",
@@ -204,16 +96,48 @@
     "h": "Balance payment order"
   },
   {
+    "s": "s 17",
+    "h": "Contribution between tortfeasors — 2 years"
+  },
+  {
+    "s": "s 18",
+    "h": "Enforcement orders, applicability of"
+  },
+  {
     "s": "s 18",
     "h": "Notice of intention to enforce"
+  },
+  {
+    "s": "s 18",
+    "h": "Deeds — 12 years"
+  },
+  {
+    "s": "s 19",
+    "h": "Enforcement orders, application for etc."
   },
   {
     "s": "s 19",
     "h": "Licence suspension order"
   },
   {
+    "s": "s 19",
+    "h": "Recovery of land — 12 years"
+  },
+  {
+    "s": "s 20",
+    "h": "Enforcement and other orders, making of"
+  },
+  {
     "s": "s 20",
     "h": "Cancelling licence suspension orders"
+  },
+  {
+    "s": "s 20",
+    "h": "Money secured on real property or on real and personal property — 12 years"
+  },
+  {
+    "s": "s 21",
+    "h": "Certain orders only available at or after means inquiry"
   },
   {
     "s": "s 21B",
@@ -244,28 +168,104 @@
     "h": "Enforcement action suspended while time to pay order is in force"
   },
   {
+    "s": "s 22",
+    "h": "Interest secured on personal property"
+  },
+  {
     "s": "s 23",
     "h": "Effect of order to pay or elect or balance payment order"
+  },
+  {
+    "s": "s 23",
+    "h": "Possession — 12 years"
   },
   {
     "s": "s 24",
     "h": "Effect of payment of modified penalty or outstanding balance of modified penalty"
   },
   {
+    "s": "s 24",
+    "h": "Foreclosure — 12 years"
+  },
+  {
+    "s": "s 25",
+    "h": "Redemption — 12 years"
+  },
+  {
+    "s": "s 26",
+    "h": "Means inquiry, nature of"
+  },
+  {
+    "s": "s 27",
+    "h": "Means inquiry, application for by judgment creditor"
+  },
+  {
+    "s": "s 27",
+    "h": "Equitable actions (not analogous to other actions)"
+  },
+  {
+    "s": "s 28",
+    "h": "Means inquiry, application for by judgment debtor"
+  },
+  {
+    "s": "s 28",
+    "h": "Tax mistakenly paid — 12 months or as provided under other Act"
+  },
+  {
+    "s": "s 29",
+    "h": "Means inquiry, summons to attend"
+  },
+  {
+    "s": "s 30",
+    "h": "Means inquiry, conduct of"
+  },
+  {
     "s": "s 30",
     "h": "Court may request offender’s address"
+  },
+  {
+    "s": "s 30",
+    "h": "Limitation periods applicable to persons under 15 when cause of action accrues"
+  },
+  {
+    "s": "s 31",
+    "h": "Orders at or after a means inquiry"
   },
   {
     "s": "s 31",
     "h": "Application"
   },
   {
+    "s": "s 31",
+    "h": "Limitation periods applicable to persons between 15 and 18 when cause of action accrues"
+  },
+  {
+    "s": "s 32",
+    "h": "Time for payment order"
+  },
+  {
+    "s": "s 32",
+    "h": "Suspension of time while person under 18 is without guardian"
+  },
+  {
+    "s": "s 33",
+    "h": "Instalment order"
+  },
+  {
     "s": "s 33",
     "h": "Making time to pay order"
   },
   {
+    "s": "s 33",
+    "h": "Defendant in close relationship with person under 18 when cause of action accrues"
+  },
+  {
     "s": "s 34",
     "h": "Offender may apply to have time to pay order amended"
+  },
+  {
+    "s": "s 35",
+    "h": "Earnings appropriation order"
   },
   {
     "s": "s 35",
@@ -276,16 +276,68 @@
     "h": "Payments ordered must be within means of offender"
   },
   {
+    "s": "s 35",
+    "h": "Suspension of time while person with mental disability is without guardian"
+  },
+  {
+    "s": "s 36",
+    "h": "Earnings appropriation order, content and service of"
+  },
+  {
     "s": "s 36",
     "h": "Registrar may cancel time to pay order"
+  },
+  {
+    "s": "s 36",
+    "h": "Defendant in close relationship with person with mental disability"
+  },
+  {
+    "s": "s 37",
+    "h": "Earnings appropriation order, effect of"
+  },
+  {
+    "s": "s 38",
+    "h": "Third person’s obligations"
+  },
+  {
+    "s": "s 38",
+    "h": "Court may extend time to commence actions in cases of fraud or improper conduct"
+  },
+  {
+    "s": "s 39",
+    "h": "Court may extend time to commence actions for personal injury or under Fatal Accidents Act 1959"
+  },
+  {
+    "s": "s 40",
+    "h": "Court may extend time to commence defamation actions"
+  },
+  {
+    "s": "s 41",
+    "h": "Court may extend time to commence action by person under 18 when cause of action accrues, with guardian"
+  },
+  {
+    "s": "s 42",
+    "h": "Earnings appropriation order, failure to obey"
   },
   {
     "s": "s 42",
     "h": "Notice of intention to enforce"
   },
   {
+    "s": "s 42",
+    "h": "Court may extend time to commence action by person with a mental disability, with guardian"
+  },
+  {
     "s": "s 43",
     "h": "Licence suspension order"
+  },
+  {
+    "s": "s 43",
+    "h": "Jurisdiction and procedure"
+  },
+  {
+    "s": "s 44",
+    "h": "Employees, protection of"
   },
   {
     "s": "s 44",
@@ -296,16 +348,48 @@
     "h": "Offender may request cancellation of licence suspension order"
   },
   {
+    "s": "s 44",
+    "h": "Further matters for court’s consideration on extension applications"
+  },
+  {
     "s": "s 45",
     "h": "Enforcement warrant"
+  },
+  {
+    "s": "s 45",
+    "h": "Agreement to extend or shorten limitation period"
+  },
+  {
+    "s": "s 46",
+    "h": "Available debt in relation to a judgment debtor"
+  },
+  {
+    "s": "s 46",
+    "h": "Meaning of confirmation"
   },
   {
     "s": "s 47",
     "h": "Order to attend for work and development"
   },
   {
+    "s": "s 47",
+    "h": "Limitation period extended by confirmation"
+  },
+  {
+    "s": "s 48",
+    "h": "Available debts, provisions about"
+  },
+  {
     "s": "s 48",
     "h": "Making work and development order"
+  },
+  {
+    "s": "s 48",
+    "h": "Formal requirements for acknowledgments"
+  },
+  {
+    "s": "s 49",
+    "h": "Debt appropriation order"
   },
   {
     "s": "s 49",
@@ -314,6 +398,18 @@
   {
     "s": "s 50",
     "h": "Primary requirements of work and development order"
+  },
+  {
+    "s": "s 51",
+    "h": "Debt appropriation order, effect of"
+  },
+  {
+    "s": "s 51",
+    "h": "Effects of certain kinds of confirmation"
+  },
+  {
+    "s": "s 52",
+    "h": "Third person’s obligations"
   },
   {
     "s": "s 52ZC",
@@ -328,24 +424,60 @@
     "h": "How recovered amounts to be dealt with"
   },
   {
+    "s": "s 55",
+    "h": "Personal injury — general"
+  },
+  {
+    "s": "s 56",
+    "h": "Debt appropriation order, failure to obey"
+  },
+  {
     "s": "s 56",
     "h": "Amounts payable by defendants and offenders"
+  },
+  {
+    "s": "s 56",
+    "h": "Asbestos or silica dust related diseases"
   },
   {
     "s": "s 57",
     "h": "Amounts payable by sureties"
   },
   {
+    "s": "s 57",
+    "h": "Survival of certain actions"
+  },
+  {
     "s": "s 58",
     "h": "Amounts payable by witnesses and sureties for witnesses"
+  },
+  {
+    "s": "s 58",
+    "h": "Contributions between tortfeasors"
+  },
+  {
+    "s": "s 59",
+    "h": "Property (seizure and sale) order"
   },
   {
     "s": "s 59",
     "h": "Terms used"
   },
   {
+    "s": "s 59",
+    "h": "Debts repayable on demand"
+  },
+  {
+    "s": "s 60",
+    "h": "Property (seizure and sale) order, content and service of"
+  },
+  {
     "s": "s 60",
     "h": "Prescription of reciprocating States and courts"
+  },
+  {
+    "s": "s 60",
+    "h": "Successive wrongs to goods"
   },
   {
     "s": "s 61",
@@ -365,7 +497,43 @@
   },
   {
     "s": "s 74",
+    "h": "Property (seizure and sale) order, effect of"
+  },
+  {
+    "s": "s 74",
     "h": "Seizing personal property, powers enabling"
+  },
+  {
+    "s": "s 74",
+    "h": "Time to commence actions may be extended despite extinguishment of rights"
+  },
+  {
+    "s": "s 75",
+    "h": "Seizing personal property, powers enabling"
+  },
+  {
+    "s": "s 75",
+    "h": "Extinguishment of right and title to land"
+  },
+  {
+    "s": "s 76",
+    "h": "Property that cannot be seized and sold"
+  },
+  {
+    "s": "s 76",
+    "h": "No title by adverse possession against Crown"
+  },
+  {
+    "s": "s 77",
+    "h": "Seizure notice to be issued"
+  },
+  {
+    "s": "s 81",
+    "h": "Counterclaims — commencement"
+  },
+  {
+    "s": "s 91",
+    "h": "Imprisonment for default, judgment creditor’s duties"
   },
   {
     "s": "s 95D",
@@ -420,203 +588,35 @@
     "h": "Relevant payer or bank must not disclose information"
   },
   {
+    "s": "s 98",
+    "h": "Disobeying judgment is a contempt of court"
+  },
+  {
+    "s": "s 99",
+    "h": "Court may order act to be done at expense of obligated person"
+  },
+  {
     "s": "s 100F",
     "h": "Confidentiality"
   },
   {
+    "s": "s 102",
+    "h": "Duration and renewal of orders and warrants"
+  },
+  {
+    "s": "s 103",
+    "h": "Amending and cancelling orders etc."
+  },
+  {
+    "s": "s 116",
+    "h": "Protection of person acting under sealed court order"
+  },
+  {
+    "s": "s 118",
+    "h": "Impersonating an officer, offence of"
+  },
+  {
     "s": "s 122",
     "h": "Enforcement warrant issued before second commencement day authorises issue of garnishee order"
-  },
-  {
-    "s": "s 4",
-    "h": "Application of limitation periods under this Act"
-  },
-  {
-    "s": "s 6",
-    "h": "Personal injury actions — accrual, limitation periods"
-  },
-  {
-    "s": "s 6A",
-    "h": "Special provisions for child sexual abuse actions: no limitation period"
-  },
-  {
-    "s": "s 6B",
-    "h": "Special provisions for subsequent action in respect of subsequent dust disease: no limitation period"
-  },
-  {
-    "s": "s 7",
-    "h": "Special provisions for certain personal injury actions relating to childbirth"
-  },
-  {
-    "s": "s 8",
-    "h": "Special provisions for certain defamation actions"
-  },
-  {
-    "s": "s 13",
-    "h": "General limitation period — 6 years"
-  },
-  {
-    "s": "s 14",
-    "h": "Personal injury, Fatal Accidents Act 1959 actions — 3 years"
-  },
-  {
-    "s": "s 15",
-    "h": "Defamation — one year from publication"
-  },
-  {
-    "s": "s 16",
-    "h": "Trespass to the person etc. — 3 years"
-  },
-  {
-    "s": "s 17",
-    "h": "Contribution between tortfeasors — 2 years"
-  },
-  {
-    "s": "s 18",
-    "h": "Deeds — 12 years"
-  },
-  {
-    "s": "s 19",
-    "h": "Recovery of land — 12 years"
-  },
-  {
-    "s": "s 20",
-    "h": "Money secured on real property or on real and personal property — 12 years"
-  },
-  {
-    "s": "s 22",
-    "h": "Interest secured on personal property"
-  },
-  {
-    "s": "s 23",
-    "h": "Possession — 12 years"
-  },
-  {
-    "s": "s 24",
-    "h": "Foreclosure — 12 years"
-  },
-  {
-    "s": "s 25",
-    "h": "Redemption — 12 years"
-  },
-  {
-    "s": "s 27",
-    "h": "Equitable actions (not analogous to other actions)"
-  },
-  {
-    "s": "s 28",
-    "h": "Tax mistakenly paid — 12 months or as provided under other Act"
-  },
-  {
-    "s": "s 30",
-    "h": "Limitation periods applicable to persons under 15 when cause of action accrues"
-  },
-  {
-    "s": "s 31",
-    "h": "Limitation periods applicable to persons between 15 and 18 when cause of action accrues"
-  },
-  {
-    "s": "s 32",
-    "h": "Suspension of time while person under 18 is without guardian"
-  },
-  {
-    "s": "s 33",
-    "h": "Defendant in close relationship with person under 18 when cause of action accrues"
-  },
-  {
-    "s": "s 35",
-    "h": "Suspension of time while person with mental disability is without guardian"
-  },
-  {
-    "s": "s 36",
-    "h": "Defendant in close relationship with person with mental disability"
-  },
-  {
-    "s": "s 38",
-    "h": "Court may extend time to commence actions in cases of fraud or improper conduct"
-  },
-  {
-    "s": "s 39",
-    "h": "Court may extend time to commence actions for personal injury or under Fatal Accidents Act 1959"
-  },
-  {
-    "s": "s 40",
-    "h": "Court may extend time to commence defamation actions"
-  },
-  {
-    "s": "s 41",
-    "h": "Court may extend time to commence action by person under 18 when cause of action accrues, with guardian"
-  },
-  {
-    "s": "s 42",
-    "h": "Court may extend time to commence action by person with a mental disability, with guardian"
-  },
-  {
-    "s": "s 43",
-    "h": "Jurisdiction and procedure"
-  },
-  {
-    "s": "s 44",
-    "h": "Further matters for court’s consideration on extension applications"
-  },
-  {
-    "s": "s 45",
-    "h": "Agreement to extend or shorten limitation period"
-  },
-  {
-    "s": "s 46",
-    "h": "Meaning of confirmation"
-  },
-  {
-    "s": "s 47",
-    "h": "Limitation period extended by confirmation"
-  },
-  {
-    "s": "s 48",
-    "h": "Formal requirements for acknowledgments"
-  },
-  {
-    "s": "s 51",
-    "h": "Effects of certain kinds of confirmation"
-  },
-  {
-    "s": "s 55",
-    "h": "Personal injury — general"
-  },
-  {
-    "s": "s 56",
-    "h": "Asbestos or silica dust related diseases"
-  },
-  {
-    "s": "s 57",
-    "h": "Survival of certain actions"
-  },
-  {
-    "s": "s 58",
-    "h": "Contributions between tortfeasors"
-  },
-  {
-    "s": "s 59",
-    "h": "Debts repayable on demand"
-  },
-  {
-    "s": "s 60",
-    "h": "Successive wrongs to goods"
-  },
-  {
-    "s": "s 74",
-    "h": "Time to commence actions may be extended despite extinguishment of rights"
-  },
-  {
-    "s": "s 75",
-    "h": "Extinguishment of right and title to land"
-  },
-  {
-    "s": "s 76",
-    "h": "No title by adverse possession against Crown"
-  },
-  {
-    "s": "s 81",
-    "h": "Counterclaims — commencement"
   }
 ]

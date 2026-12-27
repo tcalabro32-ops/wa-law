@@ -1,5 +1,13 @@
 [
   {
+    "s": "s 7",
+    "h": "Establishment of the Court"
+  },
+  {
+    "s": "s 8",
+    "h": "Court to be a court of record, constitution"
+  },
+  {
     "s": "s 9",
     "h": "Jurisdiction conferred by statute"
   },
@@ -38,6 +46,10 @@
   {
     "s": "s 17",
     "h": "Power to refuse documents: frivolous, vexatious or abuse of process"
+  },
+  {
+    "s": "s 19",
+    "h": "Places and times"
   },
   {
     "s": "s 20",
@@ -84,24 +96,12 @@
     "h": "Protection from liability for magistrates and others"
   },
   {
-    "s": "s 42",
-    "h": "Fees, regulations may prescribe etc."
-  },
-  {
-    "s": "s 7",
-    "h": "Establishment of the Court"
-  },
-  {
-    "s": "s 8",
-    "h": "Court to be a court of record, constitution"
-  },
-  {
-    "s": "s 19",
-    "h": "Places and times"
-  },
-  {
     "s": "s 39",
     "h": "Who may appear"
+  },
+  {
+    "s": "s 42",
+    "h": "Fees, regulations may prescribe etc."
   },
   {
     "s": "s 42",
