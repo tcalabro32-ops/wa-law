@@ -1970,7 +1970,7 @@ function plainBody(p){
 }
 function citation(p){
   const c=COMP[p.c]||["Unknown Act","","",""];
-  const url=p.src||c[3];
+  const url=c[3]; // Always derive from COMP instead of using stored src
   return '<div class="meta">'+esc(c[0])+' &middot; compilation '+esc(c[1])+' &middot; currency '+esc(c[2])
    +' &middot; <a href="'+esc(url)+'" target="_blank" rel="noopener">official text</a>'
    +' <span class="ver'+(p.ver==="VERIFIED"?" ok":"")+'">'+esc(p.ver||"UNVERIFIED")+'</span></div>';
