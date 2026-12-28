@@ -1,29 +1,11 @@
 # Bugs and Issues
 
-- [ ] area | record | problem
-- [ ] tenancy | s 71G | In the plain language explanation "Review first, then 60 days. The Department cannot jump straight to terminating.", the term "Department" is used but the official text refers to "lessor". This could be confusing as "Department" is more specific than the general term "lessor" used in the Act.
-- [ ] frontend | CSS | Some accessibility issues identified in the CSS where color contrast ratios may not meet WCAG 2.1 AA standards for all text elements, particularly in the card components
-- [ ] data | index.html | In the MISTAKES array, item 14 refers to i:1494 for "Doing nothing because the neighbour cannot be found" but this appears to reference the wrong section. It should reference s 11 of the Dividing Fences Act which deals with cases where the owner cannot be found, not s 34 (which is about contribution limits).
-- [ ] frontend | JavaScript | The COMP array has entries marked as "VERIFIED" but some of the currency dates appear outdated and may not reflect the most current versions of the Acts
-- [ ] data | index.html | In the SCENARIOS array, scenario 4 "You are fined and cannot pay it by the due date" links to sections [314,1045,1055] but section 1055 doesn't exist in the data. This appears to be an incorrect reference.
-- [ ] frontend | JavaScript | In the wrow function around line 2600, there's a hardcoded URL "https://www.legislation.wa.gov.au/legislation/statutes.nsf/" that should be parameterized or handled more robustly to prevent breakage if the URL structure changes
-- [ ] data | index.html | The GLOSS array has a term "family violence restraining order" marked as "ACT" verification level while others are "VERIFIED", but this term is actually defined in the Acts and should have the same verification status as other terms
-- [ ] frontend | JavaScript | In the openRecord function, there's no error handling for cases where an invalid index might be passed, which could cause unhandled exceptions
-- [ ] data | index.html | In the SCENARIOS array, the "tla" key in the COMP object doesn't have a corresponding full Act name like other entries, making it unclear what Act it refers to
-- [ ] frontend | CSS | The media query for mobile responsiveness uses a hardcoded pixel value (760px) rather than a more flexible relative unit like em or rem, which could affect accessibility for users who adjust their browser's base font size
-- [ ] data | index.html | Several entries in the RAW array have empty "aka" arrays that could potentially be populated with official terminology to improve discoverability
-- [ ] frontend | JavaScript | The syncSplit function lacks proper cleanup of event listeners, which could lead to memory leaks if the area view is opened and closed repeatedly
-- [ ] data | index.html | Some penalty descriptions in the RAW array use inconsistent formatting (some include "No penalty; it is a..." while others simply state the penalty), making the data less uniform
-- [ ] frontend | JavaScript | The boot function has minimal error handling for network failures when loading the index, which could result in a poor user experience if the data files are temporarily unavailable
-- [ ] data | index.html | The ORDER array doesn't include all the areas that are defined in the AREAS array, potentially causing some areas to be unreachable through normal navigation
-- [ ] frontend | JavaScript | The watch functionality relies on hardcoded feed URLs that could break if the government changes their URL structure, and there's no fallback mechanism
-- [ ] data | index.html | Some entries in the RAW array have "tr" (trap) fields that are nearly identical to the "pl" (plain) fields, suggesting redundancy in the data structure
-- [ ] frontend | CSS | The focus styles for interactive elements don't meet modern accessibility standards for keyboard navigation, particularly in form elements and buttons
-- [ ] data | index.html | The COMP array has inconsistent date formats in the currency field (some entries use "as at DD Month YYYY" while others use "DD Month YYYY")
-- [ ] frontend | JavaScript | The localStorage error handling in the audit script suggests that some environments may not properly support localStorage, but there's no graceful degradation path implemented for these cases
-- [ ] data | index.html | Several entries in the RAW array have empty penalty fields ("pen":"") when they should either have a penalty description or be consistently marked as having no penalty
-- [ ] frontend | JavaScript | The card rendering functions lack proper sanitization of data before inserting it into the DOM, which could pose a security risk if the data source were ever compromised
-- [ ] data | index.html | Some entries in the RAW array have inconsistent capitalization in the "h" (heading) fields that could affect searchability and visual consistency
-- [ ] frontend | JavaScript | The search functionality performs a client-side search on all data without pagination, which could become slow as the dataset grows larger
-- [ ] data | index.html | The metadata in the COMP array for some newer Acts doesn't include the full title of the Act, making it harder to identify the legislation at a glance
-- [ ] frontend | CSS | Print styles are not defined, which could result in poor printability of the legal information when users try to print sections for their records
+- [ ] frontend | CSS | No @media print block exists, which could result in poor printability of the legal information when users try to print sections for their records
+- [ ] frontend | CSS | The .tile:focus-visible style has outline:0 which removes the visible focus indicator, violating accessibility standards for keyboard navigation
+- [ ] frontend | JavaScript | There are 35 instances of innerHTML writes throughout the code that are unsanitized, posing potential XSS security risks
+- [ ] data | index.html | There are 1450 records with empty "aka" arrays that could potentially be populated with official terminology to improve discoverability
+- [ ] frontend | JavaScript | Hardcoded legislation URLs like "https://www.legislation.wa.gov.au/legislation/statutes.nsf/" are used throughout the code instead of being parameterized, making the site fragile to URL structure changes
+- [ ] frontend | CSS | The 760px breakpoint in the media query uses a hardcoded pixel value rather than a more flexible relative unit like em or rem, which could affect accessibility for users who adjust their browser's base font size
+- [ ] data | index.html | The GLOSS entry for "family violence restraining order" has ver:"ACT" while it should be "VERIFIED" like other terms since it's clearly defined in the Acts
+- [ ] data | index.html | Penalty string patterns are inconsistent throughout the data - some use "No penalty" while others use "No penalt" (truncated), making the data less uniform
+- [ ] data | index.html | In tenancy s 71G, the plain language explanation says "Review first, then 60 days. The Department cannot jump straight to terminating." but the official text refers to "lessor" not "Department", creating a potential confusion
