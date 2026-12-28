@@ -1,5 +1,6 @@
 [
   {
+    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 11AA",
@@ -14,9 +15,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "That sharing is why bond claims surface when you apply for public housing. A claim you are still disputing will still be on file."
+    "traps": [
+      "That sharing is why bond claims surface when you apply for public housing. A claim you are still disputing will still be on file."
+    ]
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 18A",
@@ -31,9 +35,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "If you ignore the court's notice your objection is lost and the bond goes as asked. File the approved form, even a hand-written version, inside the 7 days."
+    "traps": [
+      "If you ignore the court's notice your objection is lost and the bond goes as asked. File the approved form, even a hand-written version, inside the 7 days."
+    ]
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 27C",
@@ -48,9 +55,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "If you do not return a marked copy, the original report can be taken as agreed. Photograph everything that day and keep images despite the 7 day clock."
+    "traps": [
+      "If you do not return a marked copy, the original report can be taken as agreed. Photograph everything that day and keep images despite the 7 day clock."
+    ]
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 71F",
@@ -65,9 +75,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Make the review in writing and include the representations. A review left to the hearing is often too late."
+    "traps": [
+      "Make the review in writing and include the representations. A review left to the hearing is often too late."
+    ]
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 71G",
@@ -82,9 +95,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Fixed-term social housing agreements get the later of the two dates, so the notice cannot cut a term short on eligibility grounds."
+    "traps": [
+      "Fixed-term social housing agreements get the later of the two dates, so the notice cannot cut a term short on eligibility grounds."
+    ]
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 71I",
@@ -99,9 +115,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "You do not have to take the alternative premises. Check the rent, size and location against your needs before the 30 days run out."
+    "traps": [
+      "You do not have to take the alternative premises. Check the rent, size and location against your needs before the 30 days run out."
+    ]
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 59D",
@@ -116,9 +135,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "This only follows a tenant compensation order under s 43 urgent repairs, so keep every receipt and the date you notified the landlord."
+    "traps": [
+      "This only follows a tenant compensation order under s 43 urgent repairs, so keep every receipt and the date you notified the landlord."
+    ]
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 4",
@@ -132,9 +154,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 5",
@@ -148,9 +172,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 11A",
@@ -164,9 +190,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 12",
@@ -180,9 +208,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 14",
@@ -196,9 +226,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 15",
@@ -212,9 +244,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 22",
@@ -228,9 +262,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 25",
@@ -244,9 +280,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 26",
@@ -260,9 +298,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 28",
@@ -276,9 +316,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 29",
@@ -292,9 +334,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 30",
@@ -308,9 +352,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 31",
@@ -324,9 +370,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 33",
@@ -340,9 +388,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 34",
@@ -356,9 +406,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 36",
@@ -372,9 +424,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 38",
@@ -388,9 +442,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 60",
@@ -404,9 +460,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 61",
@@ -420,9 +478,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62B",
@@ -436,9 +496,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62E",
@@ -452,9 +514,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62F",
@@ -468,9 +532,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62G",
@@ -484,9 +550,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62J",
@@ -500,9 +568,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 68",
@@ -516,9 +586,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 69",
@@ -532,9 +604,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 70",
@@ -548,9 +622,11 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 73",
@@ -564,6 +640,7 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   }
 ]

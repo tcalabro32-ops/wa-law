@@ -1,5 +1,6 @@
 [
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 49",
@@ -15,9 +16,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Driving a class you are not endorsed for is still unlicensed."
+    "traps": [
+      "Driving a class you are not endorsed for is still unlicensed."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 49AB",
@@ -32,9 +36,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The old figure was 45 km/h. It is now 30."
+    "traps": [
+      "The old figure was 45 km/h. It is now 30."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 50A",
@@ -51,9 +58,11 @@
       "foreign licence"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 54",
@@ -69,9 +78,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Leaving the scene of an injury crash is a separate offence from the driving that caused it."
+    "traps": [
+      "Leaving the scene of an injury crash is a separate offence from the driving that caused it."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 55",
@@ -87,9 +99,11 @@
     "wear": "Bring the crash details, repair quotes and the police report number.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 56",
@@ -105,9 +119,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Property damage alone still requires a report if details were not exchanged."
+    "traps": [
+      "Property damage alone still requires a report if details were not exchanged."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 59",
@@ -123,9 +140,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Summary conviction carries 12 months and a minimum 2 years disqualification."
+    "traps": [
+      "Summary conviction carries 12 months and a minimum 2 years disqualification."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 59A",
@@ -141,9 +161,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Bodily harm includes any hurt or injury that interferes with health or comfort."
+    "traps": [
+      "Bodily harm includes any hurt or injury that interferes with health or comfort."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 59BA",
@@ -158,9 +181,11 @@
     "wear": "Bring the crash report, medical records and photographs of the scene.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 60",
@@ -175,9 +200,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Reckless sits below dangerous driving but well above careless."
+    "traps": [
+      "Reckless sits below dangerous driving but well above careless."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 60B",
@@ -193,9 +221,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A third offence means permanent disqualification."
+    "traps": [
+      "A third offence means permanent disqualification."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 61",
@@ -210,9 +241,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Danger is judged on the public risk, not on whether a crash happened."
+    "traps": [
+      "Danger is judged on the public risk, not on whether a crash happened."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 62",
@@ -227,9 +261,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Not about danger, only about falling short of reasonable care."
+    "traps": [
+      "Not about danger, only about falling short of reasonable care."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 62A",
@@ -244,9 +281,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 62B",
@@ -261,9 +300,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 62C",
@@ -278,9 +319,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 63",
@@ -296,9 +339,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A reading is not needed. The officer's observation of your driving and demeanour is the evidence."
+    "traps": [
+      "A reading is not needed. The officer's observation of your driving and demeanour is the evidence."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64",
@@ -314,9 +360,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The band you land in sets the floor, so the reading matters to the outcome."
+    "traps": [
+      "The band you land in sets the floor, so the reading matters to the outcome."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64A",
@@ -332,9 +381,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "One stubbie can put a provisional driver over. There is no grace band."
+    "traps": [
+      "One stubbie can put a provisional driver over. There is no grace band."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64AA",
@@ -350,9 +402,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "0.05 is the general limit. Between 0.05 and 0.08 the charge is this one, not s 64."
+    "traps": [
+      "0.05 is the general limit. Between 0.05 and 0.08 the charge is this one, not s 64."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64AAA",
@@ -367,9 +422,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64AB",
@@ -385,9 +442,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The roadside test is a screening test. The confirmatory sample is what the charge rests on."
+    "traps": [
+      "The roadside test is a screening test. The confirmatory sample is what the charge rests on."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64AC",
@@ -402,9 +462,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64B",
@@ -420,9 +482,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 64C",
@@ -437,9 +501,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 67",
@@ -454,9 +520,11 @@
     "wear": "Bring the police notice and anything showing why the sample could not be given.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 67A",
@@ -471,9 +539,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 67AA",
@@ -488,9 +558,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 67AB",
@@ -505,9 +577,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 67AC",
@@ -522,9 +596,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 67AD",
@@ -539,9 +615,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 68A",
@@ -557,9 +635,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 71B",
@@ -574,9 +654,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 79",
@@ -591,9 +673,11 @@
     "wear": "Bring the impound notice and proof of who owns the car.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 79A",
@@ -608,9 +692,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 79BB",
@@ -625,9 +711,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 79BC",
@@ -641,9 +729,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 79BCB",
@@ -658,9 +748,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 79BCE",
@@ -675,9 +767,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 80A",
@@ -692,9 +786,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 80B",
@@ -709,9 +805,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 80C",
@@ -726,9 +824,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 80CA",
@@ -745,9 +845,11 @@
       "road rage"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 80CB",
@@ -764,9 +866,11 @@
       "road rage"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 80Q",
@@ -781,9 +885,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 81F",
@@ -798,9 +904,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 81G",
@@ -817,9 +925,11 @@
       "radar detector"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 90",
@@ -834,9 +944,11 @@
     "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 105",
@@ -853,9 +965,11 @@
       "towing overcharge"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 105A",
@@ -872,9 +986,11 @@
       "storage overcharge"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rta",
     "s": "s 106A",
@@ -890,9 +1006,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Any disqualification already served under an infringement notice is deducted."
+    "traps": [
+      "Any disqualification already served under an infringement notice is deducted."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "fpi",
     "s": "s 20",
@@ -907,9 +1026,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a277.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "This is where licence suspension and seizure come from."
+    "traps": [
+      "This is where licence suspension and seizure come from."
+    ]
   },
   {
+    "j": "WA",
     "a": "traffic",
     "c": "rtaa",
     "s": "s 91",
@@ -925,6 +1047,8 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146690.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A defect alone rarely wins an appeal."
+    "traps": [
+      "A defect alone rarely wins an appeal."
+    ]
   }
 ]

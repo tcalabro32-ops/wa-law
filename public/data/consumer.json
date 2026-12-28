@@ -1,5 +1,6 @@
 [
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 1",
@@ -13,9 +14,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 2",
@@ -29,9 +32,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 3",
@@ -46,9 +51,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 3(2) removes you if you bought for re-supply, or for use in producing, manufacturing, repairing or treating other goods."
+    "traps": [
+      "Section 3(2) removes you if you bought for re-supply, or for use in producing, manufacturing, repairing or treating other goods."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 3(10)",
@@ -64,9 +72,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Use this when a dealer says the guarantees do not apply because you bought it for work."
+    "traps": [
+      "Use this when a dealer says the guarantees do not apply because you bought it for work."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 4",
@@ -81,9 +92,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 5",
@@ -99,9 +112,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A paid ticket or raffle entry is a supply."
+    "traps": [
+      "A paid ticket or raffle entry is a supply."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 6",
@@ -115,9 +131,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 7",
@@ -131,9 +149,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 8",
@@ -147,9 +167,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 9",
@@ -163,9 +185,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 10",
@@ -180,9 +204,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 11",
@@ -196,9 +222,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 12",
@@ -212,9 +240,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 13",
@@ -228,9 +258,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 14",
@@ -244,9 +276,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 15",
@@ -260,9 +294,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 16",
@@ -277,9 +313,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 17",
@@ -293,9 +331,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 18",
@@ -311,9 +351,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "It needs a person in trade or commerce, so a private sale is outside it. No loss has to be proved first."
+    "traps": [
+      "It needs a person in trade or commerce, so a private sale is outside it. No loss has to be proved first."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 19",
@@ -327,9 +370,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 20",
@@ -344,9 +389,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 21",
@@ -362,9 +409,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 22 lists what the court weighs, including bargaining strength and whether conditions were explained."
+    "traps": [
+      "Section 22 lists what the court weighs, including bargaining strength and whether conditions were explained."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 22A",
@@ -379,9 +429,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 23",
@@ -398,9 +450,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Since 9 November 2023 this covers small business too, and the court can declare a term unfair and stop a party relying on it."
+    "traps": [
+      "Since 9 November 2023 this covers small business too, and the court can declare a term unfair and stop a party relying on it."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 24",
@@ -417,9 +472,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 24(4) presumes a term is not reasonably necessary unless the advantaged party proves otherwise."
+    "traps": [
+      "Section 24(4) presumes a term is not reasonably necessary unless the advantaged party proves otherwise."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 25",
@@ -434,9 +492,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The list is not exhaustive. Section 26 excludes the upfront price and anything required by law."
+    "traps": [
+      "The list is not exhaustive. Section 26 excludes the upfront price and anything required by law."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 26",
@@ -450,9 +511,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 27",
@@ -468,9 +531,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 27(2) has the court look at bargaining power, whether terms were negotiable, and the format of the document."
+    "traps": [
+      "Section 27(2) has the court look at bargaining power, whether terms were negotiable, and the format of the document."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 28",
@@ -484,9 +550,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 28A",
@@ -500,9 +568,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 29",
@@ -518,9 +588,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 30",
@@ -535,9 +607,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 31",
@@ -552,9 +626,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 32",
@@ -569,9 +645,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 33",
@@ -586,9 +664,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 34",
@@ -603,9 +683,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 35",
@@ -621,9 +703,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 36",
@@ -638,9 +722,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 37",
@@ -654,9 +740,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 38",
@@ -670,9 +758,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 39",
@@ -687,9 +777,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 40",
@@ -704,9 +796,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 41",
@@ -720,9 +814,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 42",
@@ -736,9 +832,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 43",
@@ -752,9 +850,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 44",
@@ -769,9 +869,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 45",
@@ -785,9 +887,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 46",
@@ -801,9 +905,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 47",
@@ -818,9 +924,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 48",
@@ -835,9 +943,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 49",
@@ -852,9 +962,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 50",
@@ -869,9 +981,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 51",
@@ -886,9 +1000,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 52",
@@ -903,9 +1019,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 53",
@@ -920,9 +1038,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 54",
@@ -937,9 +1057,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 54(1)",
@@ -954,9 +1076,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Auction sales are excluded outright, including a dealer auction. A private sale is excluded because it is not in trade or commerce."
+    "traps": [
+      "Auction sales are excluded outright, including a dealer auction. A private sale is excluded because it is not in trade or commerce."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 54(2)",
@@ -971,9 +1096,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The court weighs the nature of the goods, the price, the packaging and label, and any representation made. Cheap is not exempt, but price lowers the bar."
+    "traps": [
+      "The court weighs the nature of the goods, the price, the packaging and label, and any representation made. Cheap is not exempt, but price lowers the bar."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 54(4)-(5)",
@@ -988,9 +1116,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "It must be the only reason, and it must be specific. As is or seconds on its own is usually too vague. A notice displayed with the goods counts."
+    "traps": [
+      "It must be the only reason, and it must be specific. As is or seconds on its own is usually too vague. A notice displayed with the goods counts."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 54(7)",
@@ -1005,9 +1136,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "It only covers what the examination ought to reveal. A hidden fault still breaches the guarantee."
+    "traps": [
+      "It only covers what the examination ought to reveal. A hidden fault still breaches the guarantee."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 55",
@@ -1022,9 +1156,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 55(1)",
@@ -1039,9 +1175,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Auction sales are excluded here too. The purpose does not have to be the ordinary one for that kind of goods."
+    "traps": [
+      "Auction sales are excluded here too. The purpose does not have to be the ordinary one for that kind of goods."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 55(3)",
@@ -1056,9 +1195,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "You are better off under section 54 in that case, which does not depend on reliance."
+    "traps": [
+      "You are better off under section 54 in that case, which does not depend on reliance."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 56",
@@ -1074,9 +1216,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A different model, capacity, year or spec is a breach even if it works perfectly."
+    "traps": [
+      "A different model, capacity, year or spec is a breach even if it works perfectly."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 57",
@@ -1092,9 +1237,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 57(2) lets the parties agree to displace this guarantee, so check the contract."
+    "traps": [
+      "Section 57(2) lets the parties agree to displace this guarantee, so check the contract."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 58",
@@ -1110,9 +1258,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "This one binds the manufacturer, not the retailer. Section 58(2) lets the manufacturer limit it to a stated period."
+    "traps": [
+      "This one binds the manufacturer, not the retailer. Section 58(2) lets the manufacturer limit it to a stated period."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 59",
@@ -1128,9 +1279,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 59(2) puts the same obligation on a manufacturer for its own warranties. An express warranty adds to the guarantees, it does not replace them."
+    "traps": [
+      "Section 59(2) puts the same obligation on a manufacturer for its own warranties. An express warranty adds to the guarantees, it does not replace them."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 60",
@@ -1146,9 +1300,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The standard is the skill of a competent practitioner in that field, not best efforts."
+    "traps": [
+      "The standard is the skill of a competent practitioner in that field, not best efforts."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 61",
@@ -1164,9 +1321,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 61(3) removes it where you did not rely on the supplier's skill, or it was unreasonable to."
+    "traps": [
+      "Section 61(3) removes it where you did not rely on the supplier's skill, or it was unreasonable to."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 62",
@@ -1182,9 +1342,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Reasonable depends on the job. A month of silence on a bathroom renovation is a different thing to a month on a bespoke cabinet."
+    "traps": [
+      "Reasonable depends on the job. A month of silence on a bathroom renovation is a different thing to a month on a bespoke cabinet."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 63",
@@ -1198,9 +1361,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 64",
@@ -1215,9 +1380,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A term that claims to do this is void, not the whole contract. The guarantee still runs."
+    "traps": [
+      "A term that claims to do this is void, not the whole contract. The guarantee still runs."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 64A",
@@ -1233,9 +1401,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A vehicle or trailer acquired for use principally in transporting goods on public roads is also inside this cap."
+    "traps": [
+      "A vehicle or trailer acquired for use principally in transporting goods on public roads is also inside this cap."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 65",
@@ -1249,9 +1420,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 66",
@@ -1266,9 +1439,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 67",
@@ -1282,9 +1457,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 68",
@@ -1298,9 +1475,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 69",
@@ -1314,9 +1493,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 70",
@@ -1330,9 +1511,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 71",
@@ -1346,9 +1529,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 72",
@@ -1362,9 +1547,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 73",
@@ -1380,9 +1567,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A call outside these hours extends your cancellation period from ten business days to three months."
+    "traps": [
+      "A call outside these hours extends your cancellation period from ten business days to three months."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 74",
@@ -1396,9 +1586,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 75",
@@ -1412,9 +1604,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 76",
@@ -1428,9 +1622,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 77",
@@ -1444,9 +1640,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 78",
@@ -1460,9 +1658,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 79",
@@ -1476,9 +1676,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 80",
@@ -1492,9 +1694,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 81",
@@ -1508,9 +1712,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 82",
@@ -1525,9 +1731,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The period stretches to three months for hours or disclosure breaches, and to six months if the agreement itself was defective. The dealer must not supply during the period unless you ask."
+    "traps": [
+      "The period stretches to three months for hours or disclosure breaches, and to six months if the agreement itself was defective. The dealer must not supply during the period unless you ask."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 83",
@@ -1541,9 +1750,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 84",
@@ -1557,9 +1768,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 85",
@@ -1573,9 +1786,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 86",
@@ -1590,9 +1805,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 87",
@@ -1606,9 +1823,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 88",
@@ -1622,9 +1841,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 89",
@@ -1638,9 +1859,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 90",
@@ -1654,9 +1877,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 91",
@@ -1670,9 +1895,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 92",
@@ -1686,9 +1913,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 93",
@@ -1702,9 +1931,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 94",
@@ -1718,9 +1949,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 95",
@@ -1734,9 +1967,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 96",
@@ -1752,9 +1987,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 97 covers termination by either side, and section 98 sets what happens to the payments."
+    "traps": [
+      "Section 97 covers termination by either side, and section 98 sets what happens to the payments."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 97",
@@ -1768,9 +2006,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 98",
@@ -1784,9 +2024,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99",
@@ -1801,9 +2043,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A charge that is a percentage of the price regardless of cost is open to challenge. Get the breakdown in writing."
+    "traps": [
+      "A charge that is a percentage of the price regardless of cost is open to challenge. Get the breakdown in writing."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99A",
@@ -1817,9 +2062,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99B",
@@ -1835,9 +2082,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Excluded cards include those supplied as a bonus or reward, donated to a charity, and cards for a single good or service."
+    "traps": [
+      "Excluded cards include those supplied as a bonus or reward, donated to a charity, and cards for a single good or service."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99C",
@@ -1851,9 +2101,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99D",
@@ -1869,9 +2121,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A fee for replacing a lost card is still allowed."
+    "traps": [
+      "A fee for replacing a lost card is still allowed."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99E",
@@ -1885,9 +2140,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99F",
@@ -1901,9 +2158,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 99G",
@@ -1917,9 +2176,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 100",
@@ -1935,9 +2196,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "It can be electronic. Keep it, because it is the first thing Consumer Protection and the court will ask for."
+    "traps": [
+      "It can be electronic. Keep it, because it is the first thing Consumer Protection and the court will ask for."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 101",
@@ -1952,9 +2216,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 102",
@@ -1968,9 +2234,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 103",
@@ -1984,9 +2252,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 104",
@@ -2000,9 +2270,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 106",
@@ -2018,9 +2290,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 107",
@@ -2036,9 +2310,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 108",
@@ -2052,9 +2328,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 108A",
@@ -2068,9 +2346,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 109",
@@ -2084,9 +2364,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 110",
@@ -2100,9 +2382,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 111",
@@ -2116,9 +2400,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 112",
@@ -2132,9 +2418,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 113",
@@ -2148,9 +2436,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 114",
@@ -2164,9 +2454,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 115",
@@ -2180,9 +2472,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 116",
@@ -2196,9 +2490,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 117",
@@ -2212,9 +2508,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 118",
@@ -2229,9 +2527,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 119",
@@ -2245,9 +2545,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 122",
@@ -2263,9 +2565,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 123",
@@ -2279,9 +2583,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 124",
@@ -2295,9 +2601,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 125",
@@ -2311,9 +2619,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 126",
@@ -2327,9 +2637,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 127",
@@ -2344,9 +2656,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 128",
@@ -2360,9 +2674,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 129",
@@ -2376,9 +2692,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 130",
@@ -2392,9 +2710,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 131",
@@ -2409,9 +2729,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 132",
@@ -2425,9 +2747,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 132A",
@@ -2441,9 +2765,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 133",
@@ -2457,9 +2783,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 134",
@@ -2473,9 +2801,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 136",
@@ -2490,9 +2820,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 137",
@@ -2506,9 +2838,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 137B",
@@ -2522,9 +2856,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 138",
@@ -2538,9 +2874,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 139",
@@ -2554,9 +2892,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 140",
@@ -2570,9 +2910,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 141",
@@ -2586,9 +2928,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 142",
@@ -2602,9 +2946,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 143",
@@ -2618,9 +2964,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 144",
@@ -2634,9 +2982,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 145",
@@ -2650,9 +3000,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 146",
@@ -2666,9 +3018,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 147",
@@ -2682,9 +3036,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 148",
@@ -2698,9 +3054,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 149",
@@ -2714,9 +3072,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 150",
@@ -2730,9 +3090,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 151",
@@ -2747,9 +3109,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 152",
@@ -2763,9 +3127,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 153",
@@ -2779,9 +3145,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 154",
@@ -2795,9 +3163,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 155",
@@ -2811,9 +3181,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 156",
@@ -2827,9 +3199,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 157",
@@ -2844,9 +3218,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 158",
@@ -2860,9 +3236,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 159",
@@ -2876,9 +3254,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 160",
@@ -2892,9 +3272,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 161",
@@ -2908,9 +3290,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 162",
@@ -2924,9 +3308,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 163",
@@ -2940,9 +3326,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 164",
@@ -2956,9 +3344,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 165",
@@ -2973,9 +3363,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 166",
@@ -2989,9 +3381,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 167",
@@ -3006,9 +3400,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 168",
@@ -3022,9 +3418,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 169",
@@ -3039,9 +3437,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 170",
@@ -3055,9 +3455,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 171",
@@ -3071,9 +3473,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 172",
@@ -3087,9 +3491,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 173",
@@ -3103,9 +3509,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 174",
@@ -3119,9 +3527,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 175",
@@ -3135,9 +3545,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 176",
@@ -3151,9 +3563,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 177",
@@ -3167,9 +3581,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 178",
@@ -3183,9 +3599,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 179",
@@ -3200,9 +3618,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 180",
@@ -3216,9 +3636,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 181",
@@ -3232,9 +3654,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 182",
@@ -3248,9 +3672,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 183",
@@ -3264,9 +3690,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 184",
@@ -3280,9 +3708,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 185",
@@ -3296,9 +3726,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 186",
@@ -3312,9 +3744,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 187",
@@ -3328,9 +3762,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 188",
@@ -3345,9 +3781,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 189",
@@ -3361,9 +3799,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 190",
@@ -3377,9 +3817,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 191",
@@ -3393,9 +3835,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 191A",
@@ -3410,9 +3854,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 191B",
@@ -3426,9 +3872,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 191C",
@@ -3443,9 +3891,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 191D",
@@ -3459,9 +3909,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 191E",
@@ -3475,9 +3927,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 192",
@@ -3492,9 +3946,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 193",
@@ -3508,9 +3964,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 194",
@@ -3525,9 +3983,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 195",
@@ -3541,9 +4001,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 196",
@@ -3557,9 +4019,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 197",
@@ -3573,9 +4037,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 198",
@@ -3589,9 +4055,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 199",
@@ -3606,9 +4074,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 200",
@@ -3622,9 +4092,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 201",
@@ -3638,9 +4110,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 202",
@@ -3654,9 +4128,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 203",
@@ -3671,9 +4147,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 204",
@@ -3687,9 +4165,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 205",
@@ -3703,9 +4183,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 206",
@@ -3720,9 +4202,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 207",
@@ -3736,9 +4220,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 208",
@@ -3752,9 +4238,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 209",
@@ -3768,9 +4256,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 210",
@@ -3784,9 +4274,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 211",
@@ -3800,9 +4292,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 212",
@@ -3817,9 +4311,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 213",
@@ -3833,9 +4329,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 214",
@@ -3849,9 +4347,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 215",
@@ -3865,9 +4365,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 216",
@@ -3881,9 +4383,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 217",
@@ -3897,9 +4401,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 218",
@@ -3913,9 +4419,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 219",
@@ -3929,9 +4437,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 220",
@@ -3945,9 +4455,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 221",
@@ -3961,9 +4473,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 222",
@@ -3977,9 +4491,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 223",
@@ -3993,9 +4509,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 224",
@@ -4011,9 +4529,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "For an individual the cap is $2,500,000. Penalties go to the Commonwealth, so also sue for your own loss."
+    "traps": [
+      "For an individual the cap is $2,500,000. Penalties go to the Commonwealth, so also sue for your own loss."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 225",
@@ -4027,9 +4548,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 226",
@@ -4043,9 +4566,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 227",
@@ -4059,9 +4584,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 228",
@@ -4075,9 +4602,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 229",
@@ -4091,9 +4620,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 230",
@@ -4107,9 +4638,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 232",
@@ -4124,9 +4657,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 233",
@@ -4140,9 +4675,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 234",
@@ -4156,9 +4693,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 235",
@@ -4172,9 +4711,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 236",
@@ -4189,9 +4730,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 237",
@@ -4206,9 +4749,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 238",
@@ -4222,9 +4767,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 239",
@@ -4238,9 +4785,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 240",
@@ -4254,9 +4803,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 241",
@@ -4270,9 +4821,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 243",
@@ -4286,9 +4839,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 243A",
@@ -4302,9 +4857,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 243B",
@@ -4318,9 +4875,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 245",
@@ -4334,9 +4893,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 246",
@@ -4350,9 +4911,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 247",
@@ -4366,9 +4929,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 248",
@@ -4382,9 +4947,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 249",
@@ -4398,9 +4965,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 250",
@@ -4414,9 +4983,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 251",
@@ -4430,9 +5001,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 252",
@@ -4446,9 +5019,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 253",
@@ -4462,9 +5037,11 @@
     "wear": "Bring the court papers and the regulator's notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 254",
@@ -4478,9 +5055,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 255",
@@ -4494,9 +5073,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 258",
@@ -4510,9 +5091,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 259",
@@ -4529,9 +5112,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The seller cannot insist on repair instead. If the failure is minor, section 259(2) applies and the seller chooses how to fix it."
+    "traps": [
+      "The seller cannot insist on repair instead. If the failure is minor, section 259(2) applies and the seller chooses how to fix it."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 260",
@@ -4547,9 +5133,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Repeated failed repairs point to a major failure. Keep every repair docket."
+    "traps": [
+      "Repeated failed repairs point to a major failure. Keep every repair docket."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 261",
@@ -4565,9 +5154,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "If the seller refuses or takes too long, you may have it remedied elsewhere and recover the cost, or reject the goods."
+    "traps": [
+      "If the seller refuses or takes too long, you may have it remedied elsewhere and recover the cost, or reject the goods."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 262",
@@ -4583,9 +5175,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The rejection period runs from supply and depends on the goods. A fault appearing much later may be wear and tear."
+    "traps": [
+      "The rejection period runs from supply and depends on the goods. A fault appearing much later may be wear and tear."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 263",
@@ -4601,9 +5196,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "You must return the goods unless that is impossible or too costly, and must not damage them further."
+    "traps": [
+      "You must return the goods unless that is impossible or too costly, and must not damage them further."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 264",
@@ -4618,9 +5216,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 265",
@@ -4634,9 +5234,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 266",
@@ -4650,9 +5252,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 267",
@@ -4669,9 +5273,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Section 268 sets the major failure test for services, and section 269 lets you terminate the contract."
+    "traps": [
+      "Section 268 sets the major failure test for services, and section 269 lets you terminate the contract."
+    ]
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 268",
@@ -4686,9 +5293,11 @@
     "wear": "Bring the advertisement, the contract and any messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 269",
@@ -4703,9 +5312,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 270",
@@ -4719,9 +5330,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 271",
@@ -4736,9 +5349,11 @@
     "wear": "Bring the receipt, the goods and any photos.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 272",
@@ -4752,9 +5367,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 273",
@@ -4768,9 +5385,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 274",
@@ -4784,9 +5403,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 275",
@@ -4800,9 +5421,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 276",
@@ -4816,9 +5439,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 276A",
@@ -4832,9 +5457,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 277",
@@ -4848,9 +5475,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 278",
@@ -4864,9 +5493,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 279",
@@ -4880,9 +5511,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 280",
@@ -4896,9 +5529,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 281",
@@ -4912,9 +5547,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 282",
@@ -4928,9 +5565,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 283",
@@ -4944,9 +5583,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 284",
@@ -4960,9 +5601,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 285",
@@ -4976,9 +5619,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 286",
@@ -4992,9 +5637,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "acl",
     "s": "s 287",
@@ -5008,9 +5655,11 @@
     "wear": "Bring the contract, the receipt and any emails.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147475.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "consumer",
     "c": "fta",
     "s": "s 19",
@@ -5025,6 +5674,8 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146804.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Complaints go to Consumer Protection WA on 1300 30 40 54, or to the Magistrates Court. The ACL (WA) is its own instrument, not a schedule to the Fair Trading Act."
+    "traps": [
+      "Complaints go to Consumer Protection WA on 1300 30 40 54, or to the Magistrates Court. The ACL (WA) is its own instrument, not a schedule to the Fair Trading Act."
+    ]
   }
 ]

@@ -1,5 +1,6 @@
 [
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 3",
@@ -15,9 +16,11 @@
     "wear": "Bring the tenancy agreement, the rent receipts and photos of the place.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 11A",
@@ -32,9 +35,11 @@
     "wear": "Bring the document and the disclosure record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 11H",
@@ -49,9 +54,11 @@
     "wear": "Bring the application and the information given.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 16",
@@ -66,9 +73,11 @@
     "wear": "Bring the order and the breach record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 19",
@@ -83,9 +92,11 @@
     "wear": "Bring the summons and the court record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 22",
@@ -100,9 +111,11 @@
     "wear": "Bring the authority and the application.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 26B",
@@ -118,9 +131,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A representative entity such as a tenants advice service can trigger it too. The test is your reasonable belief plus the court's view that retaliation was likely, not proof of motive."
+    "traps": [
+      "A representative entity such as a tenants advice service can trigger it too. The test is your reasonable belief plus the court's view that retaliation was likely, not proof of motive."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 27",
@@ -135,9 +151,11 @@
     "wear": "Bring the receipt and the agreement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 27A",
@@ -152,9 +170,11 @@
     "wear": "Bring the agreement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 27AA",
@@ -170,9 +190,11 @@
     "wear": "Bring the advertisement and the offer.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 27B",
@@ -187,9 +209,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Ask for it in writing before you sign anything."
+    "traps": [
+      "Ask for it in writing before you sign anything."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 27C",
@@ -205,9 +230,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The condition report is the main evidence at a bond dispute. Return your copy with comments within 7 days."
+    "traps": [
+      "The condition report is the main evidence at a bond dispute. Return your copy with comments within 7 days."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 28",
@@ -221,9 +249,11 @@
     "wear": "Bring the receipts and the agreement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 29",
@@ -239,9 +269,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Always get a receipt and keep the bond form. A pet bond is capped separately."
+    "traps": [
+      "Always get a receipt and keep the bond form. A pet bond is capped separately."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 30",
@@ -257,9 +290,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Notice that does not comply buys you time. Rent cannot go up mid fixed term unless the agreement allows it."
+    "traps": [
+      "Notice that does not comply buys you time. Rent cannot go up mid fixed term unless the agreement allows it."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 32",
@@ -274,9 +310,11 @@
     "wear": "Bring the increase notice and comparable listings.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 33",
@@ -291,9 +329,11 @@
     "wear": "Bring the payment record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 34",
@@ -308,9 +348,11 @@
     "wear": "Bring the rent records.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 35",
@@ -324,9 +366,11 @@
     "wear": "Bring the cheque and the agreement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 42",
@@ -342,9 +386,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Report faults in writing and keep the messages."
+    "traps": [
+      "Report faults in writing and keep the messages."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 43",
@@ -360,9 +407,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The Act sets 24 and 48 hour periods for prescribed urgent items. If the landlord does not act you may arrange it and claim the cost."
+    "traps": [
+      "The Act sets 24 and 48 hour periods for prescribed urgent items. If the landlord does not act you may arrange it and claim the cost."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 44",
@@ -377,9 +427,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Quiet enjoyment does not mean silence. It means non-interference."
+    "traps": [
+      "Quiet enjoyment does not mean silence. It means non-interference."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 45",
@@ -395,9 +448,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A broken lock is a repair, not a tenant cost."
+    "traps": [
+      "A broken lock is a repair, not a tenant cost."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 46",
@@ -413,9 +469,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Emergency entry needs no notice. A sales inspection is a different category with its own rules."
+    "traps": [
+      "Emergency entry needs no notice. A sales inspection is a different category with its own rules."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 50A",
@@ -431,9 +490,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A refusal must be in writing and on prescribed grounds, and can be challenged."
+    "traps": [
+      "A refusal must be in writing and on prescribed grounds, and can be challenged."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 51",
@@ -448,9 +510,11 @@
     "wear": "Bring the agreement and the correspondence.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 52",
@@ -465,9 +529,11 @@
     "wear": "Bring the rent record and the bond record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 53",
@@ -482,9 +548,11 @@
     "wear": "Bring the agreement and the messages.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 54",
@@ -499,9 +567,11 @@
     "wear": "Bring the agreement and the dates.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 56",
@@ -516,9 +586,11 @@
     "wear": "Bring the advertisement and the refusal.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 56A",
@@ -533,9 +605,11 @@
     "wear": "Bring the advertisement and the refusal.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 57",
@@ -550,9 +624,11 @@
     "wear": "Bring the agreement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 59E",
@@ -567,9 +643,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Penalty applies. Changing the locks on a tenant is the usual example."
+    "traps": [
+      "Penalty applies. Changing the locks on a tenant is the usual example."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 59F",
@@ -584,9 +663,11 @@
     "wear": "Bring the photos and the consent record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 62",
@@ -603,9 +684,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "If you fix the breach inside the 14 days the notice falls away."
+    "traps": [
+      "If you fix the breach inside the 14 days the notice falls away."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 63",
@@ -621,9 +705,11 @@
     "wear": "Bring the sale contract and the notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 64",
@@ -639,9 +725,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A no-ground notice cannot be given during a fixed term."
+    "traps": [
+      "A no-ground notice cannot be given during a fixed term."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 68",
@@ -657,9 +746,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Breaking a fixed term early can still expose you to reletting costs and rent to the end of the term."
+    "traps": [
+      "Breaking a fixed term early can still expose you to reletting costs and rent to the end of the term."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 70A",
@@ -675,9 +767,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Without a notice 30 days before the end, it rolls into a periodic tenancy on the same terms."
+    "traps": [
+      "Without a notice 30 days before the end, it rolls into a periodic tenancy on the same terms."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 71",
@@ -694,9 +789,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The court can refuse the order if the notice was retaliatory or if you have fixed the breach."
+    "traps": [
+      "The court can refuse the order if the notice was retaliatory or if you have fixed the breach."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 71(4)",
@@ -712,9 +810,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "This sits on the possession application, not on s 26B. Section 71(3)(b)(i) also lets the court refuse the termination order outright."
+    "traps": [
+      "This sits on the possession application, not on s 26B. Section 71(3)(b)(i) also lets the court refuse the termination order outright."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 71AB",
@@ -730,9 +831,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Accepted documents include an FVRO, a Family Court injunction, a prosecution notice, or a report from a prescribed professional."
+    "traps": [
+      "Accepted documents include an FVRO, a Family Court injunction, a prosecution notice, or a report from a prescribed professional."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 79",
@@ -747,9 +851,11 @@
     "wear": "Bring the photos and the notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 80",
@@ -765,9 +871,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Penalty $20,000. A landlord changing the locks without an order is committing an offence."
+    "traps": [
+      "Penalty $20,000. A landlord changing the locks without an order is committing an offence."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 80A",
@@ -782,9 +891,11 @@
     "wear": "Bring the photos and the notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 81C",
@@ -799,9 +910,11 @@
     "wear": "Bring the application and the agreement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82",
@@ -816,9 +929,11 @@
     "wear": "Bring the agreement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82C",
@@ -833,9 +948,11 @@
     "wear": "Bring the application and the notice.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82D",
@@ -850,9 +967,11 @@
     "wear": "Bring the application and the database record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82E",
@@ -869,9 +988,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "You must be given 14 days to dispute before listing. Listings drop off after 3 years."
+    "traps": [
+      "You must be given 14 days to dispute before listing. Listings drop off after 3 years."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82F",
@@ -886,9 +1008,11 @@
     "wear": "Bring the listing and the correspondence.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82G",
@@ -903,9 +1027,11 @@
     "wear": "Bring the listing and the correction.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82H",
@@ -920,9 +1046,11 @@
     "wear": "Bring the notice and the listing.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82I",
@@ -937,9 +1065,11 @@
     "wear": "Bring the request.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 82K",
@@ -953,9 +1083,11 @@
     "wear": "Bring the listing record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 93",
@@ -970,9 +1102,11 @@
     "wear": "Bring the bond record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 95",
@@ -986,9 +1120,11 @@
     "wear": "Bring the requirement and the response.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 96",
@@ -1003,9 +1139,11 @@
     "wear": "Bring the application or order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 99",
@@ -1021,9 +1159,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Commencement here means the day section 25 of the 2024 amendment commenced, which was 29 July 2024. A renewal or extension after that date resets you into the new rule."
+    "traps": [
+      "Commencement here means the day section 25 of the 2024 amendment commenced, which was 29 July 2024. A renewal or extension after that date resets you into the new rule."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 100",
@@ -1039,9 +1180,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Void means you keep paying the old rent. A landlord who wants the increase must give fresh compliant notice."
+    "traps": [
+      "Void means you keep paying the old rent. A landlord who wants the increase must give fresh compliant notice."
+    ]
   },
   {
+    "j": "WA",
     "a": "tenancy",
     "c": "rta1987",
     "s": "s 101",
@@ -1056,6 +1200,8 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Part 5A puts bond release decisions with the Commissioner. A dispute started before the change stays on the old track."
+    "traps": [
+      "Part 5A puts bond release decisions with the Commissioner. A dispute started before the change stays on the old track."
+    ]
   }
 ]

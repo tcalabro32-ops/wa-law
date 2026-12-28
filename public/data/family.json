@@ -1,5 +1,6 @@
 [
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 5",
@@ -15,9 +16,11 @@
       "family order"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 5A",
@@ -35,9 +38,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The 2024 amendment added or pattern of behaviour, so a course of conduct counts even where no single act does."
+    "traps": [
+      "The 2024 amendment added or pattern of behaviour, so a course of conduct counts even where no single act does."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 6",
@@ -51,9 +57,11 @@
     "wear": "No papers needed.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 7",
@@ -67,9 +75,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 7A",
@@ -83,9 +93,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 8",
@@ -100,9 +112,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10",
@@ -116,9 +130,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10C",
@@ -132,9 +148,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10D",
@@ -152,9 +170,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "One incident can be enough if the court is satisfied of the risk. The old name still appears in older documents and court lists."
+    "traps": [
+      "One incident can be enough if the court is satisfied of the risk. The old name still appears in older documents and court lists."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10E",
@@ -169,9 +190,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10G",
@@ -187,9 +210,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "These apply automatically, without the court spelling them out. Breach is a criminal offence."
+    "traps": [
+      "These apply automatically, without the court spelling them out. Breach is a criminal offence."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10K",
@@ -203,9 +229,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10L",
@@ -220,9 +248,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10M",
@@ -237,9 +267,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10N",
@@ -254,9 +286,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10S",
@@ -270,9 +304,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10T",
@@ -286,9 +322,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10U",
@@ -302,9 +340,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10W",
@@ -319,9 +359,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10X",
@@ -336,9 +378,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 10Y",
@@ -353,9 +397,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 11",
@@ -369,9 +415,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 11A",
@@ -385,9 +433,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 13",
@@ -401,9 +451,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 14",
@@ -419,9 +471,11 @@
       "firearms order"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 14A",
@@ -435,9 +489,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 16",
@@ -455,9 +511,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "A breach does not end the order."
+    "traps": [
+      "A breach does not end the order."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 16A",
@@ -471,9 +530,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 16B",
@@ -487,9 +548,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 19",
@@ -503,9 +566,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 20",
@@ -519,9 +584,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 23",
@@ -535,9 +602,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 24",
@@ -551,9 +620,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 24A",
@@ -570,9 +641,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Applications go to the Magistrates Court."
+    "traps": [
+      "Applications go to the Magistrates Court."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 25",
@@ -586,9 +660,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 29",
@@ -603,9 +679,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 30",
@@ -619,9 +697,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 30A",
@@ -639,9 +719,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "It buys time to apply for an FVRO."
+    "traps": [
+      "It buys time to apply for an FVRO."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 30C",
@@ -655,9 +738,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 30D",
@@ -671,9 +756,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 30E",
@@ -688,9 +775,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 30F",
@@ -704,9 +793,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 30H",
@@ -720,9 +811,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 32",
@@ -736,9 +829,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 33",
@@ -752,9 +847,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 34",
@@ -768,9 +865,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 36",
@@ -784,9 +883,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 37",
@@ -803,9 +904,11 @@
       "duration"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 38",
@@ -819,9 +922,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 41",
@@ -838,9 +943,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Read the conditions before agreeing."
+    "traps": [
+      "Read the conditions before agreeing."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 42",
@@ -854,9 +962,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 43",
@@ -871,9 +981,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 44",
@@ -887,9 +999,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 44C",
@@ -903,9 +1017,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 45",
@@ -919,9 +1035,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 45A",
@@ -935,9 +1053,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 48A",
@@ -951,9 +1071,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 49A",
@@ -967,9 +1089,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 49C",
@@ -983,9 +1107,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 49D",
@@ -1002,9 +1128,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Mutual orders are gone from the Act, so a conference is now how overlapping claims get narrowed."
+    "traps": [
+      "Mutual orders are gone from the Act, so a conference is now how overlapping claims get narrowed."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 50",
@@ -1018,9 +1147,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 50A",
@@ -1034,9 +1165,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 50C",
@@ -1051,9 +1184,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 53",
@@ -1067,9 +1202,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 53D",
@@ -1084,9 +1221,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 53E",
@@ -1101,9 +1240,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 53G",
@@ -1117,9 +1258,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 54",
@@ -1134,9 +1277,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 55",
@@ -1153,9 +1298,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Service is what makes a breach chargeable."
+    "traps": [
+      "Service is what makes a breach chargeable."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 57",
@@ -1169,9 +1317,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 58",
@@ -1185,9 +1335,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 59",
@@ -1201,9 +1353,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 60",
@@ -1217,9 +1371,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 61",
@@ -1237,9 +1393,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Report every breach and keep the police reference."
+    "traps": [
+      "Report every breach and keep the police reference."
+    ]
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 61A",
@@ -1255,9 +1414,11 @@
       "repeat breach"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 61B",
@@ -1271,9 +1432,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 61C",
@@ -1287,9 +1450,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 62",
@@ -1303,9 +1468,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 62A",
@@ -1319,9 +1486,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 62B",
@@ -1336,9 +1505,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 62C",
@@ -1352,9 +1523,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 62F",
@@ -1369,9 +1542,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 63",
@@ -1385,9 +1560,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 63A",
@@ -1401,9 +1578,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 63C",
@@ -1417,9 +1596,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 65",
@@ -1434,9 +1615,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 66",
@@ -1450,9 +1633,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 68",
@@ -1466,9 +1651,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 69",
@@ -1482,9 +1669,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 70",
@@ -1498,9 +1687,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 71",
@@ -1515,9 +1706,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 74A",
@@ -1531,9 +1724,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 74B",
@@ -1547,9 +1742,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 75",
@@ -1563,9 +1760,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 76",
@@ -1579,9 +1778,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 77",
@@ -1595,9 +1796,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 79A",
@@ -1611,9 +1814,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 79B",
@@ -1627,9 +1832,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 79C",
@@ -1643,9 +1850,11 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "family",
     "c": "roa",
     "s": "s 79D",
@@ -1659,6 +1868,7 @@
     "wear": "Bring the existing order, the application and any police reference.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1817.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   }
 ]

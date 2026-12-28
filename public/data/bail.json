@@ -1,5 +1,6 @@
 [
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 5",
@@ -14,9 +15,11 @@
     "wear": "Bring the bail papers and the charge.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 6",
@@ -33,9 +36,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The officer can release on bail or hold you for court. A refusal at the station is not the end of it."
+    "traps": [
+      "The officer can release on bail or hold you for court. A refusal at the station is not the end of it."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 6A",
@@ -50,9 +56,11 @@
     "wear": "Bring the notice or summons you were given.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7",
@@ -68,9 +76,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "This is why a silent accused still gets a bail decision."
+    "traps": [
+      "This is why a silent accused still gets a bail decision."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7A",
@@ -85,9 +96,11 @@
     "wear": "Bring the notice of the appearance.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7B",
@@ -102,9 +115,11 @@
     "wear": "Bring the charge, any judge's decision and any new material.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7C",
@@ -118,9 +133,11 @@
     "wear": "Bring the charge and any Children's Court papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7D",
@@ -135,9 +152,11 @@
     "wear": "Bring the previous bail decision and any new facts.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7E",
@@ -153,9 +172,11 @@
     "wear": "Bring the bail papers and the trial dates.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 8",
@@ -170,9 +191,11 @@
     "wear": "Bring the bail papers and the form.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 9",
@@ -187,9 +210,11 @@
     "wear": "Bring the charge and any information still needed.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 11",
@@ -205,9 +230,11 @@
     "wear": "Bring the bail papers and the certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 12",
@@ -221,9 +248,11 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 13",
@@ -238,9 +267,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Home detention and electronic monitoring conditions can only be imposed by a judicial officer."
+    "traps": [
+      "Home detention and electronic monitoring conditions can only be imposed by a judicial officer."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 14",
@@ -255,9 +287,11 @@
     "wear": "Bring the bail decision and any application.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 15",
@@ -271,9 +305,11 @@
     "wear": "Bring the charge and the bail decision.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16",
@@ -289,9 +325,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "There is also no bail before the court where the warrant was issued for absconding, or for an offence against s 51."
+    "traps": [
+      "There is also no bail before the court where the warrant was issued for absconding, or for an offence against s 51."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16A",
@@ -307,9 +346,11 @@
     "wear": "Bring the charge and the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16B",
@@ -324,9 +365,11 @@
     "wear": "Bring the charge and the terrorism link.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 17",
@@ -342,9 +385,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Reporting, curfew, residence and no-contact are the common ones. They can be varied on application."
+    "traps": [
+      "Reporting, curfew, residence and no-contact are the common ones. They can be varied on application."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 17AA",
@@ -358,9 +404,11 @@
     "wear": "Bring the bail papers and the order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 20",
@@ -378,9 +426,11 @@
       "in camera"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 22",
@@ -394,9 +444,11 @@
     "wear": "Bring the bail papers and any documents.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 23",
@@ -410,9 +462,11 @@
     "wear": "Bring the form if you have it.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 25",
@@ -426,9 +480,11 @@
     "wear": "Bring the bail papers and the statement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 28",
@@ -444,9 +500,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Breaching the undertaking is the offence, not breaching bail in the abstract."
+    "traps": [
+      "Breaching the undertaking is the offence, not breaching bail in the abstract."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 29",
@@ -460,9 +519,11 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 31",
@@ -477,9 +538,11 @@
     "wear": "Bring the undertaking and the listing.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 31A",
@@ -494,9 +557,11 @@
     "wear": "Bring the undertaking and the amendment.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 33",
@@ -511,9 +576,11 @@
     "wear": "Bring the bail papers and the order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 34",
@@ -527,9 +594,11 @@
     "wear": "Bring the undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 35",
@@ -543,9 +612,11 @@
     "wear": "Bring the surety undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 36",
@@ -559,9 +630,11 @@
     "wear": "Bring the surety undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 37",
@@ -577,9 +650,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The declaration must be completed before approval. A surety who was not told can argue the forfeiture."
+    "traps": [
+      "The declaration must be completed before approval. A surety who was not told can argue the forfeiture."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 38",
@@ -593,9 +669,11 @@
     "wear": "Bring the surety's financial details.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 39",
@@ -609,9 +687,11 @@
     "wear": "Bring the surety's details and references.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 46",
@@ -627,9 +707,11 @@
     "wear": "Bring the surety undertaking and the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 48",
@@ -644,9 +726,11 @@
     "wear": "Bring the surety undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 49",
@@ -661,9 +745,11 @@
     "wear": "Bring the surety undertaking and the non-appearance record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 50",
@@ -680,9 +766,11 @@
       "indemnifying a surety"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 51",
@@ -701,9 +789,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The costs of finding and arresting you can be added. A reasonable cause, such as an ambulance, is a defence."
+    "traps": [
+      "The costs of finding and arresting you can be added. A reasonable cause, such as an ambulance, is a defence."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 54",
@@ -720,9 +811,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "You are entitled to be heard. Bring the reason for the breach."
+    "traps": [
+      "You are entitled to be heard. Bring the reason for the breach."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 55",
@@ -737,9 +831,11 @@
     "wear": "Bring the bail papers and the show cause record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 57",
@@ -754,9 +850,11 @@
     "wear": "Bring the undertaking and the conviction.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 58",
@@ -771,9 +869,11 @@
     "wear": "Bring the undertaking and the arrest record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 59A",
@@ -788,9 +888,11 @@
     "wear": "Bring the notice and the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 59B",
@@ -808,9 +910,12 @@
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Hand yourself in. A surrender is treated far better than an arrest."
+    "traps": [
+      "Hand yourself in. A surrender is treated far better than an arrest."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 60",
@@ -827,9 +932,11 @@
       "change of address"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 61",
@@ -846,9 +953,11 @@
       "failure to bring before court"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 62",
@@ -865,9 +974,11 @@
       "false information"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 64",
@@ -881,9 +992,11 @@
     "wear": "Bring the certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 65",
@@ -897,9 +1010,11 @@
     "wear": "Bring the undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 1A",
@@ -915,9 +1030,11 @@
       "definitions"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 1",
@@ -933,9 +1050,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The presumption of bail is not in s 6. Section 6 is only the arresting officer's duty. The test is in Schedule 1."
+    "traps": [
+      "The presumption of bail is not in s 6. Section 6 is only the arresting officer's duty. The test is in Schedule 1."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 2",
@@ -952,9 +1072,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "It is subject to the clauses on serious offences and to a responsible person undertaking."
+    "traps": [
+      "It is subject to the clauses on serious offences and to a responsible person undertaking."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3",
@@ -968,9 +1091,11 @@
     "wear": "Bring the bail papers and the record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3AA",
@@ -985,9 +1110,11 @@
     "wear": "Bring the bail papers and the child victim's details.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3AB",
@@ -1001,9 +1128,11 @@
     "wear": "Bring the bail papers and the prosecutor's information.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3A",
@@ -1020,9 +1149,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "This is the clause that keeps people in. Ordinary hardship is not exceptional."
+    "traps": [
+      "This is the clause that keeps people in. Ordinary hardship is not exceptional."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3B",
@@ -1037,9 +1169,11 @@
     "wear": "Bring the protective order and any breach record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3C",
@@ -1055,9 +1189,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "The same formula applies to high risk serious offenders, terrorism-linked accused, and repeat family violence offenders."
+    "traps": [
+      "The same formula applies to high risk serious offenders, terrorism-linked accused, and repeat family violence offenders."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3D",
@@ -1072,9 +1209,11 @@
     "wear": "Bring the supervision order and the breach record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3E",
@@ -1089,9 +1228,11 @@
     "wear": "Bring the charge and the control order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3F",
@@ -1108,9 +1249,12 @@
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
     "ver": "VERIFIED",
-    "tr": "Where the accused is already bound by an FVRO for a category A offence, a justice cannot grant bail. It must be a judicial officer."
+    "traps": [
+      "Where the accused is already bound by an FVRO for a category A offence, a justice cannot grant bail. It must be a judicial officer."
+    ]
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3G",
@@ -1125,9 +1269,11 @@
     "wear": "Bring the FVRO and the charge.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 5",
@@ -1141,9 +1287,11 @@
     "wear": "Bring the appeal papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 6",
@@ -1157,9 +1305,11 @@
     "wear": "Bring the order and the breach.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 7",
@@ -1174,9 +1324,11 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 8",
@@ -1192,9 +1344,11 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 9",
@@ -1208,9 +1362,11 @@
     "wear": "No papers needed.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 1",
@@ -1224,9 +1380,11 @@
     "wear": "Bring the bail papers and the proposed conditions.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 2",
@@ -1240,9 +1398,11 @@
     "wear": "Bring the bail papers and the proposed conditions.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 3",
@@ -1257,9 +1417,11 @@
     "wear": "Bring the community corrections report and the address.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   },
   {
+    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt E cl 1",
@@ -1274,6 +1436,7 @@
     "wear": "Bring the bail papers and the monitoring order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "VERIFIED"
+    "ver": "VERIFIED",
+    "traps": []
   }
 ]
