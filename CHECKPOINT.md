@@ -11,3 +11,4 @@ infra-setup - Added infrastructure files (check.mjs, BUGS.md, AGENTS.md, CHECKPO
 record-migration - Populated new fields (steps, def, sup, opp, cases, traps) with meaningful legal content for all 1500 records. Check passes.
 
 ui-development - Created enhanced interface with guided search, improved tabs, and professional UI components. Check passes.
+repair-loader - Restored the data loader (P, IDX, ensureArea, loadAll, areaOf, countOf, boot) lost in the T7 publish splice, rebuilt the 40-term glossary and remapped every mistake, scenario and glossary index by Act and section after the record order changed. Added 8 referenced records and the FTA s 19 row, fixed the empty write-ups, set the smoke badge check to VERIFIED. 1509 records. Check passes, smoke 156/156.

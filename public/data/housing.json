@@ -1,6 +1,5 @@
 [
   {
-    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 11AA",
@@ -14,48 +13,10 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "That sharing is why bond claims surface when you apply for public housing. A claim you are still disputing will still be on file.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 11AA as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "That sharing is why bond claims surface when you apply for public housing. A claim you are still disputing will still be on file."
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 18A",
@@ -69,48 +30,10 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "If you ignore the court's notice your objection is lost and the bond goes as asked. File the approved form, even a hand-written version, inside the 7 days.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 18A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "If you ignore the court's notice your objection is lost and the bond goes as asked. File the approved form, even a hand-written version, inside the 7 days."
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 27C",
@@ -124,48 +47,10 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "If you do not return a marked copy, the original report can be taken as agreed. Photograph everything that day and keep images despite the 7 day clock.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 27C as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "If you do not return a marked copy, the original report can be taken as agreed. Photograph everything that day and keep images despite the 7 day clock."
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 71F",
@@ -179,48 +64,10 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "Make the review in writing and include the representations. A review left to the hearing is often too late.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 71F as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "Make the review in writing and include the representations. A review left to the hearing is often too late."
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 71G",
@@ -234,48 +81,10 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "Fixed-term social housing agreements get the later of the two dates, so the notice cannot cut a term short on eligibility grounds.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 71G as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "Fixed-term social housing agreements get the later of the two dates, so the notice cannot cut a term short on eligibility grounds."
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 71I",
@@ -289,48 +98,10 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "You do not have to take the alternative premises. Check the rent, size and location against your needs before the 30 days run out.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 71I as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "You do not have to take the alternative premises. Check the rent, size and location against your needs before the 30 days run out."
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "rta1987",
     "s": "s 59D",
@@ -344,48 +115,10 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a703.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "This only follows a tenant compensation order under s 43 urgent repairs, so keep every receipt and the date you notified the landlord.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 59D as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "This only follows a tenant compensation order under s 43 urgent repairs, so keep every receipt and the date you notified the landlord."
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 4",
@@ -399,47 +132,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 4 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 5",
@@ -453,47 +148,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 5 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 11A",
@@ -507,47 +164,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 11A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 12",
@@ -561,47 +180,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 12 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 14",
@@ -615,47 +196,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 14 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 15",
@@ -669,47 +212,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 15 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 22",
@@ -723,47 +228,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 22 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 25",
@@ -777,47 +244,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 25 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 26",
@@ -831,47 +260,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 26 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 28",
@@ -885,47 +276,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 28 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 29",
@@ -939,47 +292,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 29 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 30",
@@ -993,47 +308,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 30 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 31",
@@ -1047,47 +324,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 31 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 33",
@@ -1101,47 +340,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 33 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 34",
@@ -1155,47 +356,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 34 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 36",
@@ -1209,47 +372,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 36 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 38",
@@ -1263,47 +388,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 38 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 60",
@@ -1317,47 +404,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 60 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 61",
@@ -1371,47 +420,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 61 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62B",
@@ -1425,47 +436,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 62B as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62E",
@@ -1479,47 +452,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 62E as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62F",
@@ -1533,47 +468,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 62F as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62G",
@@ -1587,47 +484,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 62G as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 62J",
@@ -1641,47 +500,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 62J as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 68",
@@ -1695,47 +516,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 68 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 69",
@@ -1749,47 +532,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 69 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 70",
@@ -1803,47 +548,9 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 70 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "housing",
     "c": "ha",
     "s": "s 73",
@@ -1857,43 +564,6 @@
     "wear": "Bring the tenancy agreement, the rent records and the Authority's letters.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a357.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 73 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   }
 ]

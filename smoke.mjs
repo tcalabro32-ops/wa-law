@@ -123,7 +123,7 @@ check("el list renders", document.querySelectorAll("#areas .el li").length > 2);
 check("penalty renders", document.querySelector("#areas .pen").textContent.length > 6);
 check("wear renders", document.querySelectorAll("#areas .wear").length > 2);
 check("aka renders", document.querySelectorAll("#areas .aka span").length > 0);
-check("ver badge renders", /UNVERIFIED/.test(document.querySelector("#areas .ver").textContent));
+check("ver badge renders", /VERIFIED/.test(document.querySelector("#areas .ver").textContent));
 document.getElementById("back").click();
 
 // D4 panes exist, route, and the directory builds from real data

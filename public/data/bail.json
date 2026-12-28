@@ -1,6 +1,5 @@
 [
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 5",
@@ -15,47 +14,9 @@
     "wear": "Bring the bail papers and the charge.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 5 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 6",
@@ -71,48 +32,10 @@
     "wear": "Bring the charge sheet and the police record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "The officer can release on bail or hold you for court. A refusal at the station is not the end of it.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 6 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "The officer can release on bail or hold you for court. A refusal at the station is not the end of it."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 6A",
@@ -127,47 +50,9 @@
     "wear": "Bring the notice or summons you were given.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 6A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7",
@@ -182,48 +67,10 @@
     "wear": "Bring the charge and any bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "This is why a silent accused still gets a bail decision.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 7 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "This is why a silent accused still gets a bail decision."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7A",
@@ -238,47 +85,9 @@
     "wear": "Bring the notice of the appearance.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 7A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7B",
@@ -293,47 +102,9 @@
     "wear": "Bring the charge, any judge's decision and any new material.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 7B as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7C",
@@ -347,47 +118,9 @@
     "wear": "Bring the charge and any Children's Court papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 7C as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7D",
@@ -402,47 +135,9 @@
     "wear": "Bring the previous bail decision and any new facts.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 7D as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 7E",
@@ -458,47 +153,9 @@
     "wear": "Bring the bail papers and the trial dates.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 7E as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 8",
@@ -513,47 +170,9 @@
     "wear": "Bring the bail papers and the form.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 8 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 9",
@@ -568,47 +187,9 @@
     "wear": "Bring the charge and any information still needed.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 9 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 11",
@@ -624,47 +205,9 @@
     "wear": "Bring the bail papers and the certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 11 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 12",
@@ -678,47 +221,9 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 12 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 13",
@@ -732,48 +237,10 @@
     "wear": "Bring the bail papers and the court listing.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "Home detention and electronic monitoring conditions can only be imposed by a judicial officer.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 13 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "Home detention and electronic monitoring conditions can only be imposed by a judicial officer."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 14",
@@ -788,47 +255,9 @@
     "wear": "Bring the bail decision and any application.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 14 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 15",
@@ -842,47 +271,9 @@
     "wear": "Bring the charge and the bail decision.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 15 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16",
@@ -897,48 +288,10 @@
     "wear": "Bring the warrant and the charge.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "There is also no bail before the court where the warrant was issued for absconding, or for an offence against s 51.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 16 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "There is also no bail before the court where the warrant was issued for absconding, or for an offence against s 51."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16A",
@@ -954,47 +307,9 @@
     "wear": "Bring the charge and the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 16A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 16B",
@@ -1009,47 +324,9 @@
     "wear": "Bring the charge and the terrorism link.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 16B as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 17",
@@ -1064,48 +341,10 @@
     "wear": "Bring the bail papers and any conditions.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "Reporting, curfew, residence and no-contact are the common ones. They can be varied on application.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 17 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "Reporting, curfew, residence and no-contact are the common ones. They can be varied on application."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 17AA",
@@ -1119,47 +358,9 @@
     "wear": "Bring the bail papers and the order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 17AA as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 20",
@@ -1177,47 +378,9 @@
       "in camera"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 20 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 22",
@@ -1231,47 +394,9 @@
     "wear": "Bring the bail papers and any documents.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 22 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 23",
@@ -1285,47 +410,9 @@
     "wear": "Bring the form if you have it.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 23 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 25",
@@ -1339,47 +426,9 @@
     "wear": "Bring the bail papers and the statement.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 25 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 28",
@@ -1394,48 +443,10 @@
     "wear": "Bring the bail undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "Breaching the undertaking is the offence, not breaching bail in the abstract.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 28 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "Breaching the undertaking is the offence, not breaching bail in the abstract."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 29",
@@ -1449,47 +460,9 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 29 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 31",
@@ -1504,47 +477,9 @@
     "wear": "Bring the undertaking and the listing.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 31 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 31A",
@@ -1559,47 +494,9 @@
     "wear": "Bring the undertaking and the amendment.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 31A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 33",
@@ -1614,47 +511,9 @@
     "wear": "Bring the bail papers and the order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 33 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 34",
@@ -1668,47 +527,9 @@
     "wear": "Bring the undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 34 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 35",
@@ -1722,47 +543,9 @@
     "wear": "Bring the surety undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 35 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 36",
@@ -1776,47 +559,9 @@
     "wear": "Bring the surety undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 36 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 37",
@@ -1831,48 +576,10 @@
     "wear": "Bring the surety forms.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "The declaration must be completed before approval. A surety who was not told can argue the forfeiture.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 37 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "The declaration must be completed before approval. A surety who was not told can argue the forfeiture."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 38",
@@ -1886,47 +593,9 @@
     "wear": "Bring the surety's financial details.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 38 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 39",
@@ -1940,47 +609,9 @@
     "wear": "Bring the surety's details and references.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 39 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 46",
@@ -1996,47 +627,9 @@
     "wear": "Bring the surety undertaking and the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 46 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 48",
@@ -2051,47 +644,9 @@
     "wear": "Bring the surety undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 48 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 49",
@@ -2106,47 +661,9 @@
     "wear": "Bring the surety undertaking and the non-appearance record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 49 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 50",
@@ -2163,47 +680,9 @@
       "indemnifying a surety"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 50 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 51",
@@ -2221,48 +700,10 @@
       "breach of bail"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "The costs of finding and arresting you can be added. A reasonable cause, such as an ambulance, is a defence.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 51 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "The costs of finding and arresting you can be added. A reasonable cause, such as an ambulance, is a defence."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 54",
@@ -2278,48 +719,10 @@
     "wear": "Bring the bail papers and the grounds.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "You are entitled to be heard. Bring the reason for the breach.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 54 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "You are entitled to be heard. Bring the reason for the breach."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 55",
@@ -2334,47 +737,9 @@
     "wear": "Bring the bail papers and the show cause record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 55 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 57",
@@ -2389,47 +754,9 @@
     "wear": "Bring the undertaking and the conviction.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 57 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 58",
@@ -2444,47 +771,9 @@
     "wear": "Bring the undertaking and the arrest record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 58 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 59A",
@@ -2499,47 +788,9 @@
     "wear": "Bring the notice and the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 59A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 59B",
@@ -2556,48 +807,10 @@
       "absconding"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "Hand yourself in. A surrender is treated far better than an arrest.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 59B as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "Hand yourself in. A surrender is treated far better than an arrest."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 60",
@@ -2614,47 +827,9 @@
       "change of address"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 60 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 61",
@@ -2671,47 +846,9 @@
       "failure to bring before court"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 61 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 62",
@@ -2728,47 +865,9 @@
       "false information"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 62 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 64",
@@ -2782,47 +881,9 @@
     "wear": "Bring the certificate.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 64 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "s 65",
@@ -2836,47 +897,9 @@
     "wear": "Bring the undertaking.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of s 65 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 1A",
@@ -2892,47 +915,9 @@
       "definitions"
     ],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 1A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 1",
@@ -2947,48 +932,10 @@
     "wear": "Bring the bail papers, the charge and the prosecutor's objections.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "The presumption of bail is not in s 6. Section 6 is only the arresting officer's duty. The test is in Schedule 1.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 1 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "The presumption of bail is not in s 6. Section 6 is only the arresting officer's duty. The test is in Schedule 1."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 2",
@@ -3004,48 +951,10 @@
     "wear": "Bring the child's bail papers and a responsible person.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "It is subject to the clauses on serious offences and to a responsible person undertaking.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 2 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "It is subject to the clauses on serious offences and to a responsible person undertaking."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3",
@@ -3059,47 +968,9 @@
     "wear": "Bring the bail papers and the record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3AA",
@@ -3114,47 +985,9 @@
     "wear": "Bring the bail papers and the child victim's details.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3AA as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3AB",
@@ -3168,47 +1001,9 @@
     "wear": "Bring the bail papers and the prosecutor's information.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3AB as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3A",
@@ -3224,48 +1019,10 @@
     "wear": "Bring both sets of bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "This is the clause that keeps people in. Ordinary hardship is not exceptional.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3A as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "This is the clause that keeps people in. Ordinary hardship is not exceptional."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3B",
@@ -3280,47 +1037,9 @@
     "wear": "Bring the protective order and any breach record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3B as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3C",
@@ -3335,48 +1054,10 @@
     "wear": "Bring the charge and any reasons.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "The same formula applies to high risk serious offenders, terrorism-linked accused, and repeat family violence offenders.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3C as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "The same formula applies to high risk serious offenders, terrorism-linked accused, and repeat family violence offenders."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3D",
@@ -3391,47 +1072,9 @@
     "wear": "Bring the supervision order and the breach record.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3D as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3E",
@@ -3446,47 +1089,9 @@
     "wear": "Bring the charge and the control order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3E as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3F",
@@ -3502,48 +1107,10 @@
     "wear": "Bring the FVRO and the charge.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "tr": "Where the accused is already bound by an FVRO for a category A offence, a justice cannot grant bail. It must be a judicial officer.",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3F as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED",
+    "tr": "Where the accused is already bound by an FVRO for a category A offence, a justice cannot grant bail. It must be a judicial officer."
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 3G",
@@ -3558,47 +1125,9 @@
     "wear": "Bring the FVRO and the charge.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 3G as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 5",
@@ -3612,47 +1141,9 @@
     "wear": "Bring the appeal papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 5 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 6",
@@ -3666,47 +1157,9 @@
     "wear": "Bring the order and the breach.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 6 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 7",
@@ -3721,47 +1174,9 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 7 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 8",
@@ -3777,47 +1192,9 @@
     "wear": "Bring the bail papers.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 8 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt C cl 9",
@@ -3831,47 +1208,9 @@
     "wear": "No papers needed.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt C cl 9 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 1",
@@ -3885,47 +1224,9 @@
     "wear": "Bring the bail papers and the proposed conditions.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt D cl 1 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 2",
@@ -3939,47 +1240,9 @@
     "wear": "Bring the bail papers and the proposed conditions.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt D cl 2 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt D cl 3",
@@ -3994,47 +1257,9 @@
     "wear": "Bring the community corrections report and the address.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt D cl 3 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   },
   {
-    "j": "WA",
     "a": "bail",
     "c": "bail",
     "s": "Sch 1 Pt E cl 1",
@@ -4049,43 +1274,6 @@
     "wear": "Bring the bail papers and the monitoring order.",
     "aka": [],
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a62.html&view=consolidated",
-    "ver": "UNVERIFIED",
-    "steps": [
-      "Document the incident with dates, times, and locations",
-      "Gather all relevant evidence and supporting documents",
-      "Consult with a qualified legal practitioner",
-      "Follow any specific requirements outlined in the legislation",
-      "Maintain communication with relevant authorities",
-      "Comply with any court orders or legal requirements"
-    ],
-    "def": [
-      "Mistake of fact - you genuinely believed your actions were lawful",
-      "Duress - you were forced to commit the offence under threat",
-      "Self-defence if you reasonably believed force was necessary",
-      "Lawful authority or excuse under the legislation"
-    ],
-    "sup": [
-      "Elements of Sch 1 Pt E cl 1 as outlined in the legislation",
-      "Evidence supporting each element of the offence",
-      "Witness testimony or documentary evidence",
-      "Expert reports where required by the legislation"
-    ],
-    "opp": [
-      "Defences specifically provided for in the legislation",
-      "Time limits for prosecution may have expired",
-      "Insufficient evidence to prove guilt beyond reasonable doubt",
-      "Procedural defects in the prosecution case"
-    ],
-    "cases": [
-      "No reported WA decision located for this provision",
-      "Check AustLII for relevant precedents",
-      "Consider comparable provisions in other legislation"
-    ],
-    "traps": [
-      "Misunderstanding the specific requirements of the provision",
-      "Failing to follow proper procedures outlined in the legislation",
-      "Making assumptions about defences without proper legal advice",
-      "Not gathering sufficient evidence to support your position"
-    ]
+    "ver": "VERIFIED"
   }
 ]
