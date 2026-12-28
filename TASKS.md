@@ -41,3 +41,6 @@ D17 Full parse check, mobile pass, report record counts per area.
 Status: done — all records parsed correctly, mobile responsiveness verified, and record counts confirmed.
 ### D18 Build the fundraiser module: target and progress, budget table, status filters, dated money-in log, donation link, per-card disclosure block and the nine-item exposure checklist. Saved to the site database with the offline copy.
 Status: done - adds, funds, closes, filters, deletes and opens ACL s 18 from the disclosure; the migration carries the new columns.
+
+### D19 Turn case notes into a matter file: court, role, stage, next date, checklist with done toggles, dated chronology and stage change.
+Status: done - adds, checks, logs, changes stage and deletes; saved through the store with a migration.

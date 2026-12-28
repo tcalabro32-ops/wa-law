@@ -87,6 +87,14 @@ details.disc[open] summary{margin-bottom:7px}
 .fund .addrow input[type="number"]{max-width:120px}
 .fund .addrow input[type="text"]{flex:2;min-width:140px}
 #qb{min-height:64px}
+.matter .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.pill.hearing,.pill.mention,.pill.directions,.pill.reserved{color:var(--amber);border-color:#4a3d1f}
+.pill.decided{color:var(--acc);border-color:#1d3b30}
+.matter .checks{list-style:none;margin:8px 0 0;padding:0;font-size:.82rem}
+.matter .checks li{display:flex;gap:7px;align-items:flex-start;border-top:1px solid var(--line);padding:4px 0}
+.matter .checks input{width:auto;margin:3px 0 0;flex:0 0 auto}
+.matter .checks li.done span{color:var(--mute);text-decoration:line-through}
+.matter .stg{flex:1}
 .dirletter{color:var(--acc);font-size:.74rem;letter-spacing:.12em;border-bottom:1px solid var(--line);padding:14px 0 4px;margin:0 0 8px}
 .dirgroup{margin:0 0 10px}
 .dirgroup .pdt{color:var(--acc);font-size:.8rem;font-weight:600;margin:2px 0}
@@ -173,7 +181,7 @@ details.disc[open] summary{margin-bottom:7px}
 <button data-p="search">Search</button>
 <button data-p="ask">Ask</button>
 <button data-p="acts">Acts</button>
-<button data-p="cases">Cases</button>
+<button data-p="cases">Matters</button>
 <button data-p="comm">Community</button>
 <button data-p="events">Events</button>
 <button data-p="queries">Fundraisers</button>
@@ -249,10 +257,18 @@ General information, not legal advice. If a deadline is running, see a lawyer.</
 </div>
 
 <div class="pane" id="p-cases">
-<h2>Case notes</h2>
-<div class="row"><input id="ct" placeholder="Case name"><input id="cr" placeholder="Citation"></div>
-<textarea id="cn" placeholder="What it decided and why it matters"></textarea>
-<button class="btn" id="cadd">Save note</button>
+<h2>Matters</h2>
+<p class="count">A file for each matter: court, stage, next date, checklist and dated chronology. Saved to the site database with an offline copy.</p>
+<p class="count" id="csum"></p>
+<div class="row"><input id="ct" placeholder="Matter name"><input id="cr" placeholder="Court or tribunal"></div>
+<div class="row">
+  <select id="co" aria-label="Your role"><option value="">Your role</option><option>Applicant</option><option>Respondent</option><option>Appellant</option><option>Other party</option></select>
+  <select id="cs" aria-label="Stage"><option value="prep">Preparing</option><option value="lodged">Lodged</option><option value="mention">First mention</option><option value="directions">Directions</option><option value="hearing">Hearing</option><option value="reserved">Reserved</option><option value="decided">Decided</option></select>
+</div>
+<div class="row"><input id="cd" type="date" aria-label="Next date"><input id="cx" placeholder="What happens then"></div>
+<textarea id="cn" placeholder="What the matter is about, and the orders sought"></textarea>
+<textarea id="cc" placeholder="Checklist, one item per line"></textarea>
+<button class="btn" id="cadd">Add matter</button>
 <div id="clist"></div>
 </div>
 
@@ -2371,6 +2387,7 @@ document.getElementById("acts").innerHTML=Object.keys(COMP).map(k=>{
 const DB=JSON.parse(localStorage.getItem("waLaw")||'{"cases":[],"comm":[],"events":[],"queries":[],"key":"","watch":{}}');
 const asArr=(v)=>{ if(Array.isArray(v))return v; try{const x=JSON.parse(v||"[]");return Array.isArray(x)?x:[];}catch(e){return [];} };
 DB.queries=(DB.queries||[]).map(q=>({...q,raised:+q.raised||0,budget:asArr(q.budget),updates:asArr(q.updates)}));
+DB.cases=(DB.cases||[]).map(c=>({...c,stage:c.stage||"prep",checks:asArr(c.checks),log:asArr(c.log)}));
 function save(){localStorage.setItem("waLaw",JSON.stringify(DB));}
 
 // Saved work lives in the site database. localStorage stays as the offline copy.
@@ -2399,7 +2416,7 @@ async function loadServer(){
     if(!r.ok)return;
     const j=await r.json();
     const keep=k=>DB[k].filter(x=>!x.id);
-    DB.cases=[...(j.cases||[]),...keep("cases")];
+    DB.cases=[...(j.cases||[]),...keep("cases")].map(c=>({...c,stage:c.stage||"prep",checks:asArr(c.checks),log:asArr(c.log)}));
     DB.comm=[...(j.comm||[]),...keep("comm")];
     DB.events=[...(j.events||[]),...keep("events")];
     DB.queries=[...(j.queries||[]),...keep("queries")].map(q=>({...q,raised:+q.raised||0,budget:asArr(q.budget),updates:asArr(q.updates)}));
@@ -2449,16 +2466,62 @@ function qPush(q){
   if(!q.id)return;
   enqueue({action:"update",table:"queries",id:q.id,patch:{raised:q.raised,state:q.state,updates:JSON.stringify(q.updates||[])}});
 }
+const STAGE_LABEL={prep:"Preparing",lodged:"Lodged",mention:"First mention",directions:"Directions",hearing:"Hearing",reserved:"Reserved",decided:"Decided"};
+function cPush(c){
+  if(!c.id)return;
+  enqueue({action:"update",table:"cases",id:c.id,patch:{stage:c.stage,nextd:c.nextd,checks:JSON.stringify(c.checks||[]),log:JSON.stringify(c.log||[])}});
+}
+function cCard(c,i){
+  const left=c.nextd?Math.ceil((Date.parse(c.nextd)-Date.now())/86400000):null;
+  const when=left===null?"":left>1?left+" days":left===1?"tomorrow":left===0?"today":"overdue";
+  return '<div class="card matter" data-i="'+i+'">'
+   +'<div class="top"><b>'+esc(c.t)+'</b><span class="pill '+esc(c.stage)+'">'+esc(STAGE_LABEL[c.stage]||c.stage)+'</span></div>'
+   +'<div class="meta">'+esc(c.r||"No court named")+(c.role?' &middot; you are the '+esc(c.role.toLowerCase()):'')+(c.nextd?' &middot; next '+esc(c.nextd)+' ('+esc(when)+')':'')+'</div>'
+   +(c.n?'<div class="plain">'+esc(c.n)+'</div>':'')
+   +(c.checks.length?'<ul class="checks">'+c.checks.map((k,n)=>'<li class="'+(k.done?'done':'')+'"><input type="checkbox" data-chk="'+n+'"'+(k.done?' checked':'')+' aria-label="'+esc(k.t)+'"><span>'+esc(k.t)+'</span></li>').join('')+'</ul>':'')
+   +'<div class="row addrow log"><input type="text" class="note" placeholder="Chronology entry"><button class="btn" data-log>Log</button></div>'
+   +'<div class="row"><select class="stg" aria-label="Change stage">'+Object.entries(STAGE_LABEL).map(([v,l])=>'<option value="'+v+'"'+(v===c.stage?' selected':'')+'>'+l+'</option>').join('')+'</select><button class="btn ghost" data-del>Delete</button></div>'
+   +(c.log.length?'<ul class="upd">'+c.log.slice().reverse().map(x=>'<li>'+esc(x.at)+' &middot; '+esc(x.note)+'</li>').join('')+'</ul>':'')
+   +'</div>';
+}
+function renderC(){
+  qEl("clist").innerHTML=DB.cases.length?DB.cases.map(cCard).join(""):'<p class="empty">No matters yet.</p>';
+  const done=DB.cases.filter(c=>c.stage==="decided").length;
+  qEl("csum").textContent=DB.cases.length?DB.cases.length+" matter"+(DB.cases.length===1?"":"s")+", "+done+" decided.":"";
+}
 function list(){
-  document.getElementById("clist").innerHTML=DB.cases.map(c=>'<div class="card"><b>'+esc(c.t)+'</b> <span class="sec">'+esc(c.r)+'</span><div class="plain">'+esc(c.n)+'</div></div>').join("")||'<p class="empty">No notes yet.</p>';
-  document.getElementById("mlist").innerHTML=DB.comm.map(m=>'<div class="card"><b>'+esc(m.t)+'</b><div class="plain">'+esc(m.n)+'</div></div>').join("")||'<p class="empty">No posts yet.</p>';
+  renderC();  document.getElementById("mlist").innerHTML=DB.comm.map(m=>'<div class="card"><b>'+esc(m.t)+'</b><div class="plain">'+esc(m.n)+'</div></div>').join("")||'<p class="empty">No posts yet.</p>';
   document.getElementById("elist").innerHTML=DB.events.map(e=>'<div class="card"><b>'+esc(e.t)+'</b><div class="plain">'+esc(e.w||"")+' '+(e.w2?new Date(e.w2).toLocaleString():"")+' '+esc(e.c||"")+'</div></div>').join("")||'<p class="empty">No events yet.</p>';
   renderQ();
 }
 document.getElementById("cadd").onclick=()=>{
   const t=ct.value.trim(); if(!t)return;
-  const row={t:t,r:cr.value.trim(),n:cn.value.trim()};
-  DB.cases.push(row);ct.value=cr.value=cn.value="";save();list();enqueue({action:"add",table:"cases",row:row});
+  const checks=cc.value.split("\n").map(s=>s.trim()).filter(Boolean).map(s=>({t:s,done:false}));
+  const row={t:t,r:cr.value.trim(),n:[cn.value.trim(),cx.value.trim()?"Next: "+cx.value.trim():""].filter(Boolean).join("\n\n"),court:cr.value.trim(),role:co.value,stage:cs.value,nextd:cd.value,checks:checks,log:[]};
+  DB.cases.push(row);
+  ct.value=cr.value=cn.value=cc.value=cd.value=cx.value="";co.value="";cs.value="prep";
+  save();list();enqueue({action:"add",table:"cases",row:{...row,checks:JSON.stringify(checks),log:"[]"},_ref:row});
+};
+qEl("clist").onclick=(e)=>{
+  const card=e.target.closest(".matter"); if(!card)return;
+  const i=+card.dataset.i; const c=DB.cases[i]; if(!c)return;
+  if(e.target.matches("[data-chk]")){
+    const k=c.checks[+e.target.dataset.chk]; if(!k)return;
+    k.done=e.target.checked; save();renderC();cPush(c);
+  } else if(e.target.matches("[data-log]")){
+    const note=card.querySelector(".note").value.trim(); if(!note)return;
+    c.log.push({at:new Date().toLocaleDateString("en-AU"),note:note});
+    save();renderC();cPush(c);
+  } else if(e.target.matches("[data-del]")){
+    if(!confirm("Delete this matter?"))return;
+    DB.cases.splice(i,1);save();renderC();
+    if(c.id)enqueue({action:"del",table:"cases",id:c.id});
+  }
+};
+qEl("clist").onchange=(e)=>{
+  if(!e.target.matches(".stg"))return;
+  const card=e.target.closest(".matter"); const c=DB.cases[+card.dataset.i]; if(!c)return;
+  c.stage=e.target.value;save();renderC();cPush(c);
 };
 document.getElementById("madd").onclick=()=>{
   const n=mn.value.trim(); if(!n)return;

@@ -29,7 +29,7 @@ const originAllowed = (req) => {
 const cut = (v, max) => String(v ?? "").slice(0, max);
 
 const TABLES = {
-  cases: ["t", "r", "n"],
+  cases: ["t", "r", "n", "court", "role", "stage", "nextd", "checks", "log"],
   comm: ["t", "n"],
   events: ["t", "w", "w2", "c"],
   queries: ["t", "w", "g", "org", "raised", "due", "state", "budget", "updates", "link"],
@@ -50,11 +50,19 @@ const MAX = {
   budget: 20000,
   updates: 20000,
   link: 500,
+  court: 200,
+  role: 60,
+  stage: 20,
+  nextd: 20,
+  checks: 20000,
+  log: 20000,
 };
+
+const STAGES = ["prep", "lodged", "mention", "directions", "hearing", "reserved", "decided"];
 
 const load = async () => {
   const [cases, comm, events, queries, watch] = await Promise.all([
-    db.sql`SELECT id, t, r, n, created_at FROM trail_cases ORDER BY id`,
+    db.sql`SELECT id, t, r, n, court, role, stage, nextd, checks, log, created_at FROM trail_cases ORDER BY id`,
     db.sql`SELECT id, t, n, created_at FROM trail_comm ORDER BY id`,
     db.sql`SELECT id, t, w, w2, c, created_at FROM trail_events ORDER BY id`,
     db.sql`SELECT id, t, w, g, org, raised, due, state, budget, updates, link, created_at FROM trail_queries ORDER BY id`,
@@ -71,7 +79,9 @@ const add = async (table, raw) => {
 
   let out;
   if (table === "cases") {
-    [out] = await db.sql`INSERT INTO trail_cases (t, r, n) VALUES (${row.t}, ${row.r}, ${row.n}) RETURNING id`;
+    const stage = STAGES.includes(row.stage) ? row.stage : "prep";
+    [out] = await db.sql`INSERT INTO trail_cases (t, r, n, court, role, stage, nextd, checks, log)
+      VALUES (${row.t}, ${row.r}, ${row.n}, ${row.court}, ${row.role}, ${stage}, ${row.nextd}, ${row.checks}, ${row.log}) RETURNING id`;
   } else if (table === "comm") {
     [out] = await db.sql`INSERT INTO trail_comm (t, n) VALUES (${row.t}, ${row.n}) RETURNING id`;
   } else if (table === "events") {
@@ -84,6 +94,17 @@ const add = async (table, raw) => {
       VALUES (${row.t}, ${row.w}, ${g}, ${row.org}, ${raised}, ${row.due}, ${state}, ${row.budget}, ${row.updates}, ${row.link}) RETURNING id`;
   }
   return out.id;
+};
+
+const updateCase = async (id, patch) => {
+  const stage = STAGES.includes(patch?.stage) ? patch.stage : "prep";
+  const [out] = await db.sql`
+    UPDATE trail_cases
+    SET stage = ${stage}, nextd = ${cut(patch?.nextd, MAX.nextd)},
+        checks = ${cut(patch?.checks, MAX.checks)}, log = ${cut(patch?.log, MAX.log)}
+    WHERE id = ${id}
+    RETURNING id`;
+  return out?.id;
 };
 
 const updateQuery = async (id, patch) => {
@@ -134,15 +155,17 @@ export default async (req) => {
     }
 
     if (body.action === "update") {
-      if (body.table !== "queries") return fail(400, "Unknown table");
       if (!body.id) return fail(400, "An id is required");
-      return Response.json({ row: { id: await updateQuery(body.id, body.patch) } });
+      if (body.table === "queries") return Response.json({ row: { id: await updateQuery(body.id, body.patch) } });
+      if (body.table === "cases") return Response.json({ row: { id: await updateCase(body.id, body.patch) } });
+      return fail(400, "Unknown table");
     }
 
     if (body.action === "del") {
-      if (body.table !== "queries") return fail(400, "Unknown table");
       if (!body.id) return fail(400, "An id is required");
-      await db.sql`DELETE FROM trail_queries WHERE id = ${body.id}`;
+      if (body.table === "queries") await db.sql`DELETE FROM trail_queries WHERE id = ${body.id}`;
+      else if (body.table === "cases") await db.sql`DELETE FROM trail_cases WHERE id = ${body.id}`;
+      else return fail(400, "Unknown table");
       return Response.json({ ok: true });
     }
 

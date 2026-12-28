@@ -244,6 +244,35 @@ check("gloss rows keep the record's Act and section", [...document.querySelector
 document.querySelector("#glossary .go").click();
 check("glossary link opens record", document.querySelector("#areas .card, #areas .sbs") !== null);
 
+// matters module
+document.querySelector('nav button[data-p="cases"]').click();
+check("matters pane named", /Matters/.test(document.getElementById("p-cases").querySelector("h2").textContent));
+check("matters empty state", /No matters yet/.test(document.getElementById("clist").textContent));
+document.getElementById("ct").value = "Smith v Jones";
+document.getElementById("cr").value = "Magistrates Court";
+document.getElementById("co").value = "Applicant";
+document.getElementById("cd").value = "2027-03-01";
+document.getElementById("cx").value = "Directions hearing";
+document.getElementById("cn").value = "Claim for unpaid invoice.";
+document.getElementById("cc").value = "File claim\nServe the other side";
+document.getElementById("cadd").click();
+check("matter added", document.querySelectorAll("#clist .matter").length === 1);
+check("matter checks render", document.querySelectorAll("#clist .checks li").length === 2);
+check("matter next step kept", /Next: Directions hearing/.test(document.querySelector("#clist .plain").textContent));
+check("matter stage pill", document.querySelector("#clist .pill").textContent === "Preparing");
+document.querySelector("#clist .checks input").click();
+check("matter check toggles", document.querySelector("#clist .checks li").classList.contains("done"));
+document.querySelector("#clist .note").value = "Claim lodged at court.";
+document.querySelector("#clist [data-log]").click();
+check("matter log entry", /Claim lodged at court/.test(document.querySelector("#clist .upd").textContent));
+const stg = document.querySelector("#clist .stg");
+stg.value = "hearing";
+stg.dispatchEvent(new dom.window.Event("change", { bubbles: true }));
+check("matter stage changes", document.querySelector("#clist .pill").textContent === "Hearing");
+dom.window.confirm = () => true;
+document.querySelector("#clist [data-del]").click();
+check("matter deletes", document.querySelectorAll("#clist .matter").length === 0);
+
 // fundraiser module
 document.querySelector('nav button[data-p="queries"]').click();
 check("fundraisers pane named", /Fundraisers/.test(document.getElementById("p-queries").querySelector("h2").textContent));
