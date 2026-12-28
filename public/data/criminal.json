@@ -4340,6 +4340,24 @@
   },
   {
     "a": "criminal",
+    "c": "cpa2004",
+    "s": "s 3",
+    "h": "Terms used",
+    "q": "prosecution notice means a document that contains one or more charges, complies with section 23(2), and is lodged with a court of summary jurisdiction; prosecutor means — (a)in a prosecution in a court of summary jurisdiction, the person who commenced the prosecution or a person who in court represents that person; (b)in a prosecution in a superior court, the authorised officer (as defined in section 80) who commenced the prosecution or a person who in court represents that person; public authority means — (a)a Minister of the State; or (b)a department of the Public Service; or (c)a local government or a regional local government; or (d)a body, whether incorporated or not, or the holder of an office, being a body or office that is established for a public purpose under a written law and that, under the authority of a written law, performs a statutory function on behalf of the State; record means any thing or process — (a)on or by which information is recorded or stored; or (b)by means of which a meaning can be conveyed by any means in a visible or recoverable form, whether or not the use or assistance of some electronic, electrical, mechanical, chemical or other device or process is required to recover or convey the information or meaning; remand warrant means a warrant issued by a court under this Act or the Sentencing Act 1995 that orders that an accused be kept in custody while a case is adjourned; simple offence means an offence that is not an indictable offence;",
+    "pl": "Defines a prosecution notice as the document containing the charges that complies with s 23(2) and is lodged in a summary court, and a simple offence as any offence that is not indictable.",
+    "el": [
+      "That the document contains one or more charges",
+      "That it complies with s 23(2) and was lodged in a court of summary jurisdiction",
+      "That the offence charged is not an indictable offence"
+    ],
+    "pen": "No penalty; it is a definition section.",
+    "wear": "Bring the prosecution notice, the charge and any court papers.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9284.html&view=consolidated",
+    "ver": "VERIFIED"
+  },
+  {
+    "a": "criminal",
     "c": "crim",
     "s": "s 109",
     "h": "View by jury",

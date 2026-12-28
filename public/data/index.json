@@ -1,9 +1,9 @@
 {
-  "total": 1509,
+  "total": 1513,
   "areas": [
     {
       "a": "criminal",
-      "n": 262
+      "n": 263
     },
     {
       "a": "traffic",
@@ -19,7 +19,7 @@
     },
     {
       "a": "tenancy",
-      "n": 60
+      "n": 61
     },
     {
       "a": "consumer",
@@ -31,11 +31,11 @@
     },
     {
       "a": "debt",
-      "n": 155
+      "n": 156
     },
     {
       "a": "courts",
-      "n": 48
+      "n": 49
     },
     {
       "a": "government",

@@ -1735,6 +1735,24 @@
   {
     "a": "debt",
     "c": "lim",
+    "s": "s 3",
+    "h": "Interpretation",
+    "q": "guardian , in relation to a person who is under 18 years of age when a cause of action accrues to the person ( person A ), means a person — (a)who at law has responsibility for the long-term care, welfare and development of person A before person A reaches 18 years of age; and (b)for whom it is practicable, having regard to the person’s relationship with person A, to commence an action on behalf of person A; guardian , in relation to a person with a mental disability ( person A ), means a person who — (a)is either a guardian of person A or the administrator of person A’s estate, or both; and (b)has, under the guardianship order, the administration order, or the provisions of the Guardianship and Administration Act 1990 , as is relevant to the case, the function of considering the appropriateness of commencing an action on behalf of person A, and in this definition the terms “administrator”, “administration order”, “guardian” and “guardianship order” have the respective meanings that they have in the Guardianship and Administration Act 1990 section 3(1);",
+    "pl": "Defines a guardian for limitation purposes as the adult with legal responsibility for the long-term care of a person under 18, or the guardian or estate administrator of a person with a mental disability.",
+    "el": [
+      "That the person was under 18, or had a mental disability, when the cause of action accrued",
+      "That the adult had legal responsibility for the person’s long-term care",
+      "That it was practicable for that adult to sue on the person’s behalf"
+    ],
+    "pen": "No penalty; it is a definition section.",
+    "wear": "Bring the birth certificate, the guardianship or administration order and the dates.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a9389.html&view=consolidated",
+    "ver": "VERIFIED"
+  },
+  {
+    "a": "debt",
+    "c": "lim",
     "s": "s 4",
     "h": "Application of limitation periods under this Act",
     "q": "(1)The limitation periods provided for under this Act apply only to causes of action that accrue on or after commencement day. (2)This section is subject to sections 7 and 8.",

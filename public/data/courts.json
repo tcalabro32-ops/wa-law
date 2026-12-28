@@ -770,5 +770,23 @@
     "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s4764.html&view=consolidated",
     "ver": "VERIFIED",
     "tr": "Three days after service. A bare note of the date is not enough."
+  },
+  {
+    "a": "courts",
+    "c": "rsc",
+    "s": "O. 37 r. 2",
+    "h": "Form of affidavits",
+    "q": "(1)Every affidavit must be expressed in the first person and must state the place of residence and occupation of the deponent, and if he has no occupation his description must be stated. Vague occupations or descriptions must not be used. (2)If the deponent is, or is employed by, a party to the cause or matter in which the affidavit is sworn, the affidavit must state so. (3)Every affidavit must be divided into paragraphs numbered consecutively, and each paragraph must be confined, as far as possible to a distinct portion of the subject. (4)Dates, sums, and other numbers must be expressed in an affidavit in figures and not in words.",
+    "pl": "Sets the form an affidavit must take: first person, the deponent’s residence and occupation, whether they are a party, numbered paragraphs and figures for dates and sums.",
+    "el": [
+      "That the affidavit is written in the first person",
+      "That it states the deponent’s residence and occupation",
+      "That it is divided into numbered paragraphs and uses figures for dates and sums"
+    ],
+    "pen": "No penalty; a rule of court. An irregular affidavit can be rejected or need leave.",
+    "wear": "Bring the draft affidavit and the exhibit index.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s4764.html&view=consolidated",
+    "ver": "VERIFIED"
   }
 ]

@@ -2,6 +2,24 @@
   {
     "a": "tenancy",
     "c": "rta1987",
+    "s": "s 3",
+    "h": "Terms used",
+    "q": "lessor — (a)means a person who grants the right to occupy residential premises under a residential tenancy agreement; and (b)includes — (i)a personal representative, successor or assignee of a lessor; and (ii)where the context requires, a prospective, or former, lessor; major modification , in relation to premises, has the meaning given in section 50W(1); minor modification , in relation to premises, means a modification to the premises of a minor nature prescribed for this definition; modification , in relation to residential premises, includes — (a)an alteration or renovation of, or addition to, the premises; and (b)attaching a thing to the premises; notice of dispute , of a security bond release application, has the meaning given in section 81H(2); notice period , in relation to a security bond release application, has the meaning given in section 81F(4); original condition means — (a)in relation to residential premises that have been modified — the condition of the premises before the modification was made, fair wear and tear excepted; or (b)in relation to residential premises that have been damaged — the condition of the premises before the damage occurred, fair wear and tear excepted; party — (a)in relation to a residential tenancy agreement — means each of the following — (i)the lessor under the agreement; (ii)if there is 1 tenant under the agreement — the tenant under the agreement; (iii)if there are 2 or more co-tenants under the agreement — each co-tenant under the agreement; or (b)in relation to an application to which Part III Division 1 applies — has the meaning given in section 11D; personal information means information (including an individual’s name) or an opinion, whether true or not, about an individual whose identity is apparent, or can reasonably be ascertained, from the information or opinion; pet means an animal other than an assistance animal; premises includes — (a)any part of premises; and (b)land and appurtenances appurtenant to premises;",
+    "pl": "Defines a lessor as the person who grants the right to occupy residential premises, and premises as including any part of the premises, the land and anything appurtenant to it.",
+    "el": [
+      "That a person granted the right to occupy residential premises",
+      "That the person is a lessor, or a personal representative, successor, assignee or former lessor",
+      "That the place in dispute is premises, part of premises or land appurtenant to them"
+    ],
+    "pen": "No penalty; it is a definition section.",
+    "wear": "Bring the tenancy agreement, the rent receipts and photos of the place.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a693.html&view=consolidated",
+    "ver": "VERIFIED"
+  },
+  {
+    "a": "tenancy",
+    "c": "rta1987",
     "s": "s 11A",
     "h": "Information officially obtained to be confidential",
     "q": "(1)A person who misuses information obtained by reason of any function that person has, or at any time had, in the administration of this Act commits an offence. Penalty for this subsection: a fine of $20 000. (2)A person misuses information if it is, directly or indirectly, recorded, used, or disclosed to another person, other than — (a)in the course of duty; or (b)as required or allowed under this Act or another written law; or (c)for the purposes of the investigation of any suspected offence or the conduct of proceedings against any person for an offence; or (d)in a manner that could not reasonably be expected to lead to the identification of any person to whom the information refers; or (e)with the consent of the person to whom the information relates, or each of them if there is more than one. (3)In this section — information means information concerning the affairs of a person.",
