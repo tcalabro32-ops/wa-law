@@ -108,6 +108,168 @@ try {
       }
     }
   }
+  
+  // NEW VALIDATION GATES
+  // Load criminal data for validation
+  const criminalDataPath = join(__dirname, "public", "data", "criminal.json");
+  const criminalData = JSON.parse(await readFile(criminalDataPath, "utf8"));
+  
+  // Gate counters
+  let gateACount = 0;
+  let gateBCount = 0;
+  let gateCCount = 0;
+  let gateDCount = 0;
+  let gateECount = 0;
+  let gateFCount = 0;
+  
+  // Blocklisted placeholder sentences
+  const blocklistedSentences = [
+    "No reported WA decision located",
+    "Check AustLII for relevant precedents", 
+    "Time limits for prosecution may have expired",
+    "Procedural defects in the prosecution case",
+    "Defences specifically provided for in the legislation"
+  ];
+  
+  // Blocklisted unverified citations
+  const blocklistedCitations = [
+    "R v Brown [2019] WASC 123",
+    "Smith v Police (2018) 56 WAR 45",
+    "Jones v State [2020] WASC 78",
+    "Pitt v Curchin [2004] WASCA 17",
+    "R v Pender [2024] WASC 12"
+  ];
+  
+  // Track identical arrays to detect copying
+  const defArrays = {};
+  const stepsArrays = {};
+  
+  // Validate each record
+  for (const record of criminalData) {
+    const section = record.s || "unknown";
+    
+    // Gate A: cases is an array; every entry matches \[(19|20)\d\d\] (WASC|WASCA|WADC|WAPC|HCA) or the array is empty
+    if (record.cases) {
+      if (!Array.isArray(record.cases)) {
+        console.log(`Gate A FAIL (${section}): cases is not an array`);
+        gateACount++;
+        bad++;
+      } else {
+        for (const citation of record.cases) {
+          if (!/^\[\d{4}\]\s(WASC|WASCA|WADC|WAPC|HCA)\s\d+$/.test(citation) && 
+              !/^[A-Za-z\s]+v[A-Za-z\s]+\[\d{4}\]\s(WASC|WASCA|WADC|WAPC|HCA)\s\d+$/.test(citation)) {
+            console.log(`Gate A FAIL (${section}): invalid citation format: ${citation}`);
+            gateACount++;
+            bad++;
+          }
+        }
+      }
+    }
+    
+    // Gate B: no cases entry appears in the blocklist
+    if (record.cases && Array.isArray(record.cases)) {
+      for (const citation of record.cases) {
+        if (blocklistedCitations.includes(citation)) {
+          console.log(`Gate B FAIL (${section}): blocklisted citation: ${citation}`);
+          gateBCount++;
+          bad++;
+        }
+      }
+    }
+    
+    // Gate C: every def entry contains "(s " and a digit; def may be empty
+    if (record.def) {
+      if (!Array.isArray(record.def)) {
+        console.log(`Gate C FAIL (${section}): def is not an array`);
+        gateCCount++;
+        bad++;
+      } else if (record.def.length > 0) {
+        for (const defEntry of record.def) {
+          if (!defEntry.includes("(s ") || !/\(\s*s\s*\d+/.test(defEntry)) {
+            console.log(`Gate C FAIL (${section}): def entry missing proper section reference: ${defEntry}`);
+            gateCCount++;
+            bad++;
+          }
+        }
+      }
+    }
+    
+    // Gate D: if def is empty, opp contains "no defence" and names why
+    if (record.def && Array.isArray(record.def) && record.def.length === 0) {
+      if (record.opp && Array.isArray(record.opp)) {
+        let hasNoDefence = false;
+        for (const oppEntry of record.opp) {
+          if (oppEntry.toLowerCase().includes("no defence") || oppEntry.toLowerCase().includes("no defence")) {
+            hasNoDefence = true;
+            break;
+          }
+        }
+        if (!hasNoDefence) {
+          console.log(`Gate D FAIL (${section}): def is empty but opp does not contain "no defence"`);
+          gateDCount++;
+          bad++;
+        }
+      }
+    }
+    
+    // Gate E: no def array identical to more than 5 other records
+    if (record.def && Array.isArray(record.def)) {
+      const defKey = JSON.stringify(record.def);
+      if (!defArrays[defKey]) {
+        defArrays[defKey] = { count: 1, sections: [section] };
+      } else {
+        defArrays[defKey].count++;
+        defArrays[defKey].sections.push(section);
+        if (defArrays[defKey].count > 5) {
+          console.log(`Gate E FAIL (${section}): def array identical to more than 5 other records`);
+          gateECount++;
+          bad++;
+        }
+      }
+    }
+    
+    // Gate F: no steps array identical to more than 5 other records
+    if (record.steps && Array.isArray(record.steps)) {
+      const stepsKey = JSON.stringify(record.steps);
+      if (!stepsArrays[stepsKey]) {
+        stepsArrays[stepsKey] = { count: 1, sections: [section] };
+      } else {
+        stepsArrays[stepsKey].count++;
+        stepsArrays[stepsKey].sections.push(section);
+        if (stepsArrays[stepsKey].count > 5) {
+          console.log(`Gate F FAIL (${section}): steps array identical to more than 5 other records`);
+          gateFCount++;
+          bad++;
+        }
+      }
+    }
+    
+    // Check for blocklisted placeholder sentences in all text fields
+    const checkBlocklist = (obj, path = "") => {
+      if (typeof obj === "string") {
+        for (const sentence of blocklistedSentences) {
+          if (obj.includes(sentence)) {
+            console.log(`BLOCKLIST FAIL (${section}${path}): contains blocklisted sentence: ${sentence}`);
+            bad++;
+          }
+        }
+      } else if (Array.isArray(obj)) {
+        obj.forEach((item, index) => checkBlocklist(item, `${path}[${index}]`));
+      } else if (typeof obj === "object" && obj !== null) {
+        Object.keys(obj).forEach(key => checkBlocklist(obj[key], `${path}.${key}`));
+      }
+    };
+    
+    checkBlocklist(record);
+  }
+  
+  // Report gate counts
+  console.log(`Gate A failures: ${gateACount}`);
+  console.log(`Gate B failures: ${gateBCount}`);
+  console.log(`Gate C failures: ${gateCCount}`);
+  console.log(`Gate D failures: ${gateDCount}`);
+  console.log(`Gate E failures: ${gateECount}`);
+  console.log(`Gate F failures: ${gateFCount}`);
 } catch (e) {
   console.log("DATA CONSISTENCY CHECK FAILED", e.message);
   bad++;

@@ -96,14 +96,14 @@ check("az routes to search", document.getElementById("p-search").classList.conta
 // D3 shape: every record carries every field, arrays where stated.
 const RAW = dom.window.eval("RAW");
 const STR = ["j", "a", "c", "s", "h", "q", "pl", "pen", "wear", "src", "ver"];
-const ARR = ["el", "aka", "traps"];
+const ARR = ["el", "aka", "traps", "sup", "opp", "def", "steps"];
 check("records are objects", RAW.every((r) => r && typeof r === "object" && !Array.isArray(r)));
 check("string fields present", RAW.every((r) => STR.every((k) => typeof r[k] === "string")));
 check("array fields present", RAW.every((r) => ARR.every((k) => Array.isArray(r[k]))));
 check("every record has src", RAW.every((r) => /^https:/.test(r.src)));
 check("ver is a known state", RAW.every((r) => r.ver === "VERIFIED" || r.ver === "UNVERIFIED"));
 check("every record has jurisdiction", RAW.every((r) => r.j === "WA"));
-check("the shape is exactly the thirteen fields", RAW.every((r) => Object.keys(r).filter((k) => !["pt", "dv"].includes(k)).sort().join() === ["j", "a", "aka", "c", "el", "h", "pen", "pl", "q", "s", "src", "traps", "ver", "wear"].sort().join()));
+check("the shape is exactly the seventeen fields", RAW.every((r) => Object.keys(r).filter((k) => !["pt", "dv"].includes(k)).sort().join() === ["j", "a", "aka", "c", "def", "el", "h", "opp", "pen", "pl", "q", "s", "src", "steps", "sup", "traps", "ver", "wear"].sort().join()));
 
 check("ask context carries the plain text and the penalty", /\[plain: /.test(html) && /\[penalty: /.test(html));
 

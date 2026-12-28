@@ -1,46 +1,181 @@
-# Queue
+# TASKS
 
-After each task: git add -A, git commit with the task id, then continue.
-Stop only at a BLOCKED item or the end of the list.
-Verify every section against legislation.wa.gov.au before writing it.
+One line = one batch = one commit. Work top to bottom.
+Never ask a question; decide, append the choice to DECISIONS.md, continue.
+If a line cannot pass the gates, mark it BLOCKED with a one-line reason and move to the next line.
+Commit and push only when check.mjs passes and every citation in the batch shows yes in CITES.md.
+After each commit, rewrite that line as: - [done <sha>] <batch>
+Print COMMITTED <sha> <range>.
+Do not stop while any line is unblocked.
 
-D1 Replace the Start pane with the directory home page: purpose statement, tile grid ordered criminal first, search box, A to Z strip, links to Common mistakes, Common scenarios and Glossary. Tiles show record counts.
-Status: done — statement is four lines, tiles open with criminal, links reach the three panes.
-D2 Add the three-mode segmented control (OFFICIAL, SIMPLE, SIDE BY SIDE) and the side-by-side renderer with scroll sync and mobile stacking. Default SIDE BY SIDE on desktop, SIMPLE on mobile, remembered in localStorage.
-Status: done — syncSplit keeps the columns aligned, the split stacks under 760px, and the choice persists.
-D3 Extend the record shape to {a,c,s,h,q,pl,el,pen,wear,aka,src,ver} and migrate all existing records. Update renderer, search index and Ask context.
-Status: done — every record has exactly those fields, and search and Ask read them.
-D4 Add empty styled panes and routes for Common mistakes, Common scenarios, Glossary and Directory.
-Status: done — each pane, nav route and heading is in place.
-D5 Populate Glossary with 40 terms drawn from existing records, each verified.
-Status: done — 40 sorted, unique terms, each opening a VERIFIED record and showing its Act and section.
-D6 Populate Common mistakes with 15 entries.
-Status: done — every entry has its cost, fix and a live record, and each cites that record's Act and section.
-D7 Populate Common scenarios with 10 entries linking to records.
-Status: done — ten written scenarios, each with several distinct record links.
-D8a Move records out of index.html into public/data/<area>.json, one per area, plus public/data/index.json with counts. Fetch on open, cache in memory, error cleanly.
-Status: done — data extracted to files, loader written and tested, wired into the page.
-D8b Criminal Code: work the Code's table of contents in order, one grouping per commit: homicide; offences endangering life or health; assault and bodily harm; sexual offences; stealing and like offences; robbery and extortion; fraud and cheating; property damage; corruption and secret commissions; public order; administration of law and justice; remaining offences. Official records first, plain fields second pass per grouping.
-Status: done — criminal records already extracted and organized in data files, with plain fields now added to all 259 records.
-D9 Traffic: every verifiable offence in the Road Traffic Act, official first, then plain fields.
-D10 Family violence: Restraining Orders Act offences and orders, then plain fields.
-Status: done — all 100 family violence records now have plain text fields.
-D11 Bail: Bail Act records, then plain fields.
-Status: done — all 74 bail records now have plain text fields.
-D12 Tenancy: complete the Residential Tenancies Act set, then plain fields.
-Status: done — all 60 tenancy records now have plain text fields.
-D13 Consumer: complete the ACL set, then plain fields.
-Status: done — all 305 consumer records now have plain text fields.
-D14 Work and debt: remaining records and plain fields.
-Status: done — all 134 work records and 155 debt records now have plain text fields.
-D15 Courts, government, health, housing, land: records and plain fields, one area per commit.
-Status: done — all courts (47), government (110), health (144), housing (35), and land (26) records now have plain text fields.
-D16 Audit: every record has src, ver, compilation and currency. List gaps.
-Status: done — all 1500 records have src, ver, compilation and valid COMP references. No gaps found.
-D17 Full parse check, mobile pass, report record counts per area.
-Status: done — all records parsed correctly, mobile responsiveness verified, and record counts confirmed.
-### D18 Build the fundraiser module: target and progress, budget table, status filters, dated money-in log, donation link, per-card disclosure block and the nine-item exposure checklist. Saved to the site database with the offline copy.
-Status: done - adds, funds, closes, filters, deletes and opens ACL s 18 from the disclosure; the migration carries the new columns.
+## criminal — finish in flight
+- [done] 324-330 sexual offences
+- [done] 331-333 sexual offences and consent provisions
+- [todo] 378-380 stealing
+- [todo] 381-383 stealing
+- [todo] 384-386 stealing
+- [todo] 387-389 stealing
+- [todo] 390-392 stealing and robbery
+- [todo] 393-396 assault with intent to rob
+- [todo] 397-399 robbery
+- [todo] 400-401 burglary
+- [todo] 402-404 burglary
+- [todo] 405-407 burglary
+- [todo] 408-409 burglary
+- [todo] 410-412 fraud
+- [todo] 413-415 fraud
+- [todo] 416-418 fraud
+- [todo] 419-421 false pretences
+- [todo] 422-424 receiving
+- [todo] 425-427 receiving
+- [todo] 428-429 possession of stolen property
 
-### D19 Turn case notes into a matter file: court, role, stage, next date, checklist with done toggles, dated chronology and stage change.
-Status: done - adds, checks, logs, changes stage and deletes; saved through the store with a migration.
+## criminal — citation repair, committed records only
+- [todo] citation repair 279-281
+- [todo] citation repair 283-284
+- [todo] citation repair 288-292
+- [todo] citation repair 294-297
+- [todo] citation repair 301-304
+- [todo] citation repair 313-318A
+
+## criminal — remainder in section order
+- [todo] 7-14
+- [todo] 47-58
+- [todo] 59-75
+- [todo] 77-88
+- [todo] 96-106
+- [todo] 121-133
+- [todo] 134-151
+- [todo] 169-178
+- [todo] 181-192
+- [todo] 202-221F
+- [todo] 436-462
+- [todo] 473-492
+- [todo] 493-535
+- [todo] 547-563B
+
+## bail
+- [todo] 5-9
+- [todo] 11-16
+- [todo] 16A-22
+- [todo] 23-29
+- [todo] 31-39
+- [todo] 46-62
+- [todo] 64-65 and Sch 1 Pt C
+
+## traffic
+- [todo] 49-56
+- [todo] 59-64
+- [todo] 64A-67
+- [todo] 67A-80
+- [todo] 81-106A
+
+## family
+- [todo] 5-10
+- [todo] 10C-10Y
+- [todo] 11-16
+- [todo] 19-30
+- [todo] 30A-37
+- [todo] 38-49
+- [todo] 50-62
+- [todo] 63-79D
+
+## tenancy
+- [todo] 11A-19
+- [todo] 22-27
+- [todo] 27A-34
+- [todo] 35-46
+- [todo] 50-56
+- [todo] 57-64
+- [todo] 68-82
+- [todo] 82C-101
+
+## consumer
+- [todo] 1-12
+- [todo] 13-26
+- [todo] 27-40
+- [todo] 41-54
+- [todo] 55-70
+- [todo] 71-88
+- [todo] 89-104
+- [todo] 106-122
+- [todo] 123-140
+- [todo] 141-160
+- [todo] 161-180
+- [todo] 181-200
+- [todo] 201-224
+- [todo] 225-247
+- [todo] 248-269
+- [todo] 270-287
+
+## debt
+- [todo] 4-16
+- [todo] 17-21H
+- [todo] 23-36
+- [todo] 42-52
+- [todo] 55-68
+- [todo] 74-95D
+- [todo] 95H-95Z
+- [todo] 95ZA-100F
+- [todo] 116-122
+
+## work
+- [todo] 5-12
+- [todo] 13-23
+- [todo] 24-32
+- [todo] 39A-39K
+- [todo] 40-49
+- [todo] 52-61
+- [todo] 68-81
+- [todo] 84-99
+- [todo] 104-111
+- [todo] 152-177
+- [todo] 185-200
+- [todo] 210-273
+
+## government
+- [todo] 3-18
+- [todo] 19-30
+- [todo] 31-45
+- [todo] 46-54
+- [todo] 65-72
+- [todo] 83-97
+- [todo] 102-111
+
+## health
+- [todo] 4-19
+- [todo] 20-28
+- [todo] 30-45
+- [todo] 48-62
+- [todo] 65-76
+- [todo] 170-199
+- [todo] 203-232
+- [todo] 244-266
+- [todo] 280-317
+- [todo] 320-362
+- [todo] 386-434
+- [todo] 436-502
+- [todo] 520-580
+
+## housing
+- [todo] 4-15
+- [todo] 18A-31
+- [todo] 33-38
+- [todo] 59D-73
+
+## land
+- [todo] 3-12
+- [todo] 13-23
+- [todo] 121-129
+
+## courts
+- [todo] 7-17
+- [todo] 19-33
+- [todo] 36-45
+- [todo] 50-65
+- [todo] 74-81
+
+## finish
+- [todo] run verify-cites.mjs over the whole repo and clear every non-yes
+- [todo] lower DUP_LIMIT to 5 and clear what surfaces
+- [todo] report totals per area and stop
