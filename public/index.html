@@ -59,6 +59,34 @@ textarea{min-height:80px;resize:vertical}
 .term b{display:block;font-size:.88rem;color:var(--acc);margin-bottom:4px}
 .term p{margin:0 0 5px;font-size:.87rem}
 .term .where{color:var(--mute);font-size:.72rem}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.filters button{background:var(--pan);border:1px solid var(--line);border-radius:4px;color:var(--mute);font:600 .7rem inherit;padding:3px 8px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:#132a22;color:var(--acc);border-color:#1d3b30}
+.fund .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.pill{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--mute);white-space:nowrap}
+.pill.open{color:var(--amber);border-color:#4a3d1f}
+.pill.funded{color:var(--acc);border-color:#1d3b30}
+.bar{height:7px;background:#0c100f;border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:9px 0 5px}
+.bar i{display:block;height:100%;background:var(--acc)}
+.money{font-size:.78rem;color:var(--mute)}
+.money b{color:var(--ink)}
+.disc{margin-top:9px;border:1px solid var(--line);border-left:2px solid var(--amber);border-radius:0 5px 5px 0;padding:7px 9px;font-size:.76rem;color:#b9c5c1}
+.disc b{display:block;color:var(--amber);font-size:.64rem;letter-spacing:.07em;text-transform:uppercase;margin-bottom:3px}
+details.disc summary{cursor:pointer;list-style-position:outside}
+details.disc[open] summary{margin-bottom:7px}
+.disc ol{margin:0 0 6px;padding-left:18px}
+.disc li{margin:0 0 4px}
+.disc .go{background:none;border:0;color:var(--acc);font:inherit;padding:0;cursor:pointer;text-decoration:underline}
+.budget{width:100%;border-collapse:collapse;font-size:.78rem;margin-top:6px}
+.budget td{border-bottom:1px solid var(--line);padding:3px 0}
+.budget td:last-child{text-align:right;white-space:nowrap}
+.budget tr:last-child td{border-bottom:0;color:var(--ink);font-weight:600}
+.upd{list-style:none;margin:6px 0 0;padding:0;font-size:.74rem;color:var(--mute)}
+.upd li{border-top:1px solid var(--line);padding:3px 0}
+.fund .addrow{flex-wrap:wrap}
+.fund .addrow input[type="number"]{max-width:120px}
+.fund .addrow input[type="text"]{flex:2;min-width:140px}
+#qb{min-height:64px}
 .dirletter{color:var(--acc);font-size:.74rem;letter-spacing:.12em;border-bottom:1px solid var(--line);padding:14px 0 4px;margin:0 0 8px}
 .dirgroup{margin:0 0 10px}
 .dirgroup .pdt{color:var(--acc);font-size:.8rem;font-weight:600;margin:2px 0}
@@ -148,7 +176,7 @@ textarea{min-height:80px;resize:vertical}
 <button data-p="cases">Cases</button>
 <button data-p="comm">Community</button>
 <button data-p="events">Events</button>
-<button data-p="queries">Queries</button>
+<button data-p="queries">Fundraisers</button>
 <button data-p="tools">Tools</button>
 <button data-p="rules">Rules</button>
 <button data-p="watch">Watcher</button>
@@ -245,10 +273,35 @@ General information, not legal advice. If a deadline is running, see a lawyer.</
 </div>
 
 <div class="pane" id="p-queries">
-<h2>Queries and fundraising</h2>
-<div class="row"><input id="qt" placeholder="What is needed"><input id="qg" type="number" placeholder="Goal $"></div>
-<textarea id="qw" placeholder="Why"></textarea>
-<button class="btn" id="qadd">Add</button>
+<h2>Fundraisers</h2>
+<p class="count">Case funding trackers. Each one carries a target, a budget, a running total and the disclosure block to publish before money comes in. Saved to the site database with an offline copy.</p>
+<details class="disc"><summary><b>Before you publish: the nine exposures</b></summary>
+<ol>
+  <li>Who holds the money, and when it reaches the person it is for.</li>
+  <li>What happens if the target is missed: refund, part-payment or carry on.</li>
+  <li>Whether gifts are refundable, and how someone asks.</li>
+  <li>Every fee taken by a platform or payment processor.</li>
+  <li>GST treatment and receipts.</li>
+  <li>Where a surplus goes, and who covers a shortfall.</li>
+  <li>Record keeping, and whether funds sit in a separate account.</li>
+  <li>Privacy for donors and for the person the case is about.</li>
+  <li>Whether it is a charitable collection (Charitable Collections Act 1946), and whether every claim is accurate (ACL s 18).</li>
+</ol>
+<p>Put the answers in the page itself, not a sidebar. Update them if anything changes.</p>
+</details>
+<div class="row"><input id="qt" placeholder="What the money is for"><input id="qo" placeholder="Organiser"></div>
+<div class="row"><input id="qg" type="number" min="0" placeholder="Target $"><input id="qd" type="date" aria-label="Target date"></div>
+<div class="row"><input id="ql" type="url" placeholder="Donation page link (optional)"></div>
+<textarea id="qw" placeholder="Why it matters and what happens if the target is missed"></textarea>
+<textarea id="qb" placeholder="Budget, one line per item: item | amount"></textarea>
+<button class="btn" id="qadd">Add fundraiser</button>
+<p class="count" id="qmsg"></p>
+<div class="filters" id="qfilters">
+  <button data-f="all" aria-pressed="true">All</button>
+  <button data-f="open" aria-pressed="false">Open</button>
+  <button data-f="funded" aria-pressed="false">Funded</button>
+  <button data-f="closed" aria-pressed="false">Closed</button>
+</div>
 <div id="qlist"></div>
 </div>
 
@@ -2316,6 +2369,8 @@ document.getElementById("acts").innerHTML=Object.keys(COMP).map(k=>{
 }).join("");
 
 const DB=JSON.parse(localStorage.getItem("waLaw")||'{"cases":[],"comm":[],"events":[],"queries":[],"key":"","watch":{}}');
+const asArr=(v)=>{ if(Array.isArray(v))return v; try{const x=JSON.parse(v||"[]");return Array.isArray(x)?x:[];}catch(e){return [];} };
+DB.queries=(DB.queries||[]).map(q=>({...q,raised:+q.raised||0,budget:asArr(q.budget),updates:asArr(q.updates)}));
 function save(){localStorage.setItem("waLaw",JSON.stringify(DB));}
 
 // Saved work lives in the site database. localStorage stays as the offline copy.
@@ -2330,7 +2385,7 @@ async function flush(){
       const r=await post(pending[0]);
       if(!r.ok)throw 0;
       if(pending[0].action==="add"&&pending[0].row){
-        try{const j=await r.json();pending[0].row.id=j.row&&j.row.id;}catch(e){}
+        try{const j=await r.json();pending[0].row.id=j.row&&j.row.id;if(pending[0]._ref)pending[0]._ref.id=j.row&&j.row.id;}catch(e){}
       }
       pending.shift();
     }catch(e){break;}
@@ -2347,16 +2402,58 @@ async function loadServer(){
     DB.cases=[...(j.cases||[]),...keep("cases")];
     DB.comm=[...(j.comm||[]),...keep("comm")];
     DB.events=[...(j.events||[]),...keep("events")];
-    DB.queries=[...(j.queries||[]),...keep("queries")];
+    DB.queries=[...(j.queries||[]),...keep("queries")].map(q=>({...q,raised:+q.raised||0,budget:asArr(q.budget),updates:asArr(q.updates)}));
     DB.watch={...(j.watch||{}),...DB.watch};
     save();list();serverOk=true;flush();
   }catch(e){}
+}
+let qFilter="all";
+const qEl=(id)=>document.getElementById(id);
+const money=(n)=>"$"+(+n||0).toLocaleString("en-AU");
+function qState(q){
+  if(q.state==="closed")return "closed";
+  if((+q.g||0)>0&&(+q.raised||0)>=+q.g)return "funded";
+  if(q.due&&Date.parse(q.due)<Date.now())return "closed";
+  return "open";
+}
+function qCard(q,i,st){
+  const g=+q.g||0,r=+q.raised||0,pct=g?Math.min(100,Math.round(r/g*100)):0;
+  const left=q.due?Math.ceil((Date.parse(q.due)-Date.now())/86400000):null;
+  const due=left===null?"":left>1?left+" days left":left===1?"last day":left===0?"due today":"overdue";
+  const budget=q.budget||[],total=budget.reduce((n,b)=>n+(+b[1]||0),0),updates=(q.updates||[]).slice().reverse();
+  return '<div class="card fund" data-i="'+i+'">'
+   +'<div class="top"><b>'+esc(q.t)+'</b><span class="pill '+st+'">'+st+'</span></div>'
+   +'<div class="meta">'+esc(q.org||"No organiser named")+(q.due?' &middot; '+esc(q.due)+(due?' &middot; '+esc(due):''):'')+'</div>'
+   +'<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+g+'" aria-valuenow="'+r+'"><i style="width:'+pct+'%"></i></div>'
+   +'<div class="money"><b>'+money(r)+'</b> of '+money(g)+' &middot; '+pct+'%</div>'
+   +(q.w?'<div class="plain">'+esc(q.w)+'</div>':'')
+   +(budget.length?'<table class="budget">'+budget.map(b=>'<tr><td>'+esc(b[0])+'</td><td>'+money(b[1])+'</td></tr>').join('')+(total?'<tr><td>Total</td><td>'+money(total)+'</td></tr>':'')+'</table>':'')
+   +'<div class="disc"><b>Publish with it</b>Who holds the money and when; what happens if the target is missed; whether gifts are refundable; any platform fee; GST treatment; where a surplus goes. Keep claims accurate (<button class="go" data-acl>ACL s 18</button>). If it is a charitable collection, check the Charitable Collections Act 1946.</div>'
+   +(q.link?'<p><a class="btn ghost" href="'+esc(q.link)+'" target="_blank" rel="noopener">Donation page</a></p>':'')
+   +'<div class="row addrow"><input type="number" min="0" class="amt" placeholder="Amount in"><input type="text" class="note" placeholder="Note (optional)"><button class="btn" data-add>Add</button></div>'
+   +'<div class="row"><button class="btn ghost" data-close>'+(st==="closed"?"Reopen":"Close")+'</button><button class="btn ghost" data-del>Delete</button></div>'
+   +(updates.length?'<ul class="upd">'+updates.map(u=>'<li>'+esc(u.at)+' &middot; '+money(u.amt)+(u.note?' &middot; '+esc(u.note):'')+'</li>').join('')+'</ul>':'')
+   +'</div>';
+}
+function renderQ(){
+  const rows=DB.queries.map((q,i)=>({q,i,st:qState(q)})).filter(x=>qFilter==="all"||x.st===qFilter);
+  qEl("qlist").innerHTML=rows.length?rows.map(x=>qCard(x.q,x.i,x.st)).join(""):'<p class="empty">Nothing in this view yet.</p>';
+  const counts={all:DB.queries.length,open:0,funded:0,closed:0};
+  DB.queries.forEach(q=>counts[qState(q)]++);
+  [...qEl("qfilters").children].forEach(b=>{
+    b.textContent=b.dataset.f[0].toUpperCase()+b.dataset.f.slice(1)+" ("+counts[b.dataset.f]+")";
+    b.setAttribute("aria-pressed",String(b.dataset.f===qFilter));
+  });
+}
+function qPush(q){
+  if(!q.id)return;
+  enqueue({action:"update",table:"queries",id:q.id,patch:{raised:q.raised,state:q.state,updates:JSON.stringify(q.updates||[])}});
 }
 function list(){
   document.getElementById("clist").innerHTML=DB.cases.map(c=>'<div class="card"><b>'+esc(c.t)+'</b> <span class="sec">'+esc(c.r)+'</span><div class="plain">'+esc(c.n)+'</div></div>').join("")||'<p class="empty">No notes yet.</p>';
   document.getElementById("mlist").innerHTML=DB.comm.map(m=>'<div class="card"><b>'+esc(m.t)+'</b><div class="plain">'+esc(m.n)+'</div></div>').join("")||'<p class="empty">No posts yet.</p>';
   document.getElementById("elist").innerHTML=DB.events.map(e=>'<div class="card"><b>'+esc(e.t)+'</b><div class="plain">'+esc(e.w||"")+' '+(e.w2?new Date(e.w2).toLocaleString():"")+' '+esc(e.c||"")+'</div></div>').join("")||'<p class="empty">No events yet.</p>';
-  document.getElementById("qlist").innerHTML=DB.queries.map(q=>'<div class="card"><b>'+esc(q.t)+'</b><div class="plain">'+esc(q.w||"")+'</div><div class="meta">Goal $'+esc(String(q.g||0))+'</div></div>').join("")||'<p class="empty">No queries yet.</p>';
+  renderQ();
 }
 document.getElementById("cadd").onclick=()=>{
   const t=ct.value.trim(); if(!t)return;
@@ -2375,8 +2472,40 @@ document.getElementById("eadd").onclick=()=>{
 };
 document.getElementById("qadd").onclick=()=>{
   const t=qt.value.trim(); if(!t)return;
-  const row={t:t,g:qg.value,w:qw.value.trim()};
-  DB.queries.push(row);qt.value=qg.value=qw.value="";save();list();enqueue({action:"add",table:"queries",row:row});
+  const budget=qb.value.split("\n").map(l=>l.split("|")).filter(x=>x[0]&&x[0].trim()).map(([label,amt])=>[label.trim(),Math.max(0,+String(amt||"").replace(/[^0-9.]/g,"")||0)]);
+  const row={t:t,g:Math.max(0,+qg.value||0),w:qw.value.trim(),org:qo.value.trim(),due:qd.value,link:ql.value.trim(),raised:0,state:"open",budget:budget,updates:[]};
+  DB.queries.push(row);
+  qt.value=qo.value=qg.value=qd.value=ql.value=qw.value=qb.value="";
+  qFilter="all";save();list();
+  qEl("qmsg").textContent="Added. Update the amount as money comes in.";
+  enqueue({action:"add",table:"queries",row:{...row,budget:JSON.stringify(budget),updates:"[]"},_ref:row});
+};
+qEl("qfilters").onclick=(e)=>{
+  const b=e.target.closest("button[data-f]"); if(!b)return;
+  qFilter=b.dataset.f;renderQ();
+};
+qEl("qlist").onclick=(e)=>{
+  if(e.target.matches("[data-acl]")){
+    const i=P.findIndex(p=>p.c==="acl"&&p.s==="s 18");
+    if(i>=0)openRecord(i);
+    return;
+  }
+  const card=e.target.closest(".fund"); if(!card)return;
+  const i=+card.dataset.i; const q=DB.queries[i]; if(!q)return;
+  if(e.target.matches("[data-add]")){
+    const amt=Math.max(0,+card.querySelector(".amt").value||0); if(!amt)return;
+    const note=card.querySelector(".note").value.trim();
+    q.raised=(+q.raised||0)+amt;
+    (q.updates=q.updates||[]).push({at:new Date().toLocaleDateString("en-AU"),amt:amt,note:note});
+    save();renderQ();qPush(q);
+  } else if(e.target.matches("[data-close]")){
+    q.state=qState(q)==="closed"?"open":"closed";
+    save();renderQ();qPush(q);
+  } else if(e.target.matches("[data-del]")){
+    if(!confirm("Delete this fundraiser?"))return;
+    DB.queries.splice(i,1);save();renderQ();
+    if(q.id)enqueue({action:"del",table:"queries",id:q.id});
+  }
 };
 document.getElementById("exp").onclick=()=>{
   const a=document.createElement("a");

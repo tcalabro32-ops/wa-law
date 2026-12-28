@@ -39,3 +39,5 @@ D16 Audit: every record has src, ver, compilation and currency. List gaps.
 Status: done — all 1500 records have src, ver, compilation and valid COMP references. No gaps found.
 D17 Full parse check, mobile pass, report record counts per area.
 Status: done — all records parsed correctly, mobile responsiveness verified, and record counts confirmed.
+### D18 Build the fundraiser module: target and progress, budget table, status filters, dated money-in log, donation link, per-card disclosure block and the nine-item exposure checklist. Saved to the site database with the offline copy.
+Status: done - adds, funds, closes, filters, deletes and opens ACL s 18 from the disclosure; the migration carries the new columns.

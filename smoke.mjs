@@ -244,6 +244,41 @@ check("gloss rows keep the record's Act and section", [...document.querySelector
 document.querySelector("#glossary .go").click();
 check("glossary link opens record", document.querySelector("#areas .card, #areas .sbs") !== null);
 
+// fundraiser module
+document.querySelector('nav button[data-p="queries"]').click();
+check("fundraisers pane named", /Fundraisers/.test(document.getElementById("p-queries").querySelector("h2").textContent));
+check("fundraisers empty state", /Nothing in this view yet/.test(document.getElementById("qlist").textContent));
+check("fundraiser filters", document.querySelectorAll("#qfilters button[data-f]").length === 4);
+const setV = (id, v) => { document.getElementById(id).value = v; };
+setV("qt", "Court filing fees"); setV("qo", "A. Tenant"); setV("qg", "500"); setV("qd", "2027-06-30");
+setV("ql", "https://example.org/donate"); setV("qw", "Fees to lodge the application before the deadline."); setV("qb", "Filing fee | 400\nPrinting | 100");
+document.getElementById("qadd").click();
+check("fundraiser added", document.querySelectorAll("#qlist .fund").length === 1);
+check("fundraiser progress bar", document.querySelector("#qlist .bar").getAttribute("aria-valuenow") === "0");
+check("fundraiser budget totals", /\$500/.test(document.querySelector("#qlist .budget").textContent));
+check("fundraiser disclosure block", /holds the money/.test(document.querySelector("#qlist .disc").textContent) && /ACL s 18/.test(document.querySelector("#qlist .disc").textContent));
+check("nine exposures listed", document.querySelectorAll("#p-queries details ol li").length === 9);
+document.querySelector("#qlist [data-acl]").click();
+check("ACL disclosure opens the record", document.querySelector("#areas .card, #areas .sbs") !== null);
+document.querySelector('nav button[data-p="queries"]').click();
+check("fundraiser donation link", document.querySelector("#qlist a[href='https://example.org/donate']") !== null);
+check("fundraiser open filter count", /Open \(1\)/.test(document.querySelector('#qfilters button[data-f="open"]').textContent));
+document.querySelector("#qlist .amt").value = "500";
+document.querySelector("#qlist [data-add]").click();
+check("fundraiser amount adds", /\$500/.test(document.querySelector("#qlist .money").textContent));
+check("fundraiser turns funded", document.querySelector("#qlist .pill").textContent === "funded");
+check("fundraiser update logged", /Amount/.test(document.querySelector("#qlist .upd").textContent) === false && document.querySelectorAll("#qlist .upd li").length === 1);
+document.querySelector('#qfilters button[data-f="funded"]').click();
+check("funded filter lists it", document.querySelectorAll("#qlist .fund").length === 1);
+document.querySelector('#qfilters button[data-f="closed"]').click();
+check("closed filter is empty", /Nothing in this view yet/.test(document.getElementById("qlist").textContent));
+document.querySelector('#qfilters button[data-f="all"]').click();
+document.querySelector("#qlist [data-close]").click();
+check("fundraiser closes", document.querySelector("#qlist .pill").textContent === "closed");
+dom.window.confirm = () => true;
+document.querySelector("#qlist [data-del]").click();
+check("fundraiser deletes", document.querySelectorAll("#qlist .fund").length === 0);
+
 check("no script errors", errors.length === 0, errors.join(" | "));
 
 console.log("PASS " + ok.length);

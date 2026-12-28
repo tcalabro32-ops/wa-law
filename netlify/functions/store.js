@@ -32,17 +32,32 @@ const TABLES = {
   cases: ["t", "r", "n"],
   comm: ["t", "n"],
   events: ["t", "w", "w2", "c"],
-  queries: ["t", "w", "g"],
+  queries: ["t", "w", "g", "org", "raised", "due", "state", "budget", "updates", "link"],
 };
 
-const MAX = { t: 300, r: 200, n: 4000, w: 200, w2: 40, c: 2000, g: 100000000 };
+const MAX = {
+  t: 300,
+  r: 200,
+  n: 4000,
+  w: 200,
+  w2: 40,
+  c: 2000,
+  g: 100000000,
+  org: 200,
+  raised: 100000000,
+  due: 20,
+  state: 20,
+  budget: 20000,
+  updates: 20000,
+  link: 500,
+};
 
 const load = async () => {
   const [cases, comm, events, queries, watch] = await Promise.all([
     db.sql`SELECT id, t, r, n, created_at FROM trail_cases ORDER BY id`,
     db.sql`SELECT id, t, n, created_at FROM trail_comm ORDER BY id`,
     db.sql`SELECT id, t, w, w2, c, created_at FROM trail_events ORDER BY id`,
-    db.sql`SELECT id, t, w, g, created_at FROM trail_queries ORDER BY id`,
+    db.sql`SELECT id, t, w, g, org, raised, due, state, budget, updates, link, created_at FROM trail_queries ORDER BY id`,
     db.sql`SELECT act, seen_at FROM watch ORDER BY act`,
   ]);
   const seen = {};
@@ -63,9 +78,23 @@ const add = async (table, raw) => {
     [out] = await db.sql`INSERT INTO trail_events (t, w, w2, c) VALUES (${row.t}, ${row.w}, ${row.w2}, ${row.c}) RETURNING id`;
   } else {
     const g = Math.min(Math.max(parseInt(row.g, 10) || 0, 0), MAX.g);
-    [out] = await db.sql`INSERT INTO trail_queries (t, w, g) VALUES (${row.t}, ${row.w}, ${g}) RETURNING id`;
+    const raised = Math.min(Math.max(parseInt(row.raised, 10) || 0, 0), MAX.raised);
+    const state = ["open", "funded", "closed"].includes(row.state) ? row.state : "open";
+    [out] = await db.sql`INSERT INTO trail_queries (t, w, g, org, raised, due, state, budget, updates, link)
+      VALUES (${row.t}, ${row.w}, ${g}, ${row.org}, ${raised}, ${row.due}, ${state}, ${row.budget}, ${row.updates}, ${row.link}) RETURNING id`;
   }
   return out.id;
+};
+
+const updateQuery = async (id, patch) => {
+  const raised = Math.min(Math.max(parseInt(patch?.raised, 10) || 0, 0), MAX.raised);
+  const state = ["open", "funded", "closed"].includes(patch?.state) ? patch.state : "open";
+  const [out] = await db.sql`
+    UPDATE trail_queries
+    SET raised = ${raised}, state = ${state}, updates = ${cut(patch?.updates, MAX.updates)}
+    WHERE id = ${id}
+    RETURNING id`;
+  return out?.id;
 };
 
 const saveWatch = async (watch) => {
@@ -102,6 +131,19 @@ export default async (req) => {
       if (!TABLES[body.table]) return fail(400, "Unknown table");
       if (!String(body.row?.t ?? "").trim()) return fail(400, "A title is required");
       return Response.json({ row: { id: await add(body.table, body.row) } });
+    }
+
+    if (body.action === "update") {
+      if (body.table !== "queries") return fail(400, "Unknown table");
+      if (!body.id) return fail(400, "An id is required");
+      return Response.json({ row: { id: await updateQuery(body.id, body.patch) } });
+    }
+
+    if (body.action === "del") {
+      if (body.table !== "queries") return fail(400, "Unknown table");
+      if (!body.id) return fail(400, "An id is required");
+      await db.sql`DELETE FROM trail_queries WHERE id = ${body.id}`;
+      return Response.json({ ok: true });
     }
 
     if (body.action === "watch") return Response.json(await saveWatch(body.watch).then(() => ({ ok: true })));
