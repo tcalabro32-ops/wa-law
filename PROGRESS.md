@@ -114,3 +114,9 @@
 - Status: Completed
 - Summary: Elements for fraud - conspiracy to defraud and using position of trust
 - Gate counts: All gates passing
+
+## Batch 16 (fraud sections)
+- Sections: 416-418
+- Status: Completed
+- Summary: Elements for fraud - taking reward for recovery of property, possessing stolen property, and signing false documents
+- Gate counts: All gates passing
