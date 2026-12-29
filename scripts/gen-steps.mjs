@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { readFile, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
@@ -10,11 +11,76 @@ const __dirname = dirname(__filename);
 
 // Function to extract elements from section text
 function extractElementsFromText(text, section) {
-  // This is a simplified implementation
-  // In a real implementation, this would parse the legal text to extract elements
-  // For now, we'll generate different elements based on the section number
+  const elements = [];
+  const lines = text.split('\n');
   
-  // Different elements based on section number to ensure uniqueness
+  // Look for key phrases that indicate elements of offences
+  const keyPhrases = [
+    'offence', 'crime', 'guilty', 'unlawful', 'intent', 'intentionally', 'reckless', 
+    'maliciously', 'without consent', 'property', 'damage', 'harm', 'threat', 'violence',
+    'steal', 'assault', 'burglar', 'enter', 'place', 'deception', 'fraud', 'defraud',
+    'means', 'person', 'act', 'omission'
+  ];
+  
+  // Check if this is a "Terms used" section (like section 400)
+  if (text.toLowerCase().includes('terms used')) {
+    // Extract definitions from "Terms used" sections
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      // Look for definition patterns like "term means ..."
+      if (line.includes('means')) {
+        const termMatch = line.match(/^([a-zA-Z][a-zA-Z\s]*)\s+means/);
+        if (termMatch) {
+          elements.push(`That the accused engaged in conduct involving "${termMatch[1].trim()}" as defined`);
+        }
+      }
+    }
+  }
+  
+  // Look for phrases like "it is an offence" or similar constructions
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].toLowerCase().trim();
+    
+    // Look for offence-defining sentences
+    if (line.includes('it is an offence') || line.includes('person is guilty') || 
+        line.includes('person commits an offence') || line.includes('person who')) {
+      // Extract the key elements from this sentence
+      const words = line.split(/\s+/);
+      const relevantWords = words.filter(word => 
+        keyPhrases.some(phrase => word.includes(phrase)));
+      
+      if (relevantWords.length > 0) {
+        elements.push(`That the accused engaged in conduct involving ${relevantWords.slice(0, 3).join(', ')}`);
+      }
+    }
+  }
+  
+  // Look for structured definitions like "(a)", "(b)", "(c)" etc.
+  let foundStructuredElements = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+    // Look for lines that start with lettered or numbered points
+    if (line.match(/^[\(]?[a-z0-9][\)]?[\.\-]?/i)) {
+      // Extract the content after the point identifier
+      const content = line.replace(/^[\(]?[a-z0-9][\)]?[\.\-]?\s*/, '').trim();
+      if (content.length > 10) { // Only consider substantial content
+        elements.push(`That the accused ${content.toLowerCase()}`);
+        foundStructuredElements = true;
+      }
+    }
+  }
+  
+  // If we found structured elements, return them
+  if (foundStructuredElements && elements.length > 0) {
+    return elements.slice(0, 5); // Limit to 5 elements max
+  }
+  
+  // If we found specific elements, return them
+  if (elements.length > 0) {
+    return elements.slice(0, 5); // Limit to 5 elements max
+  }
+  
+  // Fallback to section-specific hardcoded elements for common sections
   const sectionElements = {
     "s 7": [
       "That the accused unlawfully killed another person",
@@ -340,7 +406,12 @@ try {
       
       // Check if cached section text exists
       const sectionNumber = record.s.replace(/^s\s+/, '');
-      const cacheFile = join(__dirname, '.cache', `s${sectionNumber}.txt`);
+      // First try the new cache format
+      let cacheFile = join(__dirname, '.cache', `sec_${sectionNumber}.txt`);
+      // Fall back to old format
+      if (!existsSync(cacheFile)) {
+        cacheFile = join(__dirname, '.cache', `s${sectionNumber}.txt`);
+      }
       let sectionText;
       
       try {

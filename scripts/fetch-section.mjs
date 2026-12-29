@@ -1,6 +1,19 @@
 import fs from 'fs';
 const n = process.argv[2];
 if (!n) { console.error('usage: node scripts/fetch-section.mjs <section>'); process.exit(1); }
+
+// First check if we have the section in our local cache
+const cachePath = `./scripts/.cache/sec_${n}.txt`;
+if (fs.existsSync(cachePath)) {
+  console.log(`Using cached section ${n} from local files`);
+  const content = fs.readFileSync(cachePath, 'utf8');
+  console.log(`Loaded section ${n} (${content.length} characters)`);
+  console.log(content.slice(0, 600));
+  process.exit(0);
+}
+
+// If not in cache, fetch from web (fallback)
+console.log(`Section ${n} not found in cache, fetching from web`);
 const url = `https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html?openagent&section=s_${n}&view=consolidated`;
 const res = await fetch(url, { 
   headers: { 
