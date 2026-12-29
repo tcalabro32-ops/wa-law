@@ -123,3 +123,9 @@ SKIPPED:
 - Status: Completed
 - Summary: Elements for assault with intent to rob and for demanding property under threat, with the three-tier penalty for the assault
 - Gate counts: All gates passing
+
+## Batch 18 (robbery-stealing family)
+- Sections: 397, 398, 399
+- Status: Completed
+- Summary: Elements for demanding with threats to extort, threats to extort, and procuring a deed by threat with intent to defraud
+- Gate counts: All gates passing

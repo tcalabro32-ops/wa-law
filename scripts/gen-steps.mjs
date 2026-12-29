@@ -136,6 +136,21 @@ function extractElementsFromText(text, section) {
       "That the accused demanded property from a person",
       "that the accused made the demand with intent to steal the property",
       "that the demand carried threats of injury or detriment of any kind if the demand was not complied with"
+    ],
+    "s 397": [
+      "That the accused demanded anything from, or that anything be procured to be done or omitted to be done by, a person",
+      "that the accused made the demand without reasonable cause",
+      "that the demand carried threats of any injury or detriment of any kind to be caused to any person, either by the offender or any other person, if the demand was not complied with",
+      "that the accused acted with intent to extort or gain anything from any person"
+    ],
+    "s 398": [
+      "That the accused accused or threatened to accuse any person of committing an indictable offence, or of offering or making a solicitation or threat to commit an indictable offence",
+      "that the accused acted with intent to extort or gain anything from any person"
+    ],
+    "s 399": [
+      "That the accused compelled or induced a person to execute, make, accept, endorse, alter, or destroy a valuable security, or to write, impress, or affix a name or seal upon paper or parchment to be used as a valuable security",
+      "that the accused acted with intent to defraud",
+      "that the accused acted by means of unlawful violence or restraint to the person of another, or threats of violence or restraint, or accusations or threats of accusing any person of committing an indictable offence, or offering or making solicitations or threats to commit an indictable offence"
     ]
   };
   
@@ -201,7 +216,10 @@ function generateSteps(elements, section) {
     "s 390": "Fraudulently diverting power carries 3 years imprisonment",
     "s 392": "Robbery carries 14 years, 20 years in circumstances of aggravation, and life if armed or pretending to be armed with a dangerous or offensive weapon",
     "s 393": "Assault with intent to rob carries 10 years, 14 years where armed or in circumstances of aggravation, and life where both",
-    "s 396": "Demanding property with threats and intent to steal carries 3 years imprisonment"
+    "s 396": "Demanding property with threats and intent to steal carries 3 years imprisonment",
+    "s 397": "Demanding property with threats with intent to extort or gain carries 14 years imprisonment",
+    "s 398": "Threats with intent to extort etc carries 20 years imprisonment",
+    "s 399": "Procuring execution of deed etc. by threat etc. with intent to defraud carries 14 years imprisonment"
   };
   
   if (additionalSteps[section]) {
