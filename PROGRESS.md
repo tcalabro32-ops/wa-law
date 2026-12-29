@@ -102,3 +102,9 @@
 - Status: Completed
 - Summary: Elements for additional burglary provisions and fraud
 - Gate counts: All gates passing
+
+## Batch 14 (fraud sections)
+- Sections: 410-412
+- Status: Completed
+- Summary: Elements for fraud - obtaining property by deception, causing loss by deception, and false representation
+- Gate counts: All gates passing
