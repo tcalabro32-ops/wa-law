@@ -7,10 +7,7 @@
     "h": "Principal offenders",
     "q": "When an offence is committed, each of the following persons is deemed to have taken part in committing the offence and to be guilty of the offence, and may be charged with actually committing it, that is to say — (a)Every person who actually does the act or makes the omission which constitutes the offence; (b)Every person who does or omits to do any act for the purpose of enabling or aiding another person to commit the offence; (c)Every person who aids another person in committing the offence; (d)Any person who counsels or procures any other person to commit the offence. In the fourth case he may be charged either with himself committing the offence or with counselling or procuring its commission. A conviction of counselling or procuring the commission of an offence entails the same consequences in all respects as a conviction of committing the offence. Any person who procures another to do or omit to do any act of such a nature that, if he had himself done the act or made the omission, the act or omission would have constituted an offence on his part, is guilty of an offence of the ",
     "pl": "Anyone who actually does the act, helps it, aids it, or counsels or procures it is treated as a principal to the offence.",
-    "el": [
-      "That the offence was committed",
-      "That you did the act, aided, enabled or counselled it"
-    ],
+    "el": "That the accused takes part in committing an offence; that the accused actually does the act or makes the omission which constitutes the offence; that the accused does or omits to do any act for the purpose of enabling or aiding another person to commit the offence; that the accused aids another person in committing the offence; that the accused counsels or procures any other person to commit the offence",
     "pen": "the same penalty as the offence itself.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -52,9 +49,7 @@
     "h": "Offence procured in WA to be committed out of WA",
     "q": "Any person who, while in Western Australia, procures another to do an act or make an omission at a place not in Western Australia of such a nature that, if he had himself done the act or made the omission in Western Australia, he would have been guilty of an offence, and that, if he had himself done the act or made the omission, he would have been guilty of an offence under the laws in force in the place where the act or omission is done or made, is guilty of an offence of the same kind, and is liable to the same punishment, as if the act had been done or the omission had been made in Western Australia, but so that the punishment does not exceed that which he would have incurred under the laws in force in the place where the act was done or the omission was made, if he had himself done the act or made the omission.",
     "pl": "You commit this offence if you are the person who while in Western Australia, procures another to do an act or make an omission at a place not in Western Australia of such a nature that, if he had himself done the act or made the omission in Western Australia, he would have been guilty of an offence, and that, if he had himself done the act or made the omission, he would have been guilty of an offence under the laws in force in the place where the act or omission is done or made.",
-    "el": [
-      "That you were the person who while in Western Australia, procures another to do an act or make an omission at a place not in Western Australia of such a nature that, if he had himself done the act or made the omission in Western Australia, he would have been guilty of an offence, and that, if he had himself done the act or made the omission, he would have been guilty of an offence under the laws in force in the place where the act or omission is done or made."
-    ],
+    "el": "That the accused procures another person to do an act or make an omission at a place not in Western Australia; that the act or omission is of such a nature that, if the accused had done it in Western Australia, he would have been guilty of an offence; that the act or omission would constitute an offence under the laws in force in the place where it was done or made",
     "pen": "to the same punishment, as if the act had been done or the omission had been made in Western Australia, but so that the punishment does not exceed that which he would have incurred under the laws in force in the place where the act was done or the omission was made, if he had himself done the act or made the omission.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -97,9 +92,7 @@
     "h": "Oath to kill person",
     "q": "Any person who — (1)Administers or is present at and consents to the administering of, any oath, or engagement in the nature of an oath, purporting to bind the person who takes it to kill any person; or (2)Takes any such oath or engagement, not being compelled to do so; or (3)Attempts to induce any person to take any such oath or engagement; is guilty of a crime, and is liable to imprisonment for 20 years.",
     "pl": "You commit this offence if you are the person who administers or is present at and consents to the administering of, any oath, or engagement in the nature of an oath, purporting to bind the person who takes it to kill any person; or (2)Takes any such oath or engagement, not being compelled to do so; or (3)Attempts to induce any person to take any such oath or engagement.",
-    "el": [
-      "That you were the person who administers or is present at and consents to the administering of, any oath, or engagement in the nature of an oath, purporting to bind the person who takes it to kill any person; or (2)Takes any such oath or engagement, not being compelled to do so; or (3)Attempts to induce any person to take any such oath or engagement."
-    ],
+    "el": "That the accused administers or is present at and consents to the administering of any oath purporting to bind a person to kill; that the accused takes any such oath or engagement, not being compelled to do so; that the accused attempts to induce any person to take any such oath or engagement",
     "pen": "to imprisonment for 20 years.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -143,10 +136,7 @@
     "h": "Other unlawful oaths",
     "q": "Any person who — (1)Administers, or is present at and consents to the administering of, any oath or engagement in the nature of an oath purporting to bind the person who takes it to act in any of the ways following, that is to say — (a)To engage in any seditious enterprise; (b)To commit any indictable offence other than one entailing the killing of a person; (c)To disturb the public peace; (d)To be of any association, society, or confederacy formed for the purpose of doing any such act as aforesaid; (e)To obey the orders or commands of any committee or body of men not lawfully constituted, or of any leader or commander or other person not having authority by law for that purpose; (f)Not to inform or give evidence against any associate, confederate, or other person; (g)Not to reveal or discover any unlawful association, society, or confederacy, or any illegal act done or to be done, or any illegal oath or engagement that may have been administered or tendered to or taken by himself or any other person, or the import of any such oath or engagement; or (2)Takes any such oath or engageme",
     "pl": "Administering, or taking, an unlawful oath that binds a person to sedition, crime, a breach of the peace or an unlawful association is a crime.",
-    "el": [
-      "That an oath or engagement was administered or taken",
-      "That it purported to bind the person to one of the listed purposes"
-    ],
+    "el": "That the accused administers or is present at and consents to the administering of any oath purporting to bind a person to act unlawfully; that the accused takes any such oath or engagement, not being compelled to do so; that the unlawful act includes engaging in seditious enterprise, committing indictable offences, disturbing public peace, joining unlawful associations, obeying unlawful commands, not informing against associates, or not revealing unlawful activities",
     "pen": "imprisonment for 7 years.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -188,9 +178,7 @@
     "h": "Unlawful military activities",
     "q": "(1)Any person who — (a)In contravention of the directions of a proclamation by the Governor in Council in that behalf trains or drills any other person to the use of arms or the practice of military exercise, movements, or evolutions; or (b)Is present at any meeting or assembly of persons held in contravention of the directions of any such proclamation, for the purpose of there training or drilling any other person to the use of arms or the practice of military exercise, movements, or evolutions; is guilty of a crime, and is liable to imprisonment for 7 years. (2)Any person who, at any meeting or assembly held in contravention of the directions of a proclamation of the Governor in Council in that behalf, is trained or drilled to the use of arms or the practice of military exercise, movements, or evolutions, or who is present at any such meeting or assembly for the purpose of being so trained or drilled, is guilty of a crime, and is liable to imprisonment for 2 years. (3)A prosecution for any of the offences defined in this section must be begun within 6 months after the offence is co",
     "pl": "You commit this offence if you are the person who in contravention of the directions of a proclamation by the Governor in Council in that behalf trains or drills any other person to the use of arms or the practice of military exercise, movements, or evolutions; or (b)Is present at any meeting or assembly of persons held in contravention of the directions of any such proclamation, for the purpose of there training or drilling any other person to the use of arms or the practice of military exercise, movements, or evolutions.",
-    "el": [
-      "That you were the person who in contravention of the directions of a proclamation by the Governor in Council in that behalf trains or drills any other person to the use of arms or the practice of military exercise, movements, or evolutions; or (b)Is present at any meeting or assembly of persons held in contravention of the directions of any such proclamation, for the purpose of there training or drilling any other person to the use of arms or the practice of military exercise, movements, or evolutions."
-    ],
+    "el": "That the accused trains or drills any other person to the use of arms or military exercises in contravention of a proclamation; that the accused is present at any meeting or assembly held in contravention of directions for training others in military exercises; that the accused is trained or drilled to the use of arms or military exercises at such a meeting or assembly",
     "pen": "to imprisonment for 7 years.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -232,9 +220,7 @@
     "h": "Sedition",
     "q": "Any person who — (1)Conspires with any person to carry into execution a seditious enterprise; or (2)Advisedly publishes any seditious words or writing; is guilty of a crime, and is liable to imprisonment for 3 years. A prosecution for any of the offences defined in this section must be begun within 6 months after the offence is committed.",
     "pl": "You commit this offence if you are the person who conspires with any person to carry into execution a seditious enterprise; or (2)Advisedly publishes any seditious words or writing.",
-    "el": [
-      "That you were the person who conspires with any person to carry into execution a seditious enterprise; or (2)Advisedly publishes any seditious words or writing."
-    ],
+    "el": "That the accused conspires with any person to carry into execution a seditious enterprise; that the accused himself publishes any seditious words or writing",
     "pen": "to imprisonment for 3 years.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -277,9 +263,7 @@
     "h": "Interfering with Governor or Ministers",
     "q": "Any person who — (1)Does any act calculated to interfere with the free exercise by the Governor of the duties or authority of his office; or (2)Does any act calculated to interfere with the free exercise by a member of the Executive Council of the duties or authority of his office as a member of the Executive Council or as a Minister of State; is guilty of a crime, and is liable to imprisonment for 3 years. Summary conviction penalty: imprisonment for 2 years and a fine of $24 000.",
     "pl": "You commit this offence if you are the person who does any act calculated to interfere with the free exercise by the Governor of the duties or authority of his office; or (2)Does any act calculated to interfere with the free exercise by a member of the Executive Council of the duties or authority of his office as a member of the Executive Council or as a Minister of State.",
-    "el": [
-      "That you were the person who does any act calculated to interfere with the free exercise by the Governor of the duties or authority of his office; or (2)Does any act calculated to interfere with the free exercise by a member of the Executive Council of the duties or authority of his office as a member of the Executive Council or as a Minister of State."
-    ],
+    "el": "That the accused does any act calculated to interfere with the free exercise by the Governor of the duties or authority of his office; that the accused does any act calculated to interfere with the free exercise by a member of the Executive Council of the duties or authority of his office",
     "pen": "to imprisonment for 3 years. Summary conviction penalty: imprisonment for 2 years and a fine of $24 000.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -321,9 +305,7 @@
     "h": "Interfering with legislature",
     "q": "Any person who, by force or fraud, interferes or attempts to interfere with the free exercise by either House of Parliament of their authority, or with the free exercise by any member of either House of his duties or authority as such member or as a member of a committee of either House, or of a joint committee of both Houses, is guilty of a crime, and is liable to imprisonment for 3 years. Summary conviction penalty: imprisonment for 2 years and a fine of $24 000.",
     "pl": "You commit this offence if you are the person who by force or fraud, interferes or attempts to interfere with the free exercise by either House of Parliament of their authority, or with the free exercise by any member of either House of his duties or authority as such member or as a member of a committee of either House, or of a joint committee of both Houses.",
-    "el": [
-      "That you were the person who by force or fraud, interferes or attempts to interfere with the free exercise by either House of Parliament of their authority, or with the free exercise by any member of either House of his duties or authority as such member or as a member of a committee of either House, or of a joint committee of both Houses."
-    ],
+    "el": "That the accused by force or fraud, interferes or attempts to interfere with the free exercise by either House of Parliament of their authority; that the accused interferes or attempts to interfere with the free exercise by any member of either House of his duties or authority as such member",
     "pen": "to imprisonment for 3 years. Summary conviction penalty: imprisonment for 2 years and a fine of $24 000.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -366,9 +348,7 @@
     "h": "Disturbing Parliament",
     "q": "Any person who — (1)Does any act calculated to disturb either House of Parliament while in session; or (2)Commits any disorderly conduct in the immediate view and presence of either House of Parliament while in session, calculated and tending to interrupt its proceedings or to impair the respect due to its authority; is guilty of a crime, and is liable to imprisonment for 3 years. Summary conviction penalty: imprisonment for 12 months and a fine of $12 000.",
     "pl": "You commit this offence if you are the person who does any act calculated to disturb either House of Parliament while in session; or (2)Commits any disorderly conduct in the immediate view and presence of either House of Parliament while in session, calculated and tending to interrupt its proceedings or to impair the respect due to its authority.",
-    "el": [
-      "That you were the person who does any act calculated to disturb either House of Parliament while in session; or (2)Commits any disorderly conduct in the immediate view and presence of either House of Parliament while in session, calculated and tending to interrupt its proceedings or to impair the respect due to its authority."
-    ],
+    "el": "That the accused does any act calculated to disturb either House of Parliament while in session; that the accused commits any disorderly conduct in the immediate view and presence of either House of Parliament while in session",
     "pen": "to imprisonment for 3 years. Summary conviction penalty: imprisonment for 12 months and a fine of $12 000.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -410,9 +390,7 @@
     "h": "False evidence before Parliament",
     "q": "Any person who in the course of an examination before either House of Parliament, or before a committee of either House, or before a joint committee of both Houses, knowingly gives a false answer to any lawful and relevant question put to him in the course of the examination, is guilty of a crime, and is liable to imprisonment for 7 years.",
     "pl": "You commit this offence if you are the person who in the course of an examination before either House of Parliament, or before a committee of either House, or before a joint committee of both Houses, knowingly gives a false answer to any lawful and relevant question put to him in the course of the examination.",
-    "el": [
-      "That you were the person who in the course of an examination before either House of Parliament, or before a committee of either House, or before a joint committee of both Houses, knowingly gives a false answer to any lawful and relevant question put to him in the course of the examination."
-    ],
+    "el": "That the accused in the course of an examination before either House of Parliament, or before a committee of either House, or before a joint committee of both Houses, knowingly gives a false answer to any lawful and relevant question put to him",
     "pen": "to imprisonment for 7 years.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
@@ -455,9 +433,7 @@
     "h": "Threatening witness before Parliament",
     "q": "Any person who — (1)Threatens to do any injury, or cause any detriment of any kind to another with intent to prevent or hinder that other person from giving evidence before either House of Parliament, or before a committee of either House, or before a joint committee of both Houses; or (2)Threatens, or in any way punishes, damnifies, or injures, or attempts to punish, damnify, or injure any other person for having given such evidence, or on account of the evidence which he has given, unless such evidence was given in bad faith; is guilty of a crime, and is liable, on conviction, to imprisonment for 5 years. Summary conviction penalty: imprisonment for 2 years and a fine of $24 000.",
     "pl": "You commit this offence if you are the person who threatens to do any injury, or cause any detriment of any kind to another with intent to prevent or hinder that other person from giving evidence before either House of Parliament, or before a committee of either House, or before a joint committee of both Houses; or (2)Threatens, or in any way punishes, damnifies, or injures, or attempts to punish, damnify, or injure any other person for having given such evidence, or on account of the evidence which he has given, unless such evidence was given in bad faith.",
-    "el": [
-      "That you were the person who threatens to do any injury, or cause any detriment of any kind to another with intent to prevent or hinder that other person from giving evidence before either House of Parliament, or before a committee of either House, or before a joint committee of both Houses; or (2)Threatens, or in any way punishes, damnifies, or injures, or attempts to punish, damnify, or injure any other person for having given such evidence, or on account of the evidence which he has given, unless such evidence was given in bad faith."
-    ],
+    "el": "That the accused threatens to do any injury, or cause any detriment of any kind to another with intent to prevent or hinder that other person from giving evidence before either House of Parliament; that the accused threatens, or in any way punishes, damnifies, or injures, or attempts to punish, damnify, or injure any other person for having given such evidence",
     "pen": "on conviction, to imprisonment for 5 years. Summary conviction penalty: imprisonment for 2 years and a fine of $24 000.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
     "aka": [],
