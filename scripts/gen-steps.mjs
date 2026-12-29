@@ -195,6 +195,12 @@ function extractElementsFromText(text, section) {
       "That the accused made or had in possession a key or instrument",
       "that the key or instrument was adapted or intended for use in a particular place",
       "that the accused did not have consent from the owner"
+    ],
+    "s 408": [
+      "That the accused committed an act related to burglary",
+      "that the act was in connection with entering a place",
+      "that it was another person's place",
+      "that the accused lacked consent"
     ]
   };
   
@@ -270,7 +276,8 @@ function generateSteps(elements, section) {
     "s 403": "Night burglary carries increased penalties according to the circumstances",
     "s 404": "Breaking and entering in connection with burglary carries increased penalties according to the circumstances",
     "s 405": "Being found armed in connection with burglary carries increased penalties according to the circumstances",
-    "s 406": "Making keys etc. in connection with burglary carries increased penalties according to the circumstances"
+    "s 406": "Making keys etc. in connection with burglary carries increased penalties according to the circumstances",
+    "s 408": "Additional burglary provisions carry penalties according to the circumstances"
   };
   
   if (additionalSteps[section]) {
