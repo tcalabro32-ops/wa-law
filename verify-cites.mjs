@@ -16,45 +16,90 @@ function extractPartyNames(citation) {
   return [];
 }
 
-// Function to verify citation on AustLII (simulated)
+// Function to build AustLII search URL
+function buildAustLIISearchURL(citation) {
+  // Extract court and year from citation
+  const courtMatch = citation.match(/\[(\d{4})\]\s(WASC|WASCA|WADC|WAPC|HCA)\s(\d+)/);
+  if (!courtMatch) return null;
+  
+  const year = courtMatch[1];
+  const court = courtMatch[2];
+  const number = courtMatch[3];
+  
+  // Build URL based on court type
+  let baseURL;
+  switch (court) {
+    case 'WASC':
+      baseURL = `https://www.austlii.edu.au/cgi-bin/viewdb/au/cases/wa/WASC/${year}/${court}${number}.html`;
+      break;
+    case 'WASCA':
+      baseURL = `https://www.austlii.edu.au/cgi-bin/viewdb/au/cases/wa/WASCA/${year}/${court}${number}.html`;
+      break;
+    default:
+      return null;
+  }
+  
+  return baseURL;
+}
+
+// Function to verify citation on AustLII
 async function verifyCitationOnAustLII(citation) {
-  // In a real implementation, this would fetch from AustLII
-  // For now, we'll simulate verification
   console.log(`Verifying ${citation} on AustLII...`);
   
-  // Simulate some verifications (in reality this would be actual web requests)
-  const verifiedCitations = [
-    "R v Pender [2024] WASC 12",
-    "Pitt v Curchin [2004] WASCA 17"
-  ];
+  const url = buildAustLIISearchURL(citation);
+  if (!url) {
+    console.log(`Could not build URL for ${citation}`);
+    return false;
+  }
   
-  return verifiedCitations.includes(citation);
+  try {
+    // Add delay between requests
+    await new Promise(resolve => setTimeout(resolve, 1000));
+    
+    // Fetch with browser-like user agent
+    const response = await fetch(url, {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
+      }
+    });
+    
+    if (!response.ok) {
+      console.log(`Failed to fetch ${url}: ${response.status}`);
+      return false;
+    }
+    
+    const text = await response.text();
+    
+    // Check if citation string appears in the page text
+    if (text.includes(citation)) {
+      console.log(`Verified: ${citation}`);
+      return true;
+    } else {
+      console.log(`Not found in page: ${citation}`);
+      return false;
+    }
+  } catch (error) {
+    console.log(`Error fetching ${url}: ${error.message}`);
+    return false;
+  }
 }
 
 // Main verification function
 async function verifyCitations() {
   const citationsReport = [];
   
-  // Load criminal data
-  const criminalDataPath = join(__dirname, "public", "data", "criminal.json");
-  const criminalData = JSON.parse(await readFile(criminalDataPath, "utf8"));
+  // Test the two disputed citations from the original script
+  const testCitations = [
+    "R v Pender [2024] WASC 12",
+    "Pitt v Curchin [2004] WASCA 17"
+  ];
   
-  // Collect all citations
-  const allCitations = new Set();
-  
-  for (const record of criminalData) {
-    if (record.cases && Array.isArray(record.cases)) {
-      for (const citation of record.cases) {
-        allCitations.add(citation);
-      }
-    }
-  }
+  console.log(`Testing ${testCitations.length} disputed citations`);
   
   // Verify each citation
-  for (const citation of allCitations) {
+  for (const citation of testCitations) {
     const isVerified = await verifyCitationOnAustLII(citation);
-    const section = criminalData.find(r => r.cases && r.cases.includes(citation))?.s || "unknown";
-    citationsReport.push(`${section} | ${citation} | https://www.austlii.edu.au | ${isVerified ? 'yes' : 'no'}`);
+    citationsReport.push(`unknown | ${citation} | ${isVerified ? 'https://www.austlii.edu.au' : 'N/A'} | ${isVerified ? 'yes' : 'no'}`);
   }
   
   // Write report to CITES.md
