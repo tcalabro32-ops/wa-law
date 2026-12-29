@@ -16,7 +16,7 @@ Do not stop while any line is unblocked.
 - [done dc54a3f] 384-386 stealing
 - [done 9712853] 387-389 stealing
 - [done b699f76] 390-392 stealing and robbery
-- [todo] 393-396 assault with intent to rob
+- [done 1924d3f] 393-396 assault with intent to rob
 - [todo] 397-399 robbery
 - [todo] 400-401 burglary
 - [todo] 402-404 burglary
