@@ -55,6 +55,21 @@ function extractElementsFromText(text, section) {
       "That the accused committed a public nuisance",
       "that it interfered with public rights",
       "that it caused inconvenience to the community"
+    ],
+    "s 378": [
+      "That the accused took, or converted to the accused's own use, a thing capable of being stolen",
+      "that the thing was the property of another person",
+      "that the accused acted fraudulently, with intent to permanently deprive the owner"
+    ],
+    "s 379": [
+      "That the accused concealed, or took from its place of deposit, a register the law requires or authorises to be kept",
+      "that the register authenticates or records title to property, or records births, baptisms, marriages, deaths or burials, or was a required copy sent to a public officer",
+      "that the accused did so with intent to defraud"
+    ],
+    "s 380": [
+      "That the accused concealed a testamentary instrument",
+      "that the instrument was a will or other testamentary instrument, whether the testator was living or dead",
+      "that the accused concealed it with intent to defraud"
     ]
   };
   
@@ -104,7 +119,10 @@ function generateSteps(elements, section) {
     "s 51": "Indecent assault has a maximum penalty of 10 years imprisonment",
     "s 52": "Stealing has a maximum penalty of 10 years imprisonment for values over $5,000",
     "s 54": "Unlawful damage to property has varying penalties depending on value",
-    "s 55": "Public nuisance offences carry penalties up to 2 years imprisonment"
+    "s 55": "Public nuisance offences carry penalties up to 2 years imprisonment",
+    "s 378": "Stealing carries 7 years imprisonment generally, and 10 years where the thing stolen is a testamentary instrument or an aircraft",
+    "s 379": "Concealing an official register carries 14 years imprisonment",
+    "s 380": "Concealing a will carries 14 years imprisonment"
   };
   
   if (additionalSteps[section]) {

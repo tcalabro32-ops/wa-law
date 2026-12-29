@@ -87,3 +87,9 @@ SKIPPED:
 - Sections: 176, 177, 178, 181, 186, 187, 190, 191
 - Status: Completed
 - Gate counts: All gates passing
+
+## Batch 12 (robbery-stealing family)
+- Sections: 378, 379, 380
+- Status: Completed
+- Summary: Elements written for stealing, concealing an official register and concealing a will, each with its own penalty step
+- Gate counts: All gates passing
