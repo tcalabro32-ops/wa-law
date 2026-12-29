@@ -62,3 +62,8 @@ SKIPPED:
 - Sections: 99, 100, 101, 102, 103, 104, 105, 106
 - Status: Completed
 - Gate counts: All gates passing
+
+## Batch 7 (homicide family)
+- Sections: 121, 122, 123, 127, 128, 129, 130, 131
+- Status: Completed
+- Gate counts: All gates passing
