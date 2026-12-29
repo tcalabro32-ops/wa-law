@@ -52,3 +52,13 @@ SKIPPED:
 - Sections: 79, 80, 80A, 80B, 80C, 80D, 81, 82
 - Status: Completed
 - Gate counts: All gates passing
+
+## Batch 5 (homicide family)
+- Sections: 83, 85, 86, 87, 88, 96, 97, 98
+- Status: Completed
+- Gate counts: All gates passing
+
+## Batch 6 (homicide family)
+- Sections: 99, 100, 101, 102, 103, 104, 105, 106
+- Status: Completed
+- Gate counts: All gates passing
