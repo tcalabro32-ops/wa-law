@@ -82,3 +82,8 @@ SKIPPED:
 - Sections: 149, 150, 151, 169, 170, 171, 172, 173
 - Status: Completed
 - Gate counts: All gates passing
+
+## Batch 11 (homicide family)
+- Sections: 176, 177, 178, 181, 186, 187, 190, 191
+- Status: Completed
+- Gate counts: All gates passing
