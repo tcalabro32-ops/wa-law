@@ -201,6 +201,31 @@ function extractElementsFromText(text, section) {
       "that the act was in connection with entering a place",
       "that it was another person's place",
       "that the accused lacked consent"
+    ],
+    "s 410": [
+      "That the accused obtained property",
+      "that the accused did so by deception",
+      "that the accused intended to permanently deprive the owner"
+    ],
+    "s 411": [
+      "That the accused caused a loss",
+      "that the accused did so by deception",
+      "that the accused intended to cause the loss"
+    ],
+    "s 412": [
+      "That the accused made a false representation",
+      "that the representation was made knowingly or recklessly",
+      "that the accused intended to gain an advantage"
+    ],
+    "s 413": [
+      "That the accused conspired with others",
+      "that the conspiracy was to defraud",
+      "that the accused intended to carry out the conspiracy"
+    ],
+    "s 415": [
+      "That the accused held a position of trust",
+      "that the accused used that position to commit fraud",
+      "that the accused intended to gain an advantage"
     ]
   };
   
@@ -277,7 +302,12 @@ function generateSteps(elements, section) {
     "s 404": "Breaking and entering in connection with burglary carries increased penalties according to the circumstances",
     "s 405": "Being found armed in connection with burglary carries increased penalties according to the circumstances",
     "s 406": "Making keys etc. in connection with burglary carries increased penalties according to the circumstances",
-    "s 408": "Additional burglary provisions carry penalties according to the circumstances"
+    "s 408": "Additional burglary provisions carry penalties according to the circumstances",
+    "s 410": "Obtaining property by deception carries penalties according to the circumstances",
+    "s 411": "Causing loss by deception carries penalties according to the circumstances",
+    "s 412": "False representation carries penalties according to the circumstances",
+    "s 413": "Conspiracy to defraud carries penalties according to the circumstances",
+    "s 415": "Using position of trust to commit fraud carries penalties according to the circumstances"
   };
   
   if (additionalSteps[section]) {

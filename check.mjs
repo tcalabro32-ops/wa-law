@@ -133,6 +133,7 @@ try {
   let gateDCount = 0;
   let gateECount = 0;
   let gateFCount = 0;
+  let gateHCount = 0; // Gate H: detect placeholder element text
   
   // Blocklisted placeholder sentences
   const blocklistedSentences = [
@@ -156,6 +157,7 @@ try {
   const defNoteTracker = {}; // Track identical defNotes
   const defRefsTracker = {}; // Track identical defRefs arrays
   const stepsArrays = {};
+  const elArrays = {}; // Track identical el arrays
   
   // Load data from files
   const indexPath = join(__dirname, "public", "data", "index.json");
@@ -360,6 +362,36 @@ try {
       }
     }
     
+    // Gate H: no identical el array across more than five records
+    if (record.el && Array.isArray(record.el)) {
+      // Check for identical el arrays
+      const elKey = JSON.stringify(record.el);
+      if (!elArrays[elKey]) {
+        elArrays[elKey] = { count: 1, sections: [section] };
+      } else {
+        elArrays[elKey].count++;
+        elArrays[elKey].sections.push(section);
+        if (elArrays[elKey].count > 5) {
+          console.log(`Gate H FAIL (${section}): el array identical to more than 5 other records`);
+          gateHCount++;
+          bad++;
+        }
+      }
+      
+      // Additional check for placeholder text in elements
+      for (const element of record.el) {
+        // Check if element contains placeholder text patterns
+        if (element.includes("71iQWAqTkEX4WRnH/mxJ3yazfytXtvOHxaF9aTMtFiWQaDlVrVOT4YjphOy+EEbmU1KMzSK0/XBVqtObTtw3EN4knaIvLGxxJUQLXoXI28pmBbCSGw1IfXDLg3B+zijFHneGa52Qnt/RwdEJN65H/cr4s71wbIwsCEPG+shc82VrecdDQFKsxCB85cBlH7u8cWj6GxQyyGuWZrZJ4y5lKirxUtg0ux6JRcFnZ7GTV+DEnHL35a2j0/7znc/zWPDtNgq6HrEYtFrfVMhGY236/3XNmFdPzbRgMzZw+mIF8+K1p8erNhJwdbKgd/ux+8Y9bYTW39ev6Zvt1ZKPAYe5bw6ulG8Sns6CC2y7ZBy6dfRjmGL8NyW+YUFa8ARZcOSc0WiNwxZGlz1KrREIAxjCRaskMXknELQmmB3U8/s0PEB5crek8hXZDeknCLcmRvfMuf8+JUYUrZH+FXvqS5iN2eHscDKQz+EA6iXmqQvatGaRkPMKxRkD7Smv1od9UNsqzjcVe4iVGI0ptPHNIwQW+wlzGVJc=") ||
+            element.includes("encoded junk") ||
+            element.includes("placeholder") ||
+            (element.length > 50 && element.split(' ').length < 5)) { // Likely encoded content
+          console.log(`Gate H FAIL (${section}): el contains placeholder/encoded text: "${element.substring(0, 100)}..."`);
+          gateHCount++;
+          bad++;
+        }
+      }
+    }
+    
     // Check for blocklisted placeholder sentences in all text fields
     const checkBlocklist = (obj, path = "") => {
       if (typeof obj === "string") {
@@ -386,6 +418,7 @@ try {
   console.log(`Gate D failures: ${gateDCount}`);
   console.log(`Gate E failures: ${gateECount}`);
   console.log(`Gate F failures: ${gateFCount}`);
+  console.log(`Gate H failures: ${gateHCount}`);
 } catch (e) {
   console.log("DATA CONSISTENCY CHECK FAILED", e.message);
   bad++;

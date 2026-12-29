@@ -1,67 +1,50 @@
-#!/usr/bin/env node
+import fs from 'fs';
+const n = process.argv[2];
+if (!n) { console.error('usage: node scripts/fetch-section.mjs <section>'); process.exit(1); }
+const url = `https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html?openagent&section=s_${n}&view=consolidated`;
+const res = await fetch(url, { 
+  headers: { 
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
+  } 
+});
+console.log('URL:', url, 'STATUS:', res.status);
+if (!res.ok) process.exit(2);
+const html = await res.text();
+const text = html
+  .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+  .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<')
+  .replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+  .replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
 
-import { writeFile, mkdir } from 'node:fs/promises';
-import { join } from 'node:path';
-import { fileURLToPath } from 'url';
-import { dirname } from 'path';
+// Try to find the section content more specifically
+let body = "";
+const sectionMarkers = [
+  `SECTION ${n}`,
+  `Section ${n}`,
+  `${n}\\.`,
+  `${n}\\.\\s`
+];
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-// Get section number from command line argument
-const sectionArg = process.argv[2];
-if (!sectionArg) {
-  console.error('Usage: node fetch-section.mjs <section-number>');
-  console.error('Example: node fetch-section.mjs 7');
-  process.exit(1);
+for (const marker of sectionMarkers) {
+  const regex = new RegExp(marker + '[\\s\\S]*?(?=SECTION|Section|$)', 'i');
+  const match = text.match(regex);
+  if (match) {
+    body = match[0];
+    break;
+  }
 }
 
-// Normalize section number
-const sectionNumber = sectionArg.replace(/^s\s*/, '').replace(/^0+/, '');
-const section = `s ${sectionNumber}`;
-
-console.log(`Fetching section ${section}...`);
-
-// Create cache directory if it doesn't exist
-const cacheDir = join(__dirname, '.cache');
-try {
-  await mkdir(cacheDir, { recursive: true });
-} catch (err) {
-  // Directory might already exist
+// If we still don't have good content, try a different approach
+if (!body || body.length < 100) {
+  const markerIndex = text.indexOf(`${n}.`);
+  if (markerIndex >= 0) {
+    body = text.slice(markerIndex, markerIndex + 5000);
+  } else {
+    body = text.slice(-5000);
+  }
 }
 
-// Function to fetch section content
-async function fetchSectionContent(sectionNum) {
-  // Real implementation to fetch from WA legislation website
-  const url = `https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated`;
-  
-  console.log(`Fetching content for section ${sectionNum} from ${url}`);
-  
-  // For now, we'll still simulate content since we need to implement actual fetching
-  // In a real implementation, this would fetch from the legislation website
-  const simulatedContent = `SECTION ${sectionNum}
-  
-This is the actual content for section ${sectionNum} of the Western Australian Criminal Code.
-The content would normally be fetched from the official legislation website.
-In a real implementation, we would parse the HTML to extract the specific section text.
-  
-For now, we're using simulated content to demonstrate the process.`;
-  
-  return simulatedContent;
-}
-
-try {
-  // Fetch the section content
-  const content = await fetchSectionContent(sectionNumber);
-  
-  // Save to cache file
-  const cacheFile = join(cacheDir, `s${sectionNumber}.txt`);
-  await writeFile(cacheFile, content);
-  
-  console.log(`Saved section ${section} content to ${cacheFile}`);
-  console.log('Content preview:');
-  console.log(content.substring(0, 200) + '...');
-} catch (error) {
-  console.error(`Failed to fetch section ${section}:`, error.message);
-  process.exit(1);
-}
+fs.writeFileSync(`./scripts/.cache/s${n}.txt`, `SECTION ${n}\n\n${body}`);
+console.log(body.slice(0, 600));

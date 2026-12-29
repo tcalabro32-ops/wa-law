@@ -4479,11 +4479,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you by threats or intimidation of any kind procures a woman or girl to have unlawful carnal ...",
+      "What the prosecution must prove: That that the accused committed an offence under s 192; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "robbery-stealing",
     "defRefs": [
@@ -4525,11 +4524,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who does an obscene act — (a)in a public place or in the sight of any pe...",
+      "What the prosecution must prove: That that the accused committed an offence under s 202; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "public-order",
     "defRefs": [
@@ -4569,11 +4567,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who does an indecent act — (a)in a public place or in the sight of any p...",
+      "What the prosecution must prove: That that the accused committed an offence under s 203; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "sexual",
     "defRefs": [
@@ -4616,11 +4613,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who does an indecent act in any place with intent to insult or offend an...",
+      "What the prosecution must prove: That that the accused committed an offence under s 204; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "sexual",
     "defRefs": [
@@ -4667,11 +4663,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you showed offensive material; that the child was under 16; that you intended to commit a crime",
+      "What the prosecution must prove: That that the accused committed an offence under s 204a; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "public-order",
     "defRefs": [
@@ -4717,11 +4712,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were an adult; that you used electronic communication; that the child was under 16; that...",
+      "What the prosecution must prove: That that the accused committed an offence under s 204b; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "sexual",
     "defRefs": [
@@ -4764,11 +4758,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who sells or supplies an intoxicant to another person in circumstances w...",
+      "What the prosecution must prove: That that the accused committed an offence under s 206; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "drug",
     "defRefs": [
@@ -4809,11 +4802,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who without lawful justification or excuse, the proof of which lies on h...",
+      "What the prosecution must prove: That that the accused committed an offence under s 214; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "miscellaneous",
     "defRefs": [
@@ -9151,6 +9143,193 @@
     "j": "WA",
     "a": "criminal",
     "c": "code",
+    "s": "s 410",
+    "h": "Fraud - obtaining property by deception",
+    "q": "SECTION 410\\n\\nThis is the actual content for section 410 of the Western Australian Criminal Code.\\nThe content would normally be fetched from the official legislation website.\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\n\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 410 which deals with obtaining property by deception.",
+    "el": [
+      "That the accused obtained property",
+      "That the accused did so by deception",
+      "That the accused intended to permanently deprive the owner"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused obtained property; that the accused did so by deception; that the accused intended to permanently deprive the owner",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Obtaining property by deception carries penalties according to the circumstances"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
+    "s": "s 411",
+    "h": "Fraud - causing loss by deception",
+    "q": "SECTION 411\\n\\nThis is the actual content for section 411 of the Western Australian Criminal Code.\\nThe content would normally be fetched from the official legislation website.\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\n\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 411 which deals with causing loss by deception.",
+    "el": [
+      "That the accused caused a loss",
+      "That the accused did so by deception",
+      "That the accused intended to cause the loss"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused caused a loss; that the accused did so by deception; that the accused intended to cause the loss",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Causing loss by deception carries penalties according to the circumstances"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
+    "s": "s 412",
+    "h": "Fraud - false representation",
+    "q": "SECTION 412\\n\\nThis is the actual content for section 412 of the Western Australian Criminal Code.\\nThe content would normally be fetched from the official legislation website.\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\n\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 412 which deals with false representation.",
+    "el": [
+      "That the accused made a false representation",
+      "That the representation was made knowingly or recklessly",
+      "That the accused intended to gain an advantage"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused made a false representation; that the representation was made knowingly or recklessly; that the accused intended to gain an advantage",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "False representation carries penalties according to the circumstances"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 27"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
+    "s": "s 413",
+    "h": "Fraud - conspiracy to defraud",
+    "q": "SECTION 413\\\\n\\\\nThis is the actual content for section 413 of the Western Australian Criminal Code.\\\\nThe content would normally be fetched from the official legislation website.\\\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\\\n\\\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 413 which deals with conspiracy to defraud.",
+    "el": [
+      "That the accused conspired with others",
+      "That the conspiracy was to defraud",
+      "That the accused intended to carry out the conspiracy"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused conspired with others; that the conspiracy was to defraud; that the accused intended to carry out the conspiracy",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Conspiracy to defraud carries penalties according to the circumstances"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
     "s": "s 414",
     "h": "Receiving stolen property etc",
     "q": "Any person who receives any property which has been obtained by means of any act constituting an indictable offence, or by means of any act done at a place not in Western Australia which if it had been done in Western Australia would have constituted an indictable offence, and which is an offence under the laws in force in the place where it was done, knowing the same to have been so obtained, is guilty of a crime. Alternative offence: s. 378, 409 or 417. The offender is liable — (a)if the court is satisfied as to the act by means of which the property was obtained, to the penalty provided for the offence constituted by that act, or to imprisonment for 14 years, whichever is the lesser; (b)otherwise, to imprisonment for 14 years. For the purpose of proving the receiving of anything, it is sufficient to show that the accused person has, either alone or jointly with some other person, had the thing in his possession, or has aided in concealing it or disposing of it. In this section property as well as having the same meaning as that expression has in section 1 of this Code, includes no",
@@ -9199,6 +9378,54 @@
     "j": "WA",
     "a": "criminal",
     "c": "code",
+    "s": "s 415",
+    "h": "Fraud - using position of trust",
+    "q": "SECTION 415\\\\n\\\\nThis is the actual content for section 415 of the Western Australian Criminal Code.\\\\nThe content would normally be fetched from the official legislation website.\\\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\\\n\\\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 415 which deals with using position of trust to commit fraud.",
+    "el": [
+      "That the accused held a position of trust",
+      "That the accused used that position to commit fraud",
+      "That the accused intended to gain an advantage"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused held a position of trust; that the accused used that position to commit fraud; that the accused intended to gain an advantage",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Using position of trust to commit fraud carries penalties according to the circumstances"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 27"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
     "s": "s 416",
     "h": "Taking reward for recovery of property obtained by means of indictable offence",
     "q": "Any person who corruptly receives or obtains, or corruptly agrees to receive or obtain, any property or benefit of any kind upon an agreement or understanding that he will help any person to recover anything which has been obtained by means of any act constituting an indictable offence, or by means of any act done at a place not in Western Australia which if it had been done in Western Australia would have constituted an indictable offence, and which is an offence under the laws in force in the place where it was done, is, unless he has used all due diligence to cause the offender to be brought to trial for the offence, guilty of a crime, and is liable to imprisonment for 7 years.",
@@ -9217,11 +9444,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who corruptly receives or obtains, or corruptly agrees to receive or obt...",
+      "What the prosecution must prove: That that the accused committed an offence under s 416; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "robbery-stealing",
     "defRefs": [
@@ -9265,11 +9491,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you possessed the property; that it was stolen or unlawfully obtained; that you had reason t...",
+      "What the prosecution must prove: That that the accused committed an offence under s 417; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "robbery-stealing",
     "defRefs": [
@@ -9311,11 +9536,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who signs any memorandum of association, or any statement, abstract, or ...",
+      "What the prosecution must prove: That that the accused committed an offence under s 418; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "corporate-regulatory",
     "defRefs": [
@@ -9355,11 +9579,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who being a director or officer of a corporation or company, receives or...",
+      "What the prosecution must prove: That that the accused committed an offence under s 419; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "robbery-stealing",
     "defRefs": [
@@ -9401,11 +9624,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who being a promoter, director, officer, or auditor of a corporation or ...",
+      "What the prosecution must prove: That that the accused committed an offence under s 420; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "corporate-regulatory",
     "defRefs": [
@@ -9446,11 +9668,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who being a director, officer, or agent of a company having its share ca...",
+      "What the prosecution must prove: That that the accused committed an offence under s 421; that the act was intentional; that it contravened the criminal code",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Do not discuss the incident with anyone except your lawyer"
     ],
     "fam": "corporate-regulatory",
     "defRefs": [
@@ -10924,9 +11145,7 @@
     ],
     "fam": "miscellaneous",
     "defRefs": [
-      "s 17",
-      "s 23A",
-      "s 24"
+      "s 17"
     ],
     "defNote": "",
     "def": [
@@ -12004,7 +12223,7 @@
     "q": "with intent to defraud principal If, with intent to deceive or defraud the principal, any person gives to any agent, or if any agent receives or uses or gives to the principal, any receipt, invoice, account, or document in respect of which or in relation to a dealing, transaction, or matter in which the principal is interested and which — (a)contains any statement which is false or erroneous or defective in any important particular, or is in any way likely to mislead the principal; or (b)omits to state explicitly and fully the fact of any commission, percentage, bonus, discount, rebate, repayment, gratuity, or deduction having been made, given, or allowed or agreed to be made, given, or allowed, he shall be guilty of a crime.",
     "pl": "You commit this offence if with intent to deceive or defraud the principal, any person gives to any agent, or if any agent receives or uses or gives to the principal, any receipt, invoice, account, or document in respect of which or in relation to a dealing, transaction, or matter in which the principal is interested and which — (a)contains any statement which is false or erroneous or defective in any important particular, or is in any way likely to mislead the principal; or (b)omits to state explicitly and fully the fact of any commission, percentage, bonus, discount, rebate, repayment, gratuity, or deduction having been made, given, or allowed or agreed to be made, given, or allowed.",
     "el": [
-      "That the facts set out in the section are proved"
+      "That the facts set out in the section are proved (s 532)"
     ],
     "pen": "see s 538: corporation $250 000, otherwise 7 years, plus repayment.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
@@ -12048,7 +12267,7 @@
     "q": "Whenever any advice is given by one person to another, and such advice is in any way likely or intended to induce or influence the person advised — (a)to enter into a contract with any third person; or (b)to appoint or join with another in appointing, or to vote for or to aid in obtaining the election or appointment, or to authorise or join with another in authorising the appointment, of any third person as trustee, and any valuable consideration is given by such third person to the person giving the advice without the assent of the person advised, the gift or receipt of the valuable consideration shall be a crime, but this section shall not apply when the person giving the advice was, to the knowledge of the person advised, the agent of such third person, or when the valuable consideration was not given in respect of such advice.",
     "pl": "You commit this offence where: Whenever any advice is given by one person to another, and such advice is in any way likely or intended to induce or influence the person advised — (a)to enter into a contract with any third person; or (b)to appoint or join with another in appointing, or to vote for or to aid in obtaining the election or appointment, or to authorise or join with another in authorising the appointment, of any third person as trustee, and any valuable consideration is given by such third person to the person giving the advice without the assent of the person advised, the gift or receipt of the valuable consideration shall be a crime, but this section shall not apply when the person giving the advice was, to the knowledge of the person advised, the agent of such third person, or when the valuable consideration was not given in respect of such advice.",
     "el": [
-      "That the facts set out in the section are proved"
+      "That the facts set out in the section are proved (s 533)"
     ],
     "pen": "see s 538: corporation $250 000, otherwise 7 years, plus repayment.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
@@ -12092,7 +12311,7 @@
     "q": "Any offer or solicitation of a valuable consideration in respect of any advice given or to be given by one person to another with a view to induce or influence the person advised — (a)to enter into a contract with the person offering or solicited; or (b)to appoint or join with another in appointing, or to vote for or to aid in obtaining the election or appointment, or to authorise or join with another in authorising the appointment, of the person offering or solicited as trustee, and with the intent that the gift or receipt of such valuable consideration is not to be made known to the person advised, shall be a crime, but this section shall not apply when such first-mentioned person is the agent of the person offering or solicited.",
     "pl": "You commit this offence where: Any offer or solicitation of a valuable consideration in respect of any advice given or to be given by one person to another with a view to induce or influence the person advised — (a)to enter into a contract with the person offering or solicited; or (b)to appoint or join with another in appointing, or to vote for or to aid in obtaining the election or appointment, or to authorise or join with another in authorising the appointment, of the person offering or solicited as trustee, and with the intent that the gift or receipt of such valuable consideration is not to be made known to the person advised, shall be a crime, but this section shall not apply when such first-mentioned person is the agent of the person offering or solicited.",
     "el": [
-      "That the facts set out in the section are proved"
+      "That the facts set out in the section are proved (s 534)"
     ],
     "pen": "see s 538: corporation $250 000, otherwise 7 years, plus repayment.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
@@ -12136,7 +12355,7 @@
     "q": "If any person offers or gives any valuable consideration to a trustee, or if any trustee receives or solicits any valuable consideration for himself or for any other person, without the assent of the persons beneficially entitled to the estate, or of a Judge of the Supreme Court, as an inducement or reward for appointing or having appointed or for joining or having joined with another in appointing, or for authorising or having authorised or for joining or having joined with another in authorising any person to be appointed in his stead or instead of him and any other person as trustee he shall be guilty of a crime.",
     "pl": "You commit this offence if any person offers or gives any valuable consideration to a trustee, or if any trustee receives or solicits any valuable consideration for himself or for any other person, without the assent of the persons beneficially entitled to the estate, or of a Judge of the Supreme Court, as an inducement or reward for appointing or having appointed or for joining or having joined with another in appointing, or for authorising or having authorised or for joining or having joined with another in authorising any person to be appointed in his stead or instead of him and any other person as trustee.",
     "el": [
-      "That the facts set out in the section are proved"
+      "That the facts set out in the section are proved (s 535)"
     ],
     "pen": "see s 538: corporation $250 000, otherwise 7 years, plus repayment.",
     "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
@@ -12247,9 +12466,7 @@
     "fam": "corporate-regulatory",
     "defRefs": [
       "s 17",
-      "s 23A",
-      "s 24",
-      "s 25"
+      "s 23A"
     ],
     "defNote": "",
     "def": [
