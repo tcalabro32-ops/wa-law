@@ -85,6 +85,22 @@ function extractElementsFromText(text, section) {
       "That the accused made a thing movable",
       "that the thing was, before the accused acted, not movable",
       "that the accused made it movable with intent to steal it"
+    ],
+    "s 384": [
+      "That the accused branded or marked an animal",
+      "that the brand or mark used was registered",
+      "that the accused acted without the permission of the owner of the brand or mark",
+      "that the accused did so with intent to facilitate the commission of a crime"
+    ],
+    "s 385": [
+      "That the accused took, concealed or otherwise disposed of ore of metal or mineral",
+      "that the ore was in or about a mine",
+      "that the accused acted with intent to defraud a person"
+    ],
+    "s 386": [
+      "That the accused held a lease issued under an Act relating to mining",
+      "that the accused, by a device or contrivance, defrauded or attempted to defraud a person of royalty or money payable under the lease, or concealed or made a false statement as to produce of the mine",
+      "that the accused acted with intent to defraud"
     ]
   };
   
@@ -140,7 +156,10 @@ function generateSteps(elements, section) {
     "s 380": "Concealing a will carries 14 years imprisonment",
     "s 381": "Concealing a title document carries 3 years imprisonment",
     "s 382": "Killing an animal with intent to steal carries the same punishment as stealing the animal",
-    "s 383": "Severing with intent to steal carries the same punishment as stealing the thing once it is movable"
+    "s 383": "Severing with intent to steal carries the same punishment as stealing the thing once it is movable",
+    "s 384": "Using a registered brand with criminal intention carries 3 years imprisonment",
+    "s 385": "Fraudulently dealing with ore at a mine carries 3 years imprisonment",
+    "s 386": "Concealing royalty under a mining lease carries 2 years imprisonment"
   };
   
   if (additionalSteps[section]) {

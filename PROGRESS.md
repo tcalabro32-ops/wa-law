@@ -99,3 +99,9 @@ SKIPPED:
 - Status: Completed
 - Summary: Elements for concealing a title document and the two constructive stealing offences, with penalty steps tied to the section
 - Gate counts: All gates passing
+
+## Batch 14 (robbery-stealing family)
+- Sections: 384, 385, 386
+- Status: Completed
+- Summary: Elements for brand misuse, ore theft at a mine and royalty concealment, each split into its statutory limbs
+- Gate counts: All gates passing
