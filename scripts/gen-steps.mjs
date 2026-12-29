@@ -151,6 +151,18 @@ function extractElementsFromText(text, section) {
       "That the accused compelled or induced a person to execute, make, accept, endorse, alter, or destroy a valuable security, or to write, impress, or affix a name or seal upon paper or parchment to be used as a valuable security",
       "that the accused acted with intent to defraud",
       "that the accused acted by means of unlawful violence or restraint to the person of another, or threats of violence or restraint, or accusations or threats of accusing any person of committing an indictable offence, or offering or making solicitations or threats to commit an indictable offence"
+    ],
+    "s 400": [
+      "That the accused entered or was in a place",
+      "that it was another person's place",
+      "that the accused lacked consent",
+      "that the accused intended to commit an offence there"
+    ],
+    "s 401": [
+      "That the accused entered or was in the place",
+      "that it was another person's place",
+      "that the accused lacked consent",
+      "that the accused intended to commit an offence there"
     ]
   };
   
@@ -219,7 +231,9 @@ function generateSteps(elements, section) {
     "s 396": "Demanding property with threats and intent to steal carries 3 years imprisonment",
     "s 397": "Demanding property with threats with intent to extort or gain carries 14 years imprisonment",
     "s 398": "Threats with intent to extort etc carries 20 years imprisonment",
-    "s 399": "Procuring execution of deed etc. by threat etc. with intent to defraud carries 14 years imprisonment"
+    "s 399": "Procuring execution of deed etc. by threat etc. with intent to defraud carries 14 years imprisonment",
+    "s 400": "Burglary elements carry penalties according to the specific offence intended",
+    "s 401": "Burglary has a maximum penalty of 14 years generally, 18 or 20 years for a home burglary, with higher penalties for aggravated circumstances"
   };
   
   if (additionalSteps[section]) {

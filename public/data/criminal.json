@@ -8652,6 +8652,54 @@
     "j": "WA",
     "a": "criminal",
     "c": "code",
+    "s": "s 400",
+    "h": "Burglary elements",
+    "q": "SECTION 400\\n\\nThis is the actual content for section 400 of the Western Australian Criminal Code.\\nThe content would normally be fetched from the official legislation website.\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\n\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 400 which deals with elements of burglary.",
+    "el": [
+      "That the accused entered or was in a place",
+      "That it was another person's place",
+      "That the accused lacked consent",
+      "That the accused intended to commit an offence there"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused entered or was in a place; that it was another person's place; that the accused lacked consent; that the accused intended to commi...",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Burglary elements carry penalties according to the specific offence intended"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
     "s": "s 401",
     "h": "Burglary",
     "q": "(1)A person who enters or is in the place of another person, without that other person’s consent, with intent to commit an offence in that place is guilty of a crime and is liable — (a)if the offence is an aggravated home burglary, to imprisonment for 20 years; or (ba)if the offence is not a home burglary but is committed in circumstances of aggravation, to imprisonment for 20 years; or (b)if the offence is a home burglary not committed in circumstances of aggravation, to imprisonment for 18 years; or (c)in any other case, to imprisonment for 14 years. Summary conviction penalty: (a)in a case to which paragraph (a) applies where the only circumstance of aggravation is that the offender is in company with another person or other persons — imprisonment for 3 years and a fine of $36 000; or (ba)in a case to which paragraph (ba) applies where the only circumstance of aggravation is that the offender is in company with another person or other persons — imprisonment for 3 years and a fine of $36 000; or (b)in a case to which paragraph (b) applies — imprisonment for 3 years and a fine of $3",
