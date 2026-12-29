@@ -1,0 +1,45 @@
+[
+  {
+    "j": "WA",
+    "a": "traffic",
+    "c": "rta",
+    "s": "s 81F",
+    "h": "Offences",
+    "q": "(1)Where a person at, or in relation to, an event held on a road closed pursuant to an order under this Part — (a)obstructs the free passage of any ambulance, fire brigade vehicle or police vehicle or, otherwise than in the manner or to the extent authorised by the order relating to the road closed for that event, impedes or disrupts the use by members of the public in general of that road; or (b) otherwise than in the manner or to the extent authorised by the order relating to the road closed for that event, drives, takes or uses any vehicles on to or on that road; or (c)incites any other person so to do, commits an offence. Penalty: 12 PU. (2)Where, in any proceeding for an offence against subsection (1), it is alleged in the charge that — (a)an order had been granted under this Part to a person or body named in the order; or (b)a road was closed pursuant to an order, it shall not be necessary for the prosecutor to prove the facts so alleged in the absence of evidence to the contrary. (3)When in any proceedings for an offence against this Act or any other enactment regulating the movement of traffic or pedestrians or relating to the obstruction of a road, the accused satisfies the court that a road closure was authorised under this Part by an order purporting to relate to it, it shall be presumed, in the absence of evidence to the contrary, that — (a)no irregularity occurred on, or in relation to, the grant of the order; and (b)the road closure substantially conformed with the terms of the order.",
+    "pl": "At a closed-road event it is an offence to block an ambulance, fire or police vehicle, or to break the event conditions.",
+    "el": [
+      "That an event was held on a closed road",
+      "That you obstructed an emergency vehicle or broke a condition"
+    ],
+    "pen": "Penalty: 12 PU",
+    "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "def": [
+      "No defences are specifically available for this offence"
+    ],
+    "steps": [
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Do not discuss the incident with anyone except your lawyer",
+      "Preserve any evidence that supports your defence"
+    ],
+    "defNote": "",
+
+    "fam": "traffic-criminal",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 25",
+      "s 26",
+      "s 27"
+    ]
+  }
+]

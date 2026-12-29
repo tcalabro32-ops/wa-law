@@ -1,0 +1,50 @@
+{
+  "s 17": {
+    "id": "s 17",
+    "label": "accident",
+    "text": "Person must establish that the act was accidental and occurred without any intention to cause harm.",
+    "scope": []
+  },
+  "s 22": {
+    "id": "s 22",
+    "label": "ignorance of law and bona fide claim of right",
+    "text": "Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+    "scope": ["property", "stealing"]
+  },
+  "s 23A": {
+    "id": "s 23A",
+    "label": "intoxication",
+    "text": "Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+    "scope": ["specific-intent"]
+  },
+  "s 24": {
+    "id": "s 24",
+    "label": "mistake of fact",
+    "text": "Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+    "scope": []
+  },
+  "s 25": {
+    "id": "s 25",
+    "label": "extraordinary emergency",
+    "text": "Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+    "scope": []
+  },
+  "s 26": {
+    "id": "s 26",
+    "label": "presumption of sanity",
+    "text": "Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+    "scope": []
+  },
+  "s 27": {
+    "id": "s 27",
+    "label": "insanity",
+    "text": "Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness.",
+    "scope": []
+  },
+  "s 248": {
+    "id": "s 248",
+    "label": "self-defence",
+    "text": "Person must establish they used reasonable force to defend themselves from immediate harm.",
+    "scope": ["person"]
+  }
+}

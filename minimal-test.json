@@ -1,0 +1,89 @@
+[
+  {
+    "j": "WA",
+    "a": "traffic",
+    "c": "rta",
+    "s": "s 79",
+    "h": "Driving while disqualified",
+    "q": "(1)A person who drives a motor vehicle on a road or road-related area knowing that his driver's licence or his permit to drive is suspended or cancelled or expired or disqualified, is guilty of an offence and liable to imprisonment for 2 years and a fine of 20 PU. (2)A person who drives a motor vehicle on a road or road-related area knowing that his driver's licence or his permit to drive is suspended or cancelled or expired or disqualified, is guilty of an offence and liable to imprisonment for 2 years and a fine of 20 PU. (3)In this section, road-related area means an area that is not a road but is associated with a road and is frequently used by members of the public for purposes of vehicular access to or egress from the road.",
+    "pl": "Driving when your licence is suspended, cancelled, expired or disqualified is an offence.",
+    "el": [
+      "That you drove a vehicle",
+      "That your licence was suspended, cancelled, expired or disqualified",
+      "That you knew this"
+    ],
+    "pen": "Penalty: Imprisonment for 2 years and a fine of 20 PU",
+    "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "def": [
+      "No defences are specifically available for this offence"
+    ],
+    "steps": [
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Do not discuss the incident with anyone except your lawyer",
+      "Preserve any evidence that supports your defence"
+    ],
+    "defNote": "",
+
+    "fam": "traffic-criminal",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 25",
+      "s 26",
+      "s 27"
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "traffic",
+    "c": "rta",
+    "s": "s 80",
+    "h": "Impounding offence (driving) by previous offender, court may impound vehicle of",
+    "q": "(1)A court that convicts a person of an impounding offence (driving) may, by order, impound a vehicle referred to in section 80GA for a period starting on the date on which - (a)the vehicle is surrendered; or (b)under section 78C, the vehicle is conveyed to the place where it is to be stored, and being such period, not exceeding 3 months, as is specified in the order. (2)A court is not to make an order under subsection (1) unless it is satisfied that in the 3 years before the day on which the offence was committed the person was convicted of a previous impounding offence (driving).",
+    "pl": "A court that convicts of an impounding offence may impound the vehicle.",
+    "el": [
+      "That you were convicted of an impounding offence",
+      "That the vehicle was surrendered or conveyed"
+    ],
+    "pen": "Impounding offence: it carries no fine of its own; the court may impound the vehicle.",
+    "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "def": [
+      "No defences are specifically available for this offence"
+    ],
+    "steps": [
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Do not discuss the incident with anyone except your lawyer",
+      "Preserve any evidence that supports your defence"
+    ],
+    "defNote": "",
+
+    "fam": "traffic-criminal",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 25",
+      "s 26",
+      "s 27"
+    ]
+  }
+]

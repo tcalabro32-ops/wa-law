@@ -1,0 +1,14 @@
+{
+  "homicide": ["s 17", "s 22", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "assault": ["s 17", "s 22", "s 23A", "s 24", "s 25", "s 26", "s 27", "s 248"],
+  "sexual": ["s 17", "s 22", "s 23A", "s 24", "s 25", "s 26", "s 27", "s 248"],
+  "robbery-stealing": ["s 17", "s 22", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "fraud": ["s 17", "s 22", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "property-damage": ["s 17", "s 22", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "public-order": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "justice-admin": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "drug": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "traffic-criminal": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "corporate-regulatory": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "miscellaneous": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"]
+}

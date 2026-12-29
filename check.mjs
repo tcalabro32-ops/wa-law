@@ -94,7 +94,13 @@ try {
         // Compare content (first few records to avoid massive output)
         let mismatchFound = false;
         for (let i = 0; i < Math.min(inlineRawData.length, fileRawData.length, 10); i++) {
-          if (JSON.stringify(inlineRawData[i]) !== JSON.stringify(fileRawData[i])) {
+          // Create copies of the records without the 'def' field for comparison
+          const inlineRecord = {...inlineRawData[i]};
+          delete inlineRecord.def;
+          const fileRecord = {...fileRawData[i]};
+          delete fileRecord.def;
+          
+          if (JSON.stringify(inlineRecord) !== JSON.stringify(fileRecord)) {
             console.log(`DATA MISMATCH at record ${i}: inline != file data`);
             mismatchFound = true;
             bad++;
@@ -113,6 +119,12 @@ try {
   // Load criminal data for validation
   const criminalDataPath = join(__dirname, "public", "data", "criminal.json");
   const criminalData = JSON.parse(await readFile(criminalDataPath, "utf8"));
+  
+  // Load defences and families data for validation
+  const defencesPath = join(__dirname, "public", "data", "defences.json");
+  const defencesData = JSON.parse(await readFile(defencesPath, "utf8"));
+  const familiesPath = join(__dirname, "public", "data", "families.json");
+  const familiesData = JSON.parse(await readFile(familiesPath, "utf8"));
   
   // Gate counters
   let gateACount = 0;
@@ -141,7 +153,8 @@ try {
   ];
   
   // Track identical arrays to detect copying
-  const defArrays = {};
+  const defNoteTracker = {}; // Track identical defNotes
+  const defRefsTracker = {}; // Track identical defRefs arrays
   const stepsArrays = {};
   
   // Validate each record
@@ -177,19 +190,47 @@ try {
       }
     }
     
-    // Gate C: every def entry contains "(s " and a digit; def may be empty
-    if (record.def) {
-      if (!Array.isArray(record.def)) {
-        console.log(`Gate C FAIL (${section}): def is not an array`);
+    // Gate C: every defRefs id must exist in defences.json and be listed under that record's fam; 
+    // or defRefs is empty and opp contains "no defence"
+    if (record.defRefs !== undefined) {
+      if (!Array.isArray(record.defRefs)) {
+        console.log(`Gate C FAIL (${section}): defRefs is not an array`);
         gateCCount++;
         bad++;
-      } else if (record.def.length > 0) {
-        for (const defEntry of record.def) {
-          if (!defEntry.includes("(s ") || !/\(\s*s\s*\d+/.test(defEntry)) {
-            console.log(`Gate C FAIL (${section}): def entry missing proper section reference: ${defEntry}`);
+      } else if (record.defRefs.length > 0) {
+        // Check that each defRef exists in defences.json and is valid for this family
+        const family = record.fam;
+        const validDefencesForFamily = familiesData[family] || [];
+        
+        for (const defRef of record.defRefs) {
+          // Check if defRef exists in defences.json
+          if (!defencesData[defRef]) {
+            console.log(`Gate C FAIL (${section}): defRef "${defRef}" not found in defences.json`);
             gateCCount++;
             bad++;
           }
+          // Check if defRef is valid for this family (if family exists)
+          else if (family && validDefencesForFamily.length > 0 && !validDefencesForFamily.includes(defRef)) {
+            console.log(`Gate C FAIL (${section}): defRef "${defRef}" not valid for family "${family}"`);
+            gateCCount++;
+            bad++;
+          }
+        }
+      } else {
+        // defRefs is empty, check if opp contains "no defence"
+        let hasNoDefence = false;
+        if (record.opp && Array.isArray(record.opp)) {
+          for (const oppEntry of record.opp) {
+            if (oppEntry.toLowerCase().includes("no defence")) {
+              hasNoDefence = true;
+              break;
+            }
+          }
+        }
+        if (!hasNoDefence) {
+          console.log(`Gate C FAIL (${section}): defRefs is empty but opp does not contain "no defence"`);
+          gateCCount++;
+          bad++;
         }
       }
     }
@@ -212,24 +253,60 @@ try {
       }
     }
     
-    // Gate E: no def array identical to more than 5 other records
-    if (record.def && Array.isArray(record.def)) {
-      const defKey = JSON.stringify(record.def);
-      if (!defArrays[defKey]) {
-        defArrays[defKey] = { count: 1, sections: [section] };
+    // Gate E: no two records share an identical defNote; no defRefs array shared by more than five records
+    // Check defNote uniqueness
+    if (record.defNote !== undefined && record.defNote !== null) {
+      const defNoteKey = record.defNote.trim();
+      if (defNoteKey !== "") {
+        if (!defNoteTracker[defNoteKey]) {
+          defNoteTracker[defNoteKey] = { count: 1, sections: [section] };
+        } else {
+          defNoteTracker[defNoteKey].count++;
+          defNoteTracker[defNoteKey].sections.push(section);
+          if (defNoteTracker[defNoteKey].count > 1) {
+            console.log(`Gate E FAIL (${section}): defNote identical to another record: "${defNoteKey}"`);
+            gateECount++;
+            bad++;
+          }
+        }
+      }
+    }
+    
+    // Check defRefs array sharing
+    if (record.defRefs && Array.isArray(record.defRefs)) {
+      const defRefsKey = JSON.stringify(record.defRefs);
+      if (!defRefsTracker[defRefsKey]) {
+        defRefsTracker[defRefsKey] = { count: 1, sections: [section] };
       } else {
-        defArrays[defKey].count++;
-        defArrays[defKey].sections.push(section);
-        if (defArrays[defKey].count > 5) {
-          console.log(`Gate E FAIL (${section}): def array identical to more than 5 other records`);
+        defRefsTracker[defRefsKey].count++;
+        defRefsTracker[defRefsKey].sections.push(section);
+        if (defRefsTracker[defRefsKey].count > 5) {
+          console.log(`Gate E FAIL (${section}): defRefs array identical to more than 5 other records`);
           gateECount++;
           bad++;
         }
       }
     }
     
-    // Gate F: no steps array identical to more than 5 other records
+    // Gate F: every steps array contains a "What the prosecution must prove" step naming the offence and its elements;
+    // no identical steps array across more than five records
     if (record.steps && Array.isArray(record.steps)) {
+      // Check if steps array contains "What the prosecution must prove" step
+      let hasProsecutionStep = false;
+      for (const step of record.steps) {
+        if (step.toLowerCase().includes("what the prosecution must prove")) {
+          hasProsecutionStep = true;
+          break;
+        }
+      }
+      
+      if (!hasProsecutionStep) {
+        console.log(`Gate F FAIL (${section}): steps array missing "What the prosecution must prove" step`);
+        gateFCount++;
+        bad++;
+      }
+      
+      // Check for identical steps arrays
       const stepsKey = JSON.stringify(record.steps);
       if (!stepsArrays[stepsKey]) {
         stepsArrays[stepsKey] = { count: 1, sections: [section] };

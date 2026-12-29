@@ -1,0 +1,45 @@
+[
+  {
+    "j": "WA",
+    "a": "traffic",
+    "c": "rta",
+    "s": "s 80A",
+    "h": "Confiscation of vehicles used in certain impounding offences (driving)",
+    "q": "(1)A court that convicts a person of an impounding offence (driving) may, by order and in accordance with subsection (2), (3) or (4), confiscate the vehicle used in the offence. (2)A court may make an order if it is satisfied that — (a)the offence was committed in a school zone; or (b)the offence was committed in a confiscation zone other than a school zone and the commission of the offence resulted in, or was likely to result in — (i)members of the public experiencing harassment, intimidation, fear or alarm; or (ii)damage to any property, including the road; or (c)the commission of the offence involved the driving of the vehicle at 90 km/h or more above the speed limit. (3)The court may make the order if it is satisfied that — (a)the offence was committed in a confiscation zone; and (b)in the 5 years before the day on which the offence was committed the person was convicted of a previous impounding offence (driving) which was committed in a confiscation zone. (4)The court may make the order if it is satisfied that in the 5 years before the day on which the offence was committed the person was convicted of 2 previous impounding offences (driving).",
+    "pl": "A court that convicts of certain impounding offences may confiscate the vehicle used.",
+    "el": [
+      "That you were convicted of a listed impounding offence",
+      "That the vehicle was used in it"
+    ],
+    "pen": "Penalty: Fine only",
+    "wear": "Bring the prosecution notice, any licence and the police notice or certificate.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1609.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "def": [
+      "No defences are specifically available for this offence"
+    ],
+    "steps": [
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Do not discuss the incident with anyone except your lawyer",
+      "Preserve any evidence that supports your defence"
+    ],
+    "defNote": "",
+
+    "fam": "traffic-criminal",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 25",
+      "s 26",
+      "s 27"
+    ]
+  }
+]

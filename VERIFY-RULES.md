@@ -4,7 +4,7 @@
 
 ### Defences (def field)
 - Must contain real WA Criminal Code provisions with proper section references "(s " followed by digits
-- Valid provisions include: s 248 (self-defence), s 25 (mistake of fact), s 23A (intoxication), s 17 (accident), s 22 (ignorance of law), s 24 (extraordinary emergency), s 32 (defence of property), s 36 (coercion)
+- Valid provisions include: s 17 accident, s 22 ignorance of law and bona fide claim of right, s 23A intoxication, s 24 mistake of fact, s 25 extraordinary emergency, s 26 presumption of sanity, s 27 insanity, s 248 self-defence. s 24 is mistake of fact. s 25 is extraordinary emergency. Do not swap them.
 - May be empty [] if no legitimate defence exists
 - If empty, opp field must contain "no defence" and explanation
 

@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { JSDOM } from "jsdom";
 
-const html = readFileSync("public/index.html", "utf8");
+const html = readFileSync("./public/index.html", "utf8");
 const dom = new JSDOM(html, {
   runScripts: "dangerously",
   url: "http://localhost/",
@@ -103,7 +103,7 @@ check("array fields present", RAW.every((r) => ARR.every((k) => Array.isArray(r[
 check("every record has src", RAW.every((r) => /^https:/.test(r.src)));
 check("ver is a known state", RAW.every((r) => r.ver === "VERIFIED" || r.ver === "UNVERIFIED"));
 check("every record has jurisdiction", RAW.every((r) => r.j === "WA"));
-check("the shape is exactly the seventeen fields", RAW.every((r) => Object.keys(r).filter((k) => !["pt", "dv"].includes(k)).sort().join() === ["j", "a", "aka", "c", "def", "el", "h", "opp", "pen", "pl", "q", "s", "src", "steps", "sup", "traps", "ver", "wear"].sort().join()));
+check("the shape is exactly the twenty-one fields", RAW.every((r) => Object.keys(r).filter((k) => !["pt", "dv"].includes(k)).sort().join() === ["j", "a", "aka", "c", "def", "defNote", "defRefs", "el", "fam", "h", "opp", "pen", "pl", "q", "s", "src", "steps", "sup", "traps", "ver", "wear"].sort().join()));
 
 check("ask context carries the plain text and the penalty", /\[plain: /.test(html) && /\[penalty: /.test(html));
 

@@ -11,6 +11,10 @@ async function buildInline() {
     const __filename = fileURLToPath(import.meta.url);
     const __dirname = dirname(__filename);
     
+    // Read the defences data
+    const defencesPath = join(__dirname, 'public', 'data', 'defences.json');
+    const defencesData = JSON.parse(await readFile(defencesPath, 'utf8'));
+    
     // Read the index.json to get the list of areas
     const indexPath = join(__dirname, 'public', 'data', 'index.json');
     const indexData = JSON.parse(await readFile(indexPath, 'utf8'));
@@ -24,6 +28,47 @@ async function buildInline() {
       const areaPath = join(__dirname, 'public', 'data', `${area}.json`);
       const areaData = JSON.parse(await readFile(areaPath, 'utf8'));
       rawData = rawData.concat(areaData);
+    }
+    
+    // Process each record to compose the def array from defRefs, defences.json, and defNote
+    // Only process records that have a defRefs field (criminal area)
+    const processedAreas = new Set(); // Track which area files we've processed
+    
+    for (const record of rawData) {
+      // Add defNote field if it doesn't exist
+      if (record.defNote === undefined) {
+        record.defNote = ""; // Placeholder empty string
+      }
+      
+      // Check if this record has defRefs field (indicating it's from criminal area)
+      if (record.defRefs !== undefined) {
+        // Add this area to our processed set
+        processedAreas.add(record.a);
+        
+        // Compose def array according to the new specification:
+        // if defRefs is empty, def is []; otherwise def is [defNote, ...defRefs.map(id => defences.json text)]
+        if (record.defRefs && Array.isArray(record.defRefs) && record.defRefs.length > 0) {
+          // Map defRefs to their full text from defences.json
+          const defenceTexts = record.defRefs.map(ref => {
+            const defence = defencesData[ref];
+            if (defence) {
+              return `${defence.id} - ${defence.label}: ${defence.text}`;
+            }
+            return ref; // fallback to just the reference if not found
+          });
+          
+          // Create def array with defNote first, then defence texts
+          if (record.defNote && record.defNote.trim() !== '') {
+            record.def = [record.defNote, ...defenceTexts];
+          } else {
+            record.def = defenceTexts;
+          }
+        } else {
+          // Empty defRefs means empty def array
+          record.def = [];
+        }
+      }
+      // Other areas (non-criminal) keep their existing free-text def arrays
     }
     
     // Verify we have the correct total

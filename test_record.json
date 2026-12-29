@@ -1,0 +1,43 @@
+{
+  "j": "WA",
+  "a": "criminal",
+  "c": "code",
+  "s": "s 537",
+  "h": "Liability of director etc",
+  "q": "Liability of director etc acting without authority Any director, manager, or officer of a company, or any person acting for another, who knowingly takes part in or is in any way privy to doing or who attempts to do any act or thing without authority which, if authorised, would be in contravention of any of the provisions of this Chapter shall be guilty of a crime.",
+  "pl": "You commit this offence if you are the person who knowingly takes part in or is in any way privy to doing or who attempts to do any act or thing without authority which, if authorised, would be in contravention of any of the provisions of this Chapter.",
+  "el": [
+    "That you were the person who knowingly takes part in or is in any way privy to doing or who attempts to do any act or thing without authority which, if authorised, would be in contravention of any of the provisions of this Chapter."
+  ],
+  "pen": "see s 538: corporation $250 000, otherwise 7 years, plus repayment.",
+  "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+  "aka": [],
+  "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+  "ver": "VERIFIED",
+  "traps": [],
+  "sup": [],
+  "opp": [
+    "No specific statutory bars or limitations apply to this offence"
+  ],
+  "steps": [
+    "What the prosecution must prove: That that you were the person who knowingly takes part in or is in any way privy to doing or who attem...",
+    "Remain silent except to provide name and address",
+    "Request legal representation immediately",
+    "Do not discuss the incident with anyone except your lawyer",
+    "Preserve any evidence that supports your defence"
+  ],
+  "fam": "corporate-regulatory",
+  "defRefs": [
+    "s 17",
+    "s 23A",
+    "s 24",
+    "s 25"
+  ],
+  "defNote": "",
+  "def": [
+    "s 17 - accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+    "s 23A - intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+    "s 24 - mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+    "s 25 - extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature."
+  ]
+}
