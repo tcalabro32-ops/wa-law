@@ -10,5 +10,16 @@
   "drug": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
   "traffic-criminal": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
   "corporate-regulatory": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
-  "miscellaneous": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"]
+  "miscellaneous": ["s 17", "s 23A", "s 24", "s 25", "s 26", "s 27"],
+  "bail": ["s 17", "s 24", "s 25"],
+  "family": ["s 17", "s 24", "s 25"],
+  "tenancy": ["s 17", "s 24", "s 25"],
+  "consumer": ["s 17", "s 24", "s 25"],
+  "debt": ["s 17", "s 24", "s 25"],
+  "work": ["s 17", "s 24", "s 25"],
+  "government": ["s 17", "s 24", "s 25"],
+  "health": ["s 17", "s 24", "s 25"],
+  "housing": ["s 17", "s 24", "s 25"],
+  "land": ["s 17", "s 24", "s 25"],
+  "courts": ["s 17", "s 24", "s 25"]
 }

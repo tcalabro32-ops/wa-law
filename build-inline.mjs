@@ -64,8 +64,11 @@ async function buildInline() {
             record.def = defenceTexts;
           }
         } else {
-          // Empty defRefs means empty def array
-          record.def = [];
+          // Empty defRefs means empty def array, but only if def is already empty or absent
+          if (!record.def || (Array.isArray(record.def) && record.def.length === 0)) {
+            record.def = [];
+          }
+          // Otherwise leave the existing def untouched
         }
       }
       // Other areas (non-criminal) keep their existing free-text def arrays

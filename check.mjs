@@ -157,9 +157,48 @@ try {
   const defRefsTracker = {}; // Track identical defRefs arrays
   const stepsArrays = {};
   
-  // Validate each record
-  for (const record of criminalData) {
+  // Load data from files
+  const indexPath = join(__dirname, "public", "data", "index.json");
+  const indexData = JSON.parse(await readFile(indexPath, "utf8"));
+  const areas = indexData.areas.map(item => item.a);
+  
+  // Load all area data for validation (not just criminal)
+  const allAreaData = [];
+  for (const area of areas) {
+    const areaPath = join(__dirname, "public", "data", `${area}.json`);
+    const areaData = JSON.parse(await readFile(areaPath, "utf8"));
+    allAreaData.push(...areaData);
+  }
+  
+  // Validate each record in all areas
+  for (const record of allAreaData) {
     const section = record.s || "unknown";
+    
+    // Skip validation for non-criminal areas except for basic checks
+    if (record.a !== "criminal") {
+      // Only do basic validation for non-criminal areas
+      // Check for blocklisted placeholder sentences in all text fields
+      const checkBlocklist = (obj, path = "") => {
+        if (typeof obj === "string") {
+          for (const sentence of blocklistedSentences) {
+            if (obj.includes(sentence)) {
+              console.log(`BLOCKLIST FAIL (${section}${path}): contains blocklisted sentence: ${sentence}`);
+              bad++;
+            }
+          }
+        } else if (Array.isArray(obj)) {
+          obj.forEach((item, index) => checkBlocklist(item, `${path}[${index}]`));
+        } else if (typeof obj === "object" && obj !== null) {
+          Object.keys(obj).forEach(key => checkBlocklist(obj[key], `${path}.${key}`));
+        }
+      };
+      
+      checkBlocklist(record);
+      continue; // Skip detailed gate validations for non-criminal areas
+    }
+    
+    // Detailed gate validations only for criminal records
+    // section is already declared above
     
     // Gate A: cases is an array; every entry matches \[(19|20)\d\d\] (WASC|WASCA|WADC|WAPC|HCA) or the array is empty
     if (record.cases) {
