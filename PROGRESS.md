@@ -93,3 +93,9 @@ SKIPPED:
 - Status: Completed
 - Summary: Elements written for stealing, concealing an official register and concealing a will, each with its own penalty step
 - Gate counts: All gates passing
+
+## Batch 13 (robbery-stealing family)
+- Sections: 381, 382, 383
+- Status: Completed
+- Summary: Elements for concealing a title document and the two constructive stealing offences, with penalty steps tied to the section
+- Gate counts: All gates passing

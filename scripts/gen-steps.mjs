@@ -70,6 +70,21 @@ function extractElementsFromText(text, section) {
       "That the accused concealed a testamentary instrument",
       "that the instrument was a will or other testamentary instrument, whether the testator was living or dead",
       "that the accused concealed it with intent to defraud"
+    ],
+    "s 381": [
+      "That the accused concealed the whole or part of a document",
+      "that the document was evidence of title to land or to an estate in land",
+      "that the accused concealed it with intent to defraud"
+    ],
+    "s 382": [
+      "That the accused killed an animal",
+      "that the animal was capable of being stolen",
+      "that the accused killed it with intent to steal the skin or carcass, or part of either"
+    ],
+    "s 383": [
+      "That the accused made a thing movable",
+      "that the thing was, before the accused acted, not movable",
+      "that the accused made it movable with intent to steal it"
     ]
   };
   
@@ -122,7 +137,10 @@ function generateSteps(elements, section) {
     "s 55": "Public nuisance offences carry penalties up to 2 years imprisonment",
     "s 378": "Stealing carries 7 years imprisonment generally, and 10 years where the thing stolen is a testamentary instrument or an aircraft",
     "s 379": "Concealing an official register carries 14 years imprisonment",
-    "s 380": "Concealing a will carries 14 years imprisonment"
+    "s 380": "Concealing a will carries 14 years imprisonment",
+    "s 381": "Concealing a title document carries 3 years imprisonment",
+    "s 382": "Killing an animal with intent to steal carries the same punishment as stealing the animal",
+    "s 383": "Severing with intent to steal carries the same punishment as stealing the thing once it is movable"
   };
   
   if (additionalSteps[section]) {

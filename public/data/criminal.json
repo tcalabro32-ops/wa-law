@@ -7885,11 +7885,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who with intent to defraud, conceals the whole or part of any document w...",
+      "What the prosecution must prove: That that the accused concealed the whole or part of a document; that the document was evidence of title to land or to an estate in land; that the accus...",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Concealing a title document carries 3 years imprisonment"
     ],
     "fam": "miscellaneous",
     "defRefs": [
@@ -7930,11 +7929,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who kills any animal capable of being stolen with intent to steal the sk...",
+      "What the prosecution must prove: That that the accused killed an animal; that the animal was capable of being stolen; that the accused killed it with intent to steal the skin or carcass...",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Killing an animal with intent to steal carries the same punishment as stealing the animal"
     ],
     "fam": "homicide",
     "defRefs": [
@@ -7976,11 +7974,10 @@
       "No specific statutory bars or limitations apply to this offence"
     ],
     "steps": [
-      "What the prosecution must prove: That that you were the person who makes anything movable with intent to steal.",
+      "What the prosecution must prove: That that the accused made a thing movable; that the thing was, before the accused acted, not movable; that the accused made it movable with intent to s...",
       "Remain silent except to provide name and address",
       "Request legal representation immediately",
-      "Do not discuss the incident with anyone except your lawyer",
-      "Preserve any evidence that supports your defence"
+      "Severing with intent to steal carries the same punishment as stealing the thing once it is movable"
     ],
     "fam": "robbery-stealing",
     "defRefs": [
