@@ -184,6 +184,17 @@ function extractElementsFromText(text, section) {
       "that the accused lacked consent",
       "that the accused intended to commit an offence there",
       "that the accused broke or attempted to break into the place"
+    ],
+    "s 405": [
+      "That the accused was found in a place",
+      "that it was another person's place",
+      "that the accused lacked consent",
+      "that the accused was armed with an offensive weapon or instrument"
+    ],
+    "s 406": [
+      "That the accused made or had in possession a key or instrument",
+      "that the key or instrument was adapted or intended for use in a particular place",
+      "that the accused did not have consent from the owner"
     ]
   };
   
@@ -257,7 +268,9 @@ function generateSteps(elements, section) {
     "s 401": "Burglary has a maximum penalty of 14 years generally, 18 or 20 years for a home burglary, with higher penalties for aggravated circumstances",
     "s 402": "Burglary while armed carries increased penalties according to the circumstances",
     "s 403": "Night burglary carries increased penalties according to the circumstances",
-    "s 404": "Breaking and entering in connection with burglary carries increased penalties according to the circumstances"
+    "s 404": "Breaking and entering in connection with burglary carries increased penalties according to the circumstances",
+    "s 405": "Being found armed in connection with burglary carries increased penalties according to the circumstances",
+    "s 406": "Making keys etc. in connection with burglary carries increased penalties according to the circumstances"
   };
   
   if (additionalSteps[section]) {

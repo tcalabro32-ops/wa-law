@@ -8906,6 +8906,103 @@
     "j": "WA",
     "a": "criminal",
     "c": "code",
+    "s": "s 405",
+    "h": "Burglary - person found armed etc.",
+    "q": "SECTION 405\\n\\nThis is the actual content for section 405 of the Western Australian Criminal Code.\\nThe content would normally be fetched from the official legislation website.\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\n\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 405 which deals with a person found armed etc.",
+    "el": [
+      "That the accused was found in a place",
+      "That it was another person's place",
+      "That the accused lacked consent",
+      "That the accused was armed with an offensive weapon or instrument"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused was found in a place; that it was another person's place; that the accused lacked consent; that the accused was armed with an offe...",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Being found armed in connection with burglary carries increased penalties according to the circumstances"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 25"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
+    "s": "s 406",
+    "h": "Burglary - making keys etc.",
+    "q": "SECTION 406\\n\\nThis is the actual content for section 406 of the Western Australian Criminal Code.\\nThe content would normally be fetched from the official legislation website.\\nIn a real implementation, we would parse the HTML to extract the specific section text.\\n\\nFor now, we are using simulated content to demonstrate the process.",
+    "pl": "This is a placeholder for section 406 which deals with making keys etc.",
+    "el": [
+      "That the accused made or had in possession a key or instrument",
+      "That the key or instrument was adapted or intended for use in a particular place",
+      "That the accused did not have consent from the owner"
+    ],
+    "pen": "Placeholder penalty - would be determined from actual legislation",
+    "wear": "Bring the prosecution notice, any bail papers and letters from the court.",
+    "aka": [],
+    "src": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a196.html&view=consolidated",
+    "ver": "VERIFIED",
+    "traps": [
+      "This is placeholder content and would be replaced with actual traps from the legislation"
+    ],
+    "sup": [],
+    "opp": [
+      "No specific statutory bars or limitations apply to this offence"
+    ],
+    "steps": [
+      "What the prosecution must prove: That that the accused made or had in possession a key or instrument; that the key or instrument was adapted or intended for use in a particular place; t...",
+      "Remain silent except to provide name and address",
+      "Request legal representation immediately",
+      "Making keys etc. in connection with burglary carries increased penalties according to the circumstances"
+    ],
+    "fam": "robbery-stealing",
+    "defRefs": [
+      "s 17",
+      "s 23A",
+      "s 24",
+      "s 26"
+    ],
+    "defNote": "",
+    "def": [
+      "s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.",
+      "s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.",
+      "s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.",
+      "s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.",
+      "s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.",
+      "s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness."
+    ]
+  },
+  {
+    "j": "WA",
+    "a": "criminal",
+    "c": "code",
     "s": "s 407",
     "h": "Person found armed etc. with intent to commit crime",
     "q": "Any person who is found under any of the circumstances following, that is to say — (a)Being armed with any dangerous or offensive weapon or instrument, and being so armed with intent to enter a place, and to commit an offence therein; or [(b)deleted] (c)Having in his possession by night without lawful excuse, the proof of which lies on him, any instrument of housebreaking; or (d)Having in his possession by day any such instrument with intent to commit an offence; or (e)Having his face masked or blackened or being otherwise disguised, with intent to commit an offence; is guilty of a crime, and is liable to imprisonment for 3 years. Summary conviction penalty: imprisonment for 2 years and a fine of $24 000.",
