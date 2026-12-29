@@ -381,9 +381,11 @@ try {
       // Additional check for placeholder text in elements
       for (const element of record.el) {
         // Check if element contains placeholder text patterns
+        const placeholderPatterns = /content for section|could not find|lorem ipsum|in a production environment|placeholder|the facts set out in the section are proved/i;
         if (element.includes("71iQWAqTkEX4WRnH/mxJ3yazfytXtvOHxaF9aTMtFiWQaDlVrVOT4YjphOy+EEbmU1KMzSK0/XBVqtObTtw3EN4knaIvLGxxJUQLXoXI28pmBbCSGw1IfXDLg3B+zijFHneGa52Qnt/RwdEJN65H/cr4s71wbIwsCEPG+shc82VrecdDQFKsxCB85cBlH7u8cWj6GxQyyGuWZrZJ4y5lKirxUtg0ux6JRcFnZ7GTV+DEnHL35a2j0/7znc/zWPDtNgq6HrEYtFrfVMhGY236/3XNmFdPzbRgMzZw+mIF8+K1p8erNhJwdbKgd/ux+8Y9bYTW39ev6Zvt1ZKPAYe5bw6ulG8Sns6CC2y7ZBy6dfRjmGL8NyW+YUFa8ARZcOSc0WiNwxZGlz1KrREIAxjCRaskMXknELQmmB3U8/s0PEB5crek8hXZDeknCLcmRvfMuf8+JUYUrZH+FXvqS5iN2eHscDKQz+EA6iXmqQvatGaRkPMKxRkD7Smv1od9UNsqzjcVe4iVGI0ptPHNIwQW+wlzGVJc=") ||
             element.includes("encoded junk") ||
             element.includes("placeholder") ||
+            placeholderPatterns.test(element) ||
             (element.length > 50 && element.split(' ').length < 5)) { // Likely encoded content
           console.log(`Gate H FAIL (${section}): el contains placeholder/encoded text: "${element.substring(0, 100)}..."`);
           gateHCount++;
