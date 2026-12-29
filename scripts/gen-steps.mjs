@@ -101,6 +101,21 @@ function extractElementsFromText(text, section) {
       "That the accused held a lease issued under an Act relating to mining",
       "that the accused, by a device or contrivance, defrauded or attempted to defraud a person of royalty or money payable under the lease, or concealed or made a false statement as to produce of the mine",
       "that the accused acted with intent to defraud"
+    ],
+    "s 387": [
+      "That the accused collected or removed guano",
+      "that the guano was on or from part of the territorial dominions of Western Australia",
+      "that the accused acted without lawful authority"
+    ],
+    "s 388": [
+      "That the accused obtained property at a place outside Western Australia",
+      "that the act of obtaining would have been stealing if done in Western Australia, and was an offence where it was done",
+      "that the accused brought the property into Western Australia, or had it in the accused's possession in Western Australia"
+    ],
+    "s 389": [
+      "That the accused was the mortgagor of mortgaged goods",
+      "that the accused removed or disposed of the goods without the consent of the mortgagee",
+      "that the accused acted with intent to defraud"
     ]
   };
   
@@ -159,7 +174,10 @@ function generateSteps(elements, section) {
     "s 383": "Severing with intent to steal carries the same punishment as stealing the thing once it is movable",
     "s 384": "Using a registered brand with criminal intention carries 3 years imprisonment",
     "s 385": "Fraudulently dealing with ore at a mine carries 3 years imprisonment",
-    "s 386": "Concealing royalty under a mining lease carries 2 years imprisonment"
+    "s 386": "Concealing royalty under a mining lease carries 2 years imprisonment",
+    "s 387": "Removing guano without lawful authority carries one year imprisonment",
+    "s 388": "Bringing stolen goods into WA carries the punishment for stealing, capped by the law of the place where the property was obtained",
+    "s 389": "Fraudulent disposition of mortgaged goods carries 3 years, and damaging them to impair the security carries 2 years"
   };
   
   if (additionalSteps[section]) {

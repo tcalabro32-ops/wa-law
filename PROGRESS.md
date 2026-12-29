@@ -105,3 +105,9 @@ SKIPPED:
 - Status: Completed
 - Summary: Elements for brand misuse, ore theft at a mine and royalty concealment, each split into its statutory limbs
 - Gate counts: All gates passing
+
+## Batch 15 (robbery-stealing family)
+- Sections: 387, 388, 389
+- Status: Completed
+- Summary: Elements for unlicensed guano removal, goods stolen outside WA and fraudulent dealing with mortgaged goods
+- Gate counts: All gates passing
