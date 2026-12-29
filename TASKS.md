@@ -13,7 +13,7 @@ Do not stop while any line is unblocked.
 - [done] 331-333 sexual offences and consent provisions
 - [done f5ec6af] 378-380 stealing
 - [done 62a940c] 381-383 stealing
-- [todo] 384-386 stealing
+- [done dc54a3f] 384-386 stealing
 - [todo] 387-389 stealing
 - [todo] 390-392 stealing and robbery
 - [todo] 393-396 assault with intent to rob
