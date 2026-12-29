@@ -90,3 +90,9 @@
 - Status: Completed
 - Summary: Elements for burglary while armed, night burglary, and breaking and entering in connection with burglary
 - Gate counts: All gates passing
+
+## Batch 12 (burglary sections)
+- Sections: 405-407
+- Status: Completed
+- Summary: Elements for person found armed etc. and making keys etc. in connection with burglary
+- Gate counts: All gates passing
