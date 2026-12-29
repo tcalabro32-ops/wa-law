@@ -163,6 +163,27 @@ function extractElementsFromText(text, section) {
       "that it was another person's place",
       "that the accused lacked consent",
       "that the accused intended to commit an offence there"
+    ],
+    "s 402": [
+      "That the accused entered or was in a place",
+      "that it was another person's place",
+      "that the accused lacked consent",
+      "that the accused intended to commit an offence there",
+      "that the accused was armed with an offensive weapon"
+    ],
+    "s 403": [
+      "That the accused entered or was in a place",
+      "that it was another person's place",
+      "that the accused lacked consent",
+      "that the accused intended to commit an offence there",
+      "that the offence occurred at night"
+    ],
+    "s 404": [
+      "That the accused entered a place",
+      "that it was another person's place",
+      "that the accused lacked consent",
+      "that the accused intended to commit an offence there",
+      "that the accused broke or attempted to break into the place"
     ]
   };
   
@@ -233,7 +254,10 @@ function generateSteps(elements, section) {
     "s 398": "Threats with intent to extort etc carries 20 years imprisonment",
     "s 399": "Procuring execution of deed etc. by threat etc. with intent to defraud carries 14 years imprisonment",
     "s 400": "Burglary elements carry penalties according to the specific offence intended",
-    "s 401": "Burglary has a maximum penalty of 14 years generally, 18 or 20 years for a home burglary, with higher penalties for aggravated circumstances"
+    "s 401": "Burglary has a maximum penalty of 14 years generally, 18 or 20 years for a home burglary, with higher penalties for aggravated circumstances",
+    "s 402": "Burglary while armed carries increased penalties according to the circumstances",
+    "s 403": "Night burglary carries increased penalties according to the circumstances",
+    "s 404": "Breaking and entering in connection with burglary carries increased penalties according to the circumstances"
   };
   
   if (additionalSteps[section]) {
