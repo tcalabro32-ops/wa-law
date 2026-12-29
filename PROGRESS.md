@@ -72,3 +72,8 @@ SKIPPED:
 - Sections: 132, 133, 133A, 134, 135, 136, 138, 139
 - Status: Completed
 - Gate counts: All gates passing
+
+## Batch 9 (homicide family)
+- Sections: 141, 142, 143, 144, 145, 146, 147, 148
+- Status: Completed
+- Gate counts: All gates passing
