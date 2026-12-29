@@ -96,3 +96,9 @@
 - Status: Completed
 - Summary: Elements for person found armed etc. and making keys etc. in connection with burglary
 - Gate counts: All gates passing
+
+## Batch 13 (burglary sections)
+- Sections: 408-409
+- Status: Completed
+- Summary: Elements for additional burglary provisions and fraud
+- Gate counts: All gates passing
