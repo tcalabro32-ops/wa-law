@@ -116,6 +116,16 @@ function extractElementsFromText(text, section) {
       "That the accused was the mortgagor of mortgaged goods",
       "that the accused removed or disposed of the goods without the consent of the mortgagee",
       "that the accused acted with intent to defraud"
+    ],
+    "s 390": [
+      "That the accused fraudulently abstracted or diverted power",
+      "that the power was mechanical, illuminating or electrical, derived from a machine, apparatus or substance",
+      "that the power was the property of another person, and was taken to the accused's own use or the use of another"
+    ],
+    "s 392": [
+      "That the accused stole a thing",
+      "that immediately before, at the time of, or immediately after the stealing, the accused used or threatened violence to a person or property",
+      "that the violence was used in order to obtain the thing stolen, or to prevent or overcome resistance to its being stolen"
     ]
   };
   
@@ -177,7 +187,9 @@ function generateSteps(elements, section) {
     "s 386": "Concealing royalty under a mining lease carries 2 years imprisonment",
     "s 387": "Removing guano without lawful authority carries one year imprisonment",
     "s 388": "Bringing stolen goods into WA carries the punishment for stealing, capped by the law of the place where the property was obtained",
-    "s 389": "Fraudulent disposition of mortgaged goods carries 3 years, and damaging them to impair the security carries 2 years"
+    "s 389": "Fraudulent disposition of mortgaged goods carries 3 years, and damaging them to impair the security carries 2 years",
+    "s 390": "Fraudulently diverting power carries 3 years imprisonment",
+    "s 392": "Robbery carries 14 years, 20 years in circumstances of aggravation, and life if armed or pretending to be armed with a dangerous or offensive weapon"
   };
   
   if (additionalSteps[section]) {

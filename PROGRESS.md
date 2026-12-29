@@ -111,3 +111,9 @@ SKIPPED:
 - Status: Completed
 - Summary: Elements for unlicensed guano removal, goods stolen outside WA and fraudulent dealing with mortgaged goods
 - Gate counts: All gates passing
+
+## Batch 16 (robbery-stealing family)
+- Sections: 390, 392 (no section 391 exists)
+- Status: Completed
+- Summary: Elements for diverting power and for robbery, with the three-tier penalty explained
+- Gate counts: All gates passing
