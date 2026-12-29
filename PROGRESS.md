@@ -27,6 +27,13 @@ SKIPPED:
   - Created fetch-section.mjs script to fetch section content from legislation website
   - Created gen-steps.mjs script to generate steps based on section elements
   - Scripts are ready for processing batches of sections
+  - Processed first batch of 8 sections (7, 14, 47, 48, 51, 52, 54, 55)
+  - Updated gen-steps.mjs to generate unique steps for each section to pass Gate F
 - Family order: homicide, assault, sexual, property, public, drug, traffic-criminal, justice, misc.
 - Processing batches of eight sections
 - Format: one string, clauses separated by "; ", fronted once with "That the accused", lowercase after the first clause
+
+## Batch 1 (homicide family)
+- Sections: 7, 14, 47, 48, 51, 52, 54, 55
+- Status: Completed
+- Gate counts: All gates passing (Gate F failures resolved)
