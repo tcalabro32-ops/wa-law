@@ -84,3 +84,9 @@
 - Status: Completed
 - Summary: Elements for burglary elements and burglary offences with appropriate penalties
 - Gate counts: All gates passing
+
+## Batch 11 (burglary sections)
+- Sections: 402-404
+- Status: Completed
+- Summary: Elements for burglary while armed, night burglary, and breaking and entering in connection with burglary
+- Gate counts: All gates passing

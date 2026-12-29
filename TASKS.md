@@ -19,7 +19,7 @@ Do not stop while any line is unblocked.
 - [done 1924d3f] 393-396 assault with intent to rob
 - [done 48005de] 397-399 robbery
 - [done 7634160] 400-401 burglary
-- [todo] 402-404 burglary
+- [done 8ced030] 402-404 burglary
 - [todo] 405-407 burglary
 - [todo] 408-409 burglary
 - [todo] 410-412 fraud
