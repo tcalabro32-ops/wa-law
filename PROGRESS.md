@@ -42,3 +42,8 @@ SKIPPED:
 - Sections: 68B, 68C, 68D, 68E, 69, 70, 70B, 71
 - Status: Completed
 - Gate counts: All gates passing
+
+## Batch 3 (homicide family)
+- Sections: 72, 73, 74, 74A, 75, 75B, 77, 78
+- Status: Completed
+- Gate counts: All gates passing
