@@ -117,3 +117,9 @@ SKIPPED:
 - Status: Completed
 - Summary: Elements for diverting power and for robbery, with the three-tier penalty explained
 - Gate counts: All gates passing
+
+## Batch 17 (robbery-stealing family)
+- Sections: 393, 396 (no sections 394, 395 exist)
+- Status: Completed
+- Summary: Elements for assault with intent to rob and for demanding property under threat, with the three-tier penalty for the assault
+- Gate counts: All gates passing

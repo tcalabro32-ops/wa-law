@@ -126,6 +126,16 @@ function extractElementsFromText(text, section) {
       "That the accused stole a thing",
       "that immediately before, at the time of, or immediately after the stealing, the accused used or threatened violence to a person or property",
       "that the violence was used in order to obtain the thing stolen, or to prevent or overcome resistance to its being stolen"
+    ],
+    "s 393": [
+      "That the accused used or threatened violence to a person or property",
+      "that the accused did so with intent to steal a thing",
+      "that the violence was used in order to obtain the thing intended to be stolen, or to prevent or overcome resistance to its being stolen"
+    ],
+    "s 396": [
+      "That the accused demanded property from a person",
+      "that the accused made the demand with intent to steal the property",
+      "that the demand carried threats of injury or detriment of any kind if the demand was not complied with"
     ]
   };
   
@@ -189,7 +199,9 @@ function generateSteps(elements, section) {
     "s 388": "Bringing stolen goods into WA carries the punishment for stealing, capped by the law of the place where the property was obtained",
     "s 389": "Fraudulent disposition of mortgaged goods carries 3 years, and damaging them to impair the security carries 2 years",
     "s 390": "Fraudulently diverting power carries 3 years imprisonment",
-    "s 392": "Robbery carries 14 years, 20 years in circumstances of aggravation, and life if armed or pretending to be armed with a dangerous or offensive weapon"
+    "s 392": "Robbery carries 14 years, 20 years in circumstances of aggravation, and life if armed or pretending to be armed with a dangerous or offensive weapon",
+    "s 393": "Assault with intent to rob carries 10 years, 14 years where armed or in circumstances of aggravation, and life where both",
+    "s 396": "Demanding property with threats and intent to steal carries 3 years imprisonment"
   };
   
   if (additionalSteps[section]) {
