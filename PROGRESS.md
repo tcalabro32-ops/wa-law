@@ -37,3 +37,8 @@ SKIPPED:
 - Sections: 7, 14, 47, 48, 51, 52, 54, 55
 - Status: Completed
 - Gate counts: All gates passing (Gate F failures resolved)
+
+## Batch 2 (homicide family)
+- Sections: 68B, 68C, 68D, 68E, 69, 70, 70B, 71
+- Status: Completed
+- Gate counts: All gates passing
