@@ -108,3 +108,9 @@
 - Status: Completed
 - Summary: Elements for fraud - obtaining property by deception, causing loss by deception, and false representation
 - Gate counts: All gates passing
+
+## Batch 15 (fraud sections)
+- Sections: 413-415
+- Status: Completed
+- Summary: Elements for fraud - conspiracy to defraud and using position of trust
+- Gate counts: All gates passing
