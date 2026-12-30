@@ -1,0 +1,74 @@
+﻿--- AUDIT ---
+s 61 | Bribery of member of Parliament | provenance(42%)
+s 63 | Taking part in an unlawful assembly | provenance(33%)
+s 65 | Taking part in riot | provenance(9%)
+s 68E | Having ready access to both weapon and illegal drug | provenance(47%)
+s 70B | Trespasser may be asked for name and address | provenance(35%)
+s 73 | Prize fight | provenance(40%)
+s 75B | Organising out-of-control gathering | clause(4), provenance(45%)
+s 82 | Bribery of public officer | provenance(30%)
+s 85 | Falsification of record by public officer | provenance(45%)
+s 88 | Bargaining for public office | toolong
+s 121 | Judicial corruption | toolong
+s 122 | Official corruption not judicial but relating to offences | toolong
+s 123 | Corrupting or threatening juror | toolong
+s 130 | Corruption of witness | toolong
+s 138 | Advertising reward etc. for stolen property | provenance(40%)
+s 146 | Escaping from lawful custody | provenance(25%)
+s 181 | Carnal knowledge of animal | provenance(33%)
+s 190 | Being involved with prostitution | toolong
+s 191 | Procuring person to be prostitute etc | toolong
+s 192 | Procuring person to have unlawful carnal knowledge by threat, fraud or administering drug | toolong
+s 204A | Showing offensive material to child under 16 | clause(3)
+s 204B | Using electronic communication to procure, or expose to indecent matter, child under 16 | clause(4)
+s 217 | Involving child in child exploitation | provenance(25%)
+s 218 | Producing child exploitation material | provenance(23%)
+s 219 | Distributing child exploitation material | provenance(21%)
+s 279 | Murder | clause(2)
+s 280 | Manslaughter | clause(3)
+s 281 | Unlawful assault causing death | clause(3), provenance(44%)
+s 283 | Attempt to unlawfully kill | provenance(12%)
+s 294 | Act intended to cause grievous bodily harm or prevent arrest | clause(2)
+s 297 | Grievous bodily harm | clause(3), provenance(42%)
+s 301 | Wounding and similar acts | provenance(37%)
+s 305 | Setting dangerous thing | provenance(37%)
+s 313 | Common assault | provenance(28%)
+s 317 | Assault causing bodily harm | clause(2)
+s 317A | Assault with intent | clause(2), provenance(40%)
+s 318 | Serious assault | clause(3)
+s 320 | Child under 13, sexual offences against | clause(2), provenance(40%)
+s 321 | Child of or over 13 and under 16, sexual offences against | clause(2)
+s 325 | Sexual penetration without consent | clause(3), provenance(44%)
+s 327 | Sexual coercion | clause(2), provenance(16%)
+s 329 | Relatives and the like, sexual offences by | clause(2)
+s 330 | Incapable person, sexual offences against | clause(3)
+s 331D | Deceptive recruiting for commercial sexual service | toolong
+s 332 | Kidnapping | provenance(40%)
+s 333 | Deprivation of liberty | provenance(33%)
+s 338E | Stalking | clause(3), provenance(37%)
+s 343 | Child stealing | clause(3)
+s 343A | Publication of report of child-stealing unlawful unless approved | toolong
+s 390 | Fraudulent appropriation of electricity etc | shape
+s 392 | Robbery | clause(4)
+s 393 | Assault with intent to rob | clause(3)
+s 396 | Demanding property with threats with intent to steal | clause(3)
+s 397 | Demanding property with threats with intent to extort or gain | clause(3)
+s 398 | Threats etc. with intent to extort etc | clause(2)
+s 399 | Procuring execution of deed etc. by threat etc. with intent to defraud | toolong
+s 400 | Burglary elements | provenance(42%)
+s 402 | Burglary - being armed | provenance(nocache)
+s 403 | Burglary - night burglary | provenance(nocache)
+s 404 | Burglary - breaking and entering | clause(5), provenance(nocache)
+... and 50 more
+
+records        : 276
+clean          : 166
+bad start      : 0
+bad shape      : 18
+heading only   : 0
+placeholder    : 0
+no provenance  : 0
+bad clause     : 33
+no verb        : 5
+too long       : 19
+no cache file  : 0
