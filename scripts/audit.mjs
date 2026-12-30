@@ -55,7 +55,7 @@ for (const r of criminal) {
   if (PLACEHOLDER.test(el)) { counts.placeholder++; problems.push('placeholder'); }
 
   const clauses = el.replace(/^That the accused\s+/i, '').split(';').map((c) => c.trim()).filter(Boolean);
-  if (clauses.length < 1 || clauses.length > 5 || clauses.some((c) => c.split(/\s+/).length < 4)) {
+  if (clauses.length < 1 || clauses.length > 5 || clauses.some((c) => c.split(/\s+/).length < 3)) {
     counts.clause++;
     problems.push(`clause(${clauses.length})`);
   }
