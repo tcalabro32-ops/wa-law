@@ -100,9 +100,16 @@ function updateIndexHtml() {
   
   // Find the start and end of the RAW data section
   const startMarker = '<!-- START OF INLINE RAW DATA -->';
+  const endMarker = '<!-- END OF INLINE RAW DATA -->';
   const startIndex = indexHtml.indexOf(startMarker);
   if (startIndex === -1) {
     console.error('Could not find start marker in index.html');
+    process.exit(1);
+  }
+  
+  const endIndex = indexHtml.indexOf(endMarker, startIndex + startMarker.length);
+  if (endIndex === -1) {
+    console.error('Could not find end marker in index.html');
     process.exit(1);
   }
   
@@ -113,7 +120,7 @@ function updateIndexHtml() {
     process.exit(1);
   }
   
-  // Find the first ]; that closes the RAW array
+  // Find the ]; that closes the RAW array
   const rawArrayStart = constRawStart + 'const RAW=['.length;
   let bracketCount = 1;
   let pos = rawArrayStart;
@@ -138,7 +145,7 @@ function updateIndexHtml() {
   }
   
   // The end position is right after the closing bracket and semicolon
-  const endIndex = pos + 1; // Position right after ']'
+  const rawEndIndex = pos + 1; // Position right after ']'
   
   // Build the new RAW data
   let rawData = [];
@@ -158,8 +165,8 @@ function updateIndexHtml() {
   
   // Replace the old RAW section with the new one
   const beforeRaw = indexHtml.substring(0, constRawStart);
-  const afterRaw = indexHtml.substring(endIndex + 1); // Skip the semicolon
-  const newHtml = beforeRaw + rawSection + ';\n' + '<!-- END OF INLINE RAW DATA -->' + afterRaw;
+  const afterRaw = indexHtml.substring(rawEndIndex + 1); // Skip past the semicolon
+  const newHtml = beforeRaw + rawSection + ';\n' + endMarker + afterRaw;
   
   // Write back to index.html
   fs.writeFileSync(INDEX_HTML, newHtml);
