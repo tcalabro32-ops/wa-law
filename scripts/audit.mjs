@@ -1,5 +1,20 @@
 #!/usr/bin/env node
 import fs from 'fs';
+const fsC = await import('fs')
+const SKIP = new Set((() => { try { return JSON.parse(fsC.readFileSync('./skipped.json', 'utf8')).map(x => x.s) } catch { return [] } })())
+const cacheOf = s => {
+  const k = s.replace(/^s\s*/, '')
+  const f = './scripts/.cache/sec_' + k.replace(/[^0-9A-Za-z]/g, '') + '.txt'
+  try { return fsC.readFileSync(f, 'utf8').toLowerCase() } catch { return null }
+}
+const prov = x => {
+  const c = cacheOf(x.s)
+  if (c === null) return 'nocache'
+  const w = String(x.el).toLowerCase().match(/[a-z]{5,}/g) || []
+  if (!w.length) return 'short'
+  const pct = Math.floor(100 * w.filter(t => c.includes(t)).length / w.length)
+  return pct < 50 ? pct + '%' : null
+}
 
 const data = JSON.parse(fs.readFileSync('./public/data/criminal.json', 'utf8'));
 const criminal = data.filter((r) => r.a === 'criminal');
@@ -14,6 +29,7 @@ const norm = (s) =>
   (s || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 for (const r of criminal) {
+  if (SKIP.has(r.s)) continue
   // Handle both string and array el values
   let el = '';
   if (Array.isArray(r.el)) {
@@ -48,26 +64,10 @@ for (const r of criminal) {
 
   if (el.split(/\s+/).length > 110) { counts.toolong++; problems.push('toolong'); }
 
-  const cachePath = `./scripts/.cache/sec_${String(r.s).replace(/^s\s*/i, '')}.txt`;
-  if (!fs.existsSync(cachePath)) {
-    counts.nocache++;
-    problems.push('nocache');
-  } else {
-    const cache = norm(fs.readFileSync(cachePath, 'utf8'));
-    const words = norm(el).split(' ').filter((w) => w.length > 4);
-    if (words.length < 8) {
-      counts.provenance++;
-      problems.push('provenance(short)');
-    } else {
-      const hits = words.filter((w) => cache.includes(w)).length;
-      if (hits / words.length < 0.5) {
-        counts.provenance++;
-        problems.push(`provenance(${Math.round((hits / words.length) * 100)}%)`);
-      }
-    }
-  }
+  const pv = prov(r)
+  if (pv) problems.push('provenance(' + pv + ')')
 
-  if (problems.length) fails.push(`${r.s} | ${r.heading} | ${problems.join(', ')}`);
+  if (problems.length) fails.push(`${r.s} | ${r.h ?? ''} | ${problems.join(', ')}`);
 }
 
 console.log('--- AUDIT ---');

@@ -1,0 +1,74 @@
+﻿--- AUDIT ---
+s 63 | Taking part in an unlawful assembly | shape
+s 65 | Taking part in riot | shape
+s 67 | Rioters causing damage | start, shape, badType, placeholder, provenance(33%)
+s 69 | Forcibly entering land | shape
+s 70 | Forcibly keeping possession of land | shape, noverb
+s 73 | Prize fight | noverb
+s 75B | Organising out-of-control gathering | clause(4), provenance(45%)
+s 77 | Conduct intended to incite racial animosity or racist harassment | shape
+s 78 | Conduct likely to incite racial animosity or racist harassment | shape
+s 80 | Possession of material for dissemination that is likely to incite racial animosity or racist harassment | start, shape, badType, placeholder, provenance(33%)
+s 80D | Possession of material for display that is likely to racially harass | start, shape, badType, placeholder, provenance(33%)
+s 82 | Bribery of public officer | provenance(30%)
+s 85 | Falsification of record by public officer | clause(6)
+s 88 | Bargaining for public office | toolong
+s 104 | Secrecy offences | noverb
+s 121 | Judicial corruption | toolong
+s 122 | Official corruption not judicial but relating to offences | toolong
+s 123 | Corrupting or threatening juror | toolong
+s 130 | Corruption of witness | toolong
+s 132 | Destroying evidence | shape
+s 133 | Preventing witness from attending | shape
+s 134 | Conspiracy to commence false prosecution | shape
+s 138 | Advertising reward etc. for stolen property | shape, clause(2), provenance(0%)
+s 141 | Bringing fictitious action on penal statute | shape
+s 142 | Inserting advertisement without authority of court | shape
+s 144 | Forcibly freeing person from lawful custody | shape
+s 146 | Escaping from lawful custody | shape, noverb
+s 147 | Permitting escape from lawful custody | shape
+s 151 | Obstructing court officer | noverb
+s 172 | Obstructing public officer | noverb
+s 173 | Public officer refusing to perform duty | shape
+s 176 | Disobeying request to help arrest person | shape
+s 177 | Disobeying statute law | shape
+s 178 | Disobeying lawful order issued by statutory authority | shape, noverb
+s 181 | Carnal knowledge of animal | shape
+s 186 | Occupier or owner allowing young person to be on premises for unlawful carnal knowledge | shape
+s 190 | Being involved with prostitution | toolong
+s 191 | Procuring person to be prostitute etc | toolong
+s 192 | Procuring person to have unlawful carnal knowledge by threat, fraud or administering drug | toolong
+s 204A | Showing offensive material to child under 16 | clause(3)
+s 204B | Using electronic communication to procure, or expose to indecent matter, child under 16 | clause(4)
+s 215 | Interfering with corpse to hinder inquiry | shape
+s 217 | Involving child in child exploitation | shape, noverb
+s 218 | Producing child exploitation material | shape, noverb
+s 219 | Distributing child exploitation material | shape, noverb
+s 221E | Participating in activities of criminal organisation | shape, noverb
+s 221F | Instructing commission of offence for benefit of criminal organisation | shape
+s 279 | Murder | clause(2)
+s 280 | Manslaughter | clause(3)
+s 281 | Unlawful assault causing death | clause(3), provenance(44%)
+s 283 | Attempt to unlawfully kill | provenance(12%)
+s 290 | Preventing birth of live child | shape
+s 293 | Stupefying in order to commit indictable offence etc | shape
+s 294 | Act intended to cause grievous bodily harm or prevent arrest | clause(2)
+s 297 | Grievous bodily harm | clause(3), provenance(42%)
+s 301 | Wounding and similar acts | provenance(37%)
+s 305 | Setting dangerous thing | shape, noverb
+s 305A | Intoxication by deception | start, shape, badType, placeholder, provenance(33%)
+s 313 | Common assault | provenance(28%)
+s 317 | Assault causing bodily harm | clause(2)
+... and 90 more
+
+records        : 276
+clean          : 126
+bad start      : 9
+bad shape      : 62
+heading only   : 0
+placeholder    : 9
+no provenance  : 0
+bad clause     : 35
+no verb        : 25
+too long       : 19
+no cache file  : 0
