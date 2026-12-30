@@ -7,6 +7,7 @@ HH:MM | stage | family | batch n of m | audit failures | next action
 16:30 | fix    | misc/ | batch 1 of ?   | 769 total failures: 256 startsWithThat, 224 minLengthAndSemicolon, 276 provenanceCheck, 9 placeholderPatterns, 28 readability | Fixed s 56, s 57, s 58; continuing with remaining records
 19:00 | fix    | misc/ | batch 1 of ?   | 762 total failures: 253 startsWithThat, 224 minLengthAndSemicolon, 276 provenanceCheck, 9 placeholderPatterns, 21 readability, 0 noVerb | Updated verb detection in audit script; continuing with remaining records
 21:00 | fix    | all    | batch 1 of ?   | 276 total failures: 253 bad start, 130 bad shape, 77 no provenance, 9 placeholder, 21 too long, 9 bad clause, 0 no verb, 14 no cache | Completed REVIEW.md with samples; continuing with remaining records using extraction procedure
+09:00 | fix    | all    | batch 2 of ?   | 106 total failures: 0 bad start, 19 bad shape, 33 bad clause, 19 too long, 0 no verb, 0 no cache | All "no verb" issues resolved; focusing on remaining issues
 
 First batch of 8 elements:
 1. s 7 - Principal offenders [FIXED]
