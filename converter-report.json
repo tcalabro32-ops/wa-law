@@ -1,0 +1,138 @@
+{
+  "converted": 251,
+  "flagged": {
+    "short": 11,
+    "placeholder": 9,
+    "long": 66,
+    "clauses": 1
+  },
+  "samples": [
+    {
+      "s": "s 65",
+      "before": "That you were the person who takes part in a riot.",
+      "after": "That the accused takes part in a riot"
+    },
+    {
+      "s": "s 66",
+      "before": "That you were the person who does not disperse in accordance with an order given under subsection (1).",
+      "after": "That the accused does not disperse in accordance with an order given under subsection"
+    },
+    {
+      "s": "s 68",
+      "before": "That you had a weapon or instrument, or pretended to That the circumstances were likely to cause fear That there was no lawful excuse",
+      "after": "That the accused had a weapon or instrument, or pretended to; that the circumstances were likely to cause fear; that there was no lawful excuse"
+    },
+    {
+      "s": "s 68B",
+      "before": "That you were the person who without lawful excuse, is armed with any dangerous or offensive weapon or instrument in, or with intent to enter, a prescribed place.",
+      "after": "That the accused, without lawful excuse, is armed with any dangerous or offensive weapon or instrument in, or with intent to enter, a prescribed place"
+    },
+    {
+      "s": "s 68C",
+      "before": "That you were the person who without lawful excuse, is armed with any dangerous or offensive weapon or instrument in a public place when in company with 2 or more other persons.",
+      "after": "That the accused, without lawful excuse, is armed with any dangerous or offensive weapon or instrument in a public place when in company with 2 or more other persons"
+    },
+    {
+      "s": "s 68D",
+      "before": "That you were the person who without lawful excuse, has ready access simultaneously to both — (a)a dangerous or offensive weapon or instrument; and (b)cash equal to or more than the prescribed amount.",
+      "after": "That the accused, without lawful excuse, has ready access simultaneously to both — a dangerous or offensive weapon or instrument; that cash equal to or more than the prescribed amount"
+    }
+  ],
+  "lists": {
+    "short": [
+      "s 65",
+      "s 138",
+      "s 146",
+      "s 181",
+      "s 217",
+      "s 218",
+      "s 219",
+      "s 305",
+      "s 333",
+      "s 557I",
+      "s 40"
+    ],
+    "placeholder": [
+      "s 67",
+      "s 80",
+      "s 80D",
+      "s 305A",
+      "s 530",
+      "s 532",
+      "s 533",
+      "s 534",
+      "s 535"
+    ],
+    "long": [
+      "s 68E",
+      "s 70B",
+      "s 79",
+      "s 80C",
+      "s 85",
+      "s 87",
+      "s 88",
+      "s 97",
+      "s 100",
+      "s 105",
+      "s 106",
+      "s 121",
+      "s 122",
+      "s 123",
+      "s 128",
+      "s 130",
+      "s 131",
+      "s 132",
+      "s 134",
+      "s 149",
+      "s 150",
+      "s 186",
+      "s 190",
+      "s 191",
+      "s 192",
+      "s 214",
+      "s 221F",
+      "s 293",
+      "s 295",
+      "s 318A",
+      "s 331D",
+      "s 336",
+      "s 338A",
+      "s 338C",
+      "s 343A",
+      "s 345",
+      "s 379",
+      "s 386",
+      "s 388",
+      "s 399",
+      "s 416",
+      "s 419",
+      "s 420",
+      "s 421",
+      "s 424",
+      "s 429",
+      "s 437",
+      "s 449",
+      "s 451",
+      "s 451A",
+      "s 455",
+      "s 456",
+      "s 458",
+      "s 460",
+      "s 488",
+      "s 511",
+      "s 512",
+      "s 513",
+      "s 514",
+      "s 527",
+      "s 547",
+      "s 548",
+      "s 556",
+      "s 558",
+      "s 560",
+      "s 536"
+    ],
+    "clauses": [
+      "s 85"
+    ]
+  }
+}

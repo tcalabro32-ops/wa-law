@@ -1,0 +1,91 @@
+#!/usr/bin/env node
+import fs from 'fs';
+
+const data = JSON.parse(fs.readFileSync('./public/data/criminal.json', 'utf8'));
+const criminal = data.filter((r) => r.a === 'criminal');
+
+const PLACEHOLDER = /content for section|could not find|lorem ipsum|in a production environment|placeholder|the facts set out in the section are proved/i;
+const VERB = /\b(did|does|do|failed|fails|had|has|have|was|were|is|are|been|caused|causes|used|uses|made|makes|took|takes|knew|knows|intended|intends|acted|acts|omitted|omits|obtained|obtains|carried|carries|entered|enters|exposed|exposes|permitted|permits|allowed|allows|refused|refuses|threatened|threatens|assaulted|wounded|killed|stole|steals|damaged|damages|possessed|possesses|supplied|supplies|conspires|publishes|interferes|attempts|gives|behaved|detained)\b/;
+
+const counts = { start: 0, shape: 0, heading: 0, placeholder: 0, provenance: 0, nocache: 0, clause: 0, verb: 0, toolong: 0 };
+const fails = [];
+
+const norm = (s) =>
+  (s || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+for (const r of criminal) {
+  // Handle both string and array el values
+  let el = '';
+  if (Array.isArray(r.el)) {
+    el = r.el.join('; ');
+  } else {
+    el = (r.el || '').trim();
+  }
+  
+  const problems = [];
+
+  if (!el.startsWith('That the accused')) { counts.start++; problems.push('start'); }
+
+  if (el.length < 60 || (!el.includes(';') && el.split(/\s+/).length > 35)) { counts.shape++; problems.push('shape'); }
+
+  // Additional checks for data type issues
+  if (typeof r.el !== 'string') problems.push('badType');
+  if (!el.trim()) problems.push('empty');
+
+  const elBody = norm(el).replace(/^that the accused /, '');
+  const head = norm(r.heading);
+  if (head && elBody === head) { counts.heading++; problems.push('heading'); }
+
+  if (PLACEHOLDER.test(el)) { counts.placeholder++; problems.push('placeholder'); }
+
+  const clauses = el.replace(/^That the accused\s+/i, '').split(';').map((c) => c.trim()).filter(Boolean);
+  if (clauses.length < 1 || clauses.length > 5 || clauses.some((c) => c.split(/\s+/).length < 4)) {
+    counts.clause++;
+    problems.push(`clause(${clauses.length})`);
+  }
+
+  if (!VERB.test(el)) { counts.verb++; problems.push('noverb'); }
+
+  if (el.split(/\s+/).length > 110) { counts.toolong++; problems.push('toolong'); }
+
+  const cachePath = `./scripts/.cache/sec_${String(r.s).replace(/^s\s*/i, '')}.txt`;
+  if (!fs.existsSync(cachePath)) {
+    counts.nocache++;
+    problems.push('nocache');
+  } else {
+    const cache = norm(fs.readFileSync(cachePath, 'utf8'));
+    const words = norm(el).split(' ').filter((w) => w.length > 4);
+    if (words.length < 8) {
+      counts.provenance++;
+      problems.push('provenance(short)');
+    } else {
+      const hits = words.filter((w) => cache.includes(w)).length;
+      if (hits / words.length < 0.5) {
+        counts.provenance++;
+        problems.push(`provenance(${Math.round((hits / words.length) * 100)}%)`);
+      }
+    }
+  }
+
+  if (problems.length) fails.push(`${r.s} | ${r.heading} | ${problems.join(', ')}`);
+}
+
+console.log('--- AUDIT ---');
+for (const line of fails.slice(0, 60)) console.log(line);
+if (fails.length > 60) console.log(`... and ${fails.length - 60} more`);
+
+const total = criminal.length;
+console.log('');
+console.log(`records        : ${total}`);
+console.log(`clean          : ${total - fails.length}`);
+console.log(`bad start      : ${counts.start}`);
+console.log(`bad shape      : ${counts.shape}`);
+console.log(`heading only   : ${counts.heading}`);
+console.log(`placeholder    : ${counts.placeholder}`);
+console.log(`no provenance  : ${counts.provenance}`);
+console.log(`bad clause     : ${counts.clause}`);
+console.log(`no verb        : ${counts.verb}`);
+console.log(`too long       : ${counts.toolong}`);
+console.log(`no cache file  : ${counts.nocache}`);
+
+process.exit(fails.length ? 1 : 0);
