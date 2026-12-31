@@ -2,13 +2,16 @@
 import fs from 'fs';
 const fsC = await import('fs')
 const SKIP = new Set((() => { try { return JSON.parse(fsC.readFileSync('./skipped.json', 'utf8')).map(x => x.s) } catch { return [] } })())
-const cacheOf = s => {
-  const k = s.replace(/^s\s*/, '')
-  const f = './scripts/.cache/sec_' + k.replace(/[^0-9A-Za-z]/g, '') + '.txt'
+const CODE = 'law_a196'
+const cacheOf = (r) => {
+  const k = String(r.s).replace(/^s\s*/, '').replace(/[^0-9A-Za-z]/g, '')
+  const actKey = (String(r.src || '').match(/law_[a-z0-9]+/i) || [])[0]
+  const prefix = !actKey || actKey.toLowerCase() === CODE ? 'sec_' : 'alt_' + actKey + '_'
+  const f = './scripts/.cache/' + prefix + k + '.txt'
   try { return fsC.readFileSync(f, 'utf8').toLowerCase() } catch { return null }
 }
 const prov = x => {
-  const c = cacheOf(x.s)
+  const c = cacheOf(x)
   if (c === null) return 'nocache'
   const w = String(x.el).toLowerCase().match(/[a-z]{5,}/g) || []
   if (!w.length) return 'short'
