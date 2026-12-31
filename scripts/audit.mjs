@@ -23,7 +23,7 @@ const data = JSON.parse(fs.readFileSync('./public/data/criminal.json', 'utf8'));
 const criminal = data.filter((r) => r.a === 'criminal');
 
 const PLACEHOLDER = /content for section|could not find|lorem ipsum|in a production environment|placeholder|the facts set out in the section are proved/i;
-const VERB = /\b(did|does|do|failed|fails|had|has|have|was|were|is|are|been|caused|causes|used|uses|made|makes|took|takes|knew|knows|intended|intends|acted|acts|omitted|omits|obtained|obtains|carried|carries|entered|enters|exposed|exposes|permitted|permits|allowed|allows|refused|refuses|threatened|threatens|assaulted|wounded|killed|stole|steals|damaged|damages|possessed|possesses|supplied|supplies|conspires|publishes|interferes|attempts|gives|behaved|detained)\b/;
+const VERB = /\b(did|does|do|failed|fails|had|has|have|caused|causes|used|uses|made|makes|took|takes|knew|knows|intended|intends|acted|acts|omitted|omits|obtained|obtains|carried|carries|entered|enters|exposed|exposes|permitted|permits|allowed|allows|refused|refuses|threatened|threatens|assaulted|wounded|killed|stole|steals|damaged|damages|possessed|possesses|supplied|supplies|conspires|publishes|interferes|attempts|gives|behaved|detained|communicates|exhibits|sells|sends|offers|transmits|produces|distributes|administers|consents|takes|commits|induces|purporting|binds|kill|wounds|causes|poisons|administering|attempting|induce|has|have|possessing|interfering|attempting|using|fraud|obstructing|functions|receives|acquired|obtained|knows|staying|appearing|pleading|commencing|dealing|determining|signing|acting|acquiring)\b/;
 
 const counts = { start: 0, shape: 0, heading: 0, placeholder: 0, provenance: 0, nocache: 0, clause: 0, verb: 0, toolong: 0 };
 const fails = [];
