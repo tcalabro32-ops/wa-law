@@ -11,6 +11,11 @@ gate to pass.
 - One task per commit. Tag an area git tag area-<name>-done when complete and the check passes.
 - Never touch main. Never push.
 - Commit and tag every 45 minutes regardless of position, message "ckpt <time>".
+## Audit baseline (pinned)
+sha 142433dde1993ba4b9231f683a1f8011e619496e — clean 241 of 276, 35 no provenance,
+0 no cache file, all other gates 0. Raise clean, lower no provenance, never the reverse.
+Both counters are live in audit.mjs; a zero on either line now means genuinely zero.
+
 ## Anti-loop rules
 - Read DECISIONS.md at session start. Do not reopen a decision recorded there.
 - Never read a data file in full over 400 lines. grep -n for the section,

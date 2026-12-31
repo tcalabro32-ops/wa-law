@@ -65,6 +65,8 @@ for (const r of criminal) {
   if (el.split(/\s+/).length > 110) { counts.toolong++; problems.push('toolong'); }
 
   const pv = prov(r)
+  if (pv === 'nocache') counts.nocache++
+  else if (pv) counts.provenance++
   if (pv) problems.push('provenance(' + pv + ')')
 
   if (problems.length) fails.push(`${r.s} | ${r.h ?? ''} | ${problems.join(', ')}`);

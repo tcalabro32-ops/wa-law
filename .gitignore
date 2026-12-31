@@ -4,6 +4,5 @@ opencode.json
 !.env.example
 node_modules/
 .netlify/
-scripts/.cache/
 *.bak
 check_output.txt
