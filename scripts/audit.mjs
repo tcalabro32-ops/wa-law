@@ -27,12 +27,13 @@ const VERB = /\b(did|does|do|failed|fails|had|has|have|was|were|is|are|been|caus
 
 const counts = { start: 0, shape: 0, heading: 0, placeholder: 0, provenance: 0, nocache: 0, clause: 0, verb: 0, toolong: 0 };
 const fails = [];
+let skipped = 0;
 
 const norm = (s) =>
   (s || '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 for (const r of criminal) {
-  if (SKIP.has(r.s)) continue
+  if (SKIP.has(r.s)) { skipped++; continue }
   // Handle both string and array el values
   let el = '';
   if (Array.isArray(r.el)) {
@@ -82,7 +83,9 @@ if (fails.length > 60) console.log(`... and ${fails.length - 60} more`);
 const total = criminal.length;
 console.log('');
 console.log(`records        : ${total}`);
-console.log(`clean          : ${total - fails.length}`);
+console.log(`skipped        : ${skipped}`);
+console.log(`in scope       : ${total - skipped}`);
+console.log(`clean          : ${total - skipped - fails.length}`);
 console.log(`bad start      : ${counts.start}`);
 console.log(`bad shape      : ${counts.shape}`);
 console.log(`heading only   : ${counts.heading}`);
