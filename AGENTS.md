@@ -12,7 +12,7 @@ gate to pass.
 - Never touch main. Never push.
 - Commit and tag every 45 minutes regardless of position, message "ckpt <time>".
 ## Audit baseline (pinned)
-sha 142433dde1993ba4b9231f683a1f8011e619496e — clean 241 of 276, 35 no provenance,
+sha e65bb23 — clean 241 of 276, 35 no provenance,
 0 no cache file, all other gates 0. Raise clean, lower no provenance, never the reverse.
 Both counters are live in audit.mjs; a zero on either line now means genuinely zero.
 
