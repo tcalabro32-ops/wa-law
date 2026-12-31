@@ -1,0 +1,3 @@
+80H .Consent to prosecution under s. 77, 78, 79 or 80 required 
+ A prosecution under section 77, 78, 79 or 80 must not be commenced without the consent of the Director of Public Prosecutions. 
+ [Section 80H inserted: No. 80 of 2004 s. 6.]

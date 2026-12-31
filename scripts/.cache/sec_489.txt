@@ -1,0 +1,22 @@
+489 .Terms used 
+ In this Chapter — 
+ digital signature means encrypted electronic data intended for the exclusive use of a particular person as a means of identifying the person as the sender of an electronic communication; 
+ electronic communication has the meaning given in the Electronic Transactions Act 2011 section 5(1); 
+ identification information means information relating to a person, whether living or dead or whether real or fictitious, that is capable of being used, whether alone or in conjunction with other information, to identify or purportedly identify the person and includes — 
+ (a)a name, address, date of birth or place of birth; 
+ (b)information about a person’s marital status; 
+ (c)information that identifies a person as another person’s relative; 
+ (d)a driver’s licence number; 
+ (e)a passport number; 
+ (f)biometric data; 
+ (g)a voice print; 
+ (h)information stored on a credit card or debit card; 
+ (i)a financial account number, user name or password; 
+ (j)a digital signature; 
+ (k)a series of numbers or letters, or both numbers and letters, intended for use as a means of personal identification; 
+ (l)an Australian Business Number, as defined in the A New Tax System (Australian Business Number) Act 1999 (Commonwealth); 
+ identification material means — 
+ (a)identification information; or 
+ (b)a record that contains identification information; 
+ voice print means electronic data recording the unique characteristics of a person’s voice. 
+ [Section 489 inserted: No. 16 of 2010 s. 5; amended: No. 46 of 2011 s. 26.]
