@@ -6,7 +6,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 47 - Oath to kill person
 
-**el** That the accused administers or consents to the administering of an oath purporting to bind a person to kill; that the accused takes such an oath or engagement voluntarily; that the accused attempts to induce another person to take such an oath
+**el** That the accused administers or consents to the administering of an oath purporting to bind a person to kill; that the accused take such an oath or engagement voluntarily
 
 **def** s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.,s 22 ignorance of law and bona fide claim of right: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.,s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.,s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.,s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness.
 
@@ -50,7 +50,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 301 - Wounding and similar acts
 
-**el** That the accused unlawfully wounds another, or causes poison or a noxious thing to be administered or taken; that the accused is guilty of a crime
+**el** That the accused unlawfully wounds another; or that the accused cause poison or a noxious thing to be administered or taken
 
 **def** Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.
 
@@ -78,7 +78,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 548 - Company being wound up, officer of falsifying books of etc
 
-**el** That the accused being director, officer, or contributory of company being wound up, does acts with intent to deceive or defraud — Conceals, destroys, alters, mutilates, or falsifies books, documents, securities, or accounts relating to company affairs; that makes or is privy to making false entries in company books or documents
+**el** That the accused being director, officer, or contributory of company being wound up, does acts with intent to deceive or defraud — Conceals, destroys, alters, mutilates, or falsifies books, documents, securities, or accounts relating to company affairs; that make or is privy to making false entries in company books or documents
 
 **def** Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.,Person must establish that the act was accidental and occurred without any intention to cause harm.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.
 
@@ -94,7 +94,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 187 - Facilitating sexual offence against child outside WA
 
-**el** That the accused does any act for the purpose of enabling or aiding another person; that who aids another person; that who counsels or procures another person, to engage in prohibited conduct
+**el** That the accused does any act for the purpose of enabling or aiding another person; that who aids another person; that who counsels or procure another person, to engage in prohibited conduct
 
 **def** Person must establish that the act was accidental and occurred without any intention to cause harm.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.
 
@@ -122,7 +122,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 557K - Child sex offenders not to be in or near places where children are regularly present
 
-**el** That the accused are a child sex offender; that the accused was in or near a listed place; that children were present; that the accused had no reasonable excuse
+**el** That the accused are a child sex offender; that the accused was in or near a listed place; that children were present
 
 **def** Person must establish they used reasonable force to defend themselves from immediate harm.,Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.
 
@@ -146,7 +146,7 @@ none
 
 ### s 68E - Having ready access to both weapon and illegal drug
 
-**el** That the accused, without lawful excuse, has ready access simultaneously to both a dangerous or offensive weapon or instrument and a prohibited drug; that the accused is guilty of a crime
+**el** That the accused, without lawful excuse, ha ready access simultaneously to both a dangerous or offensive weapon or instrument and a prohibited drug; that the accused
 
 **def** s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.,s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.,s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.,s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.,s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness.
 
@@ -160,7 +160,7 @@ none
 
 ### s 206 - Supplying intoxicant to person likely to abuse them
 
-**el** That the accused sells or supplies an intoxicant to another person in circumstances where the person knows, or where it is reasonable to suspect, that or another person will use it to become intoxicated
+**el** That the accused sell or supplie an intoxicant to another person in circumstances where the person knows, or where it is reasonable to suspect, that or another person will use it to become intoxicated
 
 **def** Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness.,Person must establish that the act was accidental and occurred without any intention to cause harm.,Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.
 
