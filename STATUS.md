@@ -1,3 +1,15 @@
+## HANDOVER
+
+clean 266 of 266 in scope (276 records, 10 skipped as repealed/unsourceable).
+Target 266 - MET. Every audit category is 0.
+
+Remaining work: none at gate level, stretch only.
+- Stage 2 verb naturalness: 37 els had person mixing ("that you ..."); all swapped to "the accused", 4 records re-sourced afterwards to hold provenance.
+- Stage 3 defNotes: 69 duplicate def groups remain, largest is 19x sharing "s 17 accident". Exact next record: s 7.
+- Sources: Code cache is sec_<n>.txt; Criminal Procedure Act 2004 is alt_law_a9284_<n>.txt. Sch 3 cl 4(8) normalises to Sch3cl48.
+- Out-of-repo gap: Sch 3 came from barristerai.com.au (a mirror), not legislation.wa.gov.au, because schedules are absent from the mrdoc text.
+
+------
 HH:MM | stage | family | batch n of m | audit failures | next action
 ------|--------|--------|-------------|----------------|------------
 10:30 | audit  | all    | initial     | 777 total failures: 264 startsWithThat, 228 minLengthAndSemicolon, 276 provenanceCheck, 9 placeholderPatterns | Identify first batch of 8 elements and begin processing
@@ -30,3 +42,4 @@ Updated clause rule: c.split(/\s+/).length < 3 (previously < 4)
 Clean records increased from 173 to 186
 Bad clause issues reduced from 29 to 704:35 clean 250 provenance 16
 04:36 clean 264 provenance 1
+04:38 clean 266 provenance 0
