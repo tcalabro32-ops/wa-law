@@ -50,7 +50,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 301 - Wounding and similar acts
 
-**el** That the accused wounded the person, or did an act likely to cause serious bodily harm; that it was unlawful
+**el** That the accused unlawfully wounds another, or causes poison or a noxious thing to be administered or taken; that the accused is guilty of a crime
 
 **def** Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.
 
@@ -78,7 +78,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 548 - Company being wound up, officer of falsifying books of etc
 
-**el** That the accused being a director, officer, or contributory of a company which is in course of being wound up, under the provisions of the laws relating to companies, does any of the following acts with intent to deceive or defraud, or to cause or enable another person to deceive or defraud, that is to say — Conceals, destroys, alters, mutilates, or falsifies any book, document, valuable security, or account relating to the affairs of the company, or any entry in any such book, document, or account, or is privy to any such act; that makes or is privy to making any false entry in any book, document, or account, belonging to the company
+**el** That the accused being director, officer, or contributory of company being wound up, does acts with intent to deceive or defraud — Conceals, destroys, alters, mutilates, or falsifies books, documents, securities, or accounts relating to company affairs; that makes or is privy to making false entries in company books or documents
 
 **def** Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.,Person must establish that the act was accidental and occurred without any intention to cause harm.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.
 
@@ -146,7 +146,7 @@ none
 
 ### s 68E - Having ready access to both weapon and illegal drug
 
-**el** That the accused simultaneously has ready access to both a dangerous weapon and a prohibited drug; that the accused possesses these items without lawful excuse; that the accused intends to use these items unlawfully
+**el** That the accused, without lawful excuse, has ready access simultaneously to both a dangerous or offensive weapon or instrument and a prohibited drug; that the accused is guilty of a crime
 
 **def** s 17 accident: Person must establish that the act was accidental and occurred without any intention to cause harm.,s 23A intoxication: Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.,s 24 mistake of fact: Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,s 25 extraordinary emergency: Person must establish they acted to avoid an imminent peril or danger that was extraordinary in nature.,s 26 presumption of sanity: Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.,s 27 insanity: Person must establish they were incapable of knowing the wrongfulness of their actions due to mental illness.
 
