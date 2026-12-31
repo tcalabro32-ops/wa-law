@@ -122,7 +122,7 @@ Mark each record PASS or SEND BACK with a reason. Send-backs go to SENDBACK.md.
 
 ### s 557K - Child sex offenders not to be in or near places where children are regularly present
 
-**el** That the accused are a child sex offender; that you were in or near a listed place; that children were present; that you had no reasonable excuse
+**el** That the accused are a child sex offender; that the accused was in or near a listed place; that children were present; that the accused had no reasonable excuse
 
 **def** Person must establish they used reasonable force to defend themselves from immediate harm.,Person must establish they were suffering from a mental defect that prevented understanding of the wrongfulness of their actions.,Person must establish they had an honest and reasonable belief in circumstances that negated criminal responsibility.,Person must establish they were intoxicated to the extent that they could not form the specific intent required for the offence.
 
