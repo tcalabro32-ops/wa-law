@@ -29,3 +29,4 @@ First batch of 8 elements:
 Updated clause rule: c.split(/\s+/).length < 3 (previously < 4)
 Clean records increased from 173 to 186
 Bad clause issues reduced from 29 to 704:35 clean 250 provenance 16
+04:36 clean 264 provenance 1
