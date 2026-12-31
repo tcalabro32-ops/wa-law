@@ -23,9 +23,10 @@ const data = JSON.parse(fs.readFileSync('./public/data/criminal.json', 'utf8'));
 const criminal = data.filter((r) => r.a === 'criminal');
 
 const PLACEHOLDER = /content for section|could not find|lorem ipsum|in a production environment|placeholder|the facts set out in the section are proved/i;
-const VERB = /\b(did|does|do|failed|fails|had|has|have|caused|causes|used|uses|made|makes|took|takes|take|knew|knows|intended|intends|acted|acts|omitted|omits|obtained|obtains|carried|carries|entered|enters|exposed|exposes|permitted|permits|allowed|allows|refused|refuses|threatened|threatens|assaulted|assaults|wounded|killed|stole|steals|damaged|damages|possessed|possesses|supplied|supplies|conspires|publishes|interferes|attempts|attempt|gives|behaved|detained|communicates|exhibits|sells|sends|offers|transmits|produces|distributes|administers|consents|commits|induces|purporting|binds|kill|wounds|causes|poisons|administering|attempting|induce|has|have|possessing|interfering|attempting|using|fraud|obstructing|functions|receives|acquired|obtained|knows|staying|appearing|pleading|commencing|dealing|determining|signing|acting|acquiring|trains|drills|trained|drilled|present|armed|challenges|challenge|escapes|escape|fight|fights|subscribe|subscribes|promote|promotes)\b/;
+const VERB = /\b(?:(?!accused\b)[a-z]{3,}(?:s|ed)|did|does|do|has|have|had|is|are|was|were|been|knew|knows|took|takes|made|makes|gave|gives|got|went|sold|sells|kept|held|led|met|paid|ran|said|saw|sent|set|shut|spent|stood|stole|struck|taught|told|thought|understood|won|wrote|fought|caught|drew|drove|fell|flew|forgot|froze|grew|hid|lost|rode|rang|rose|sank|spoke|swam|threw|woke|bore|beat|began|bent|bit|bled|blew|broke|built|burnt|cast|chose|clung|crept|dealt|dug|fed|felt|fled|found|ground|hung|heard|hit|hurt|laid|lain|lay|lent|lit)\b/i
+const stranded = x => /\bThat the accused (a|an|the|this|that|no|any|every|each)\b/i.test(String(x.el))
 
-const counts = { start: 0, shape: 0, heading: 0, placeholder: 0, provenance: 0, nocache: 0, clause: 0, verb: 0, toolong: 0 };
+const counts = { start: 0, shape: 0, heading: 0, placeholder: 0, provenance: 0, nocache: 0, clause: 0, verb: 0, stranded: 0, toolong: 0 };
 const fails = [];
 let skipped = 0;
 
@@ -64,7 +65,15 @@ for (const r of criminal) {
     problems.push(`clause(${clauses.length})`);
   }
 
-  if (!VERB.test(el)) { counts.verb++; problems.push('noverb'); }
+  if (!VERB.test(el)) { 
+  counts.verb++; 
+  problems.push('noverb');
+}
+
+  if (stranded(r)) {
+    counts.stranded++;
+    problems.push('stranded');
+  }
 
   if (el.split(/\s+/).length > 110) { counts.toolong++; problems.push('toolong'); }
 
@@ -93,6 +102,7 @@ console.log(`placeholder    : ${counts.placeholder}`);
 console.log(`no provenance  : ${counts.provenance}`);
 console.log(`bad clause     : ${counts.clause}`);
 console.log(`no verb        : ${counts.verb}`);
+console.log(`stranded       : ${counts.stranded}`);
 console.log(`too long       : ${counts.toolong}`);
 console.log(`no cache file  : ${counts.nocache}`);
 

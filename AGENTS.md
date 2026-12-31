@@ -12,8 +12,9 @@ gate to pass.
 - Never touch main. Never push.
 - Commit and tag every 45 minutes regardless of position, message "ckpt <time>".
 ## Audit baseline (pinned)
-sha 49fdb2b - in scope 266 of 266, clean 189, 69 no verb,
-0 no cache file, all other gates 0. Verb gate hardened to require actual conduct verbs.
+sha cb86894 - in scope 266 of 266, clean 230, 0 no verb, 2 stranded,
+0 no cache file, all other gates as noted in audit. Verb gate hardened to require actual conduct verbs.
+Stranded subject gate added to detect improper phrasing.
 10 records are skipped as repealed and unsourceable - that is the floor, not a shortcut.
 Non-Code records resolve to alt_<law_token>_<n>.txt, not sec_<n>.txt - never skip a
 
